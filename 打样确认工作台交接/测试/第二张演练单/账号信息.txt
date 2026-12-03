@@ -1,10 +1,9 @@
 仅模拟账号、仅限本机使用，密码勿与真实账户相同。
-第二张演练单 · 五岗分账号（完整 25 环节）
+第二张演练单 · 四岗分账号（完整 25 环节）
 
 登录账号名        显示名        担任岗位        角色键            密码（模拟，可改）
 yanlian_yewu      演练业务      业务部门        business          Demo@2026
 yanlian_woqa      演练我方QA    我方 QA         qa                Demo@2026
-yanlian_duiqa     演练对方QA    对方 QA 联络员  customer_qa       Demo@2026
 yanlian_caigou    演练采购      采购跟单员      purchase          Demo@2026
 yanlian_qc        演练QC        QC              qc                Demo@2026
 yanlian_bystander 演练旁观者    无岗位（权限验证用） -              Demo@2026
