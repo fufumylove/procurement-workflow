@@ -1,0 +1,14 @@
+仅模拟账号、仅限本机使用，密码勿与真实账户相同。
+第二张演练单 · 五岗分账号（完整 25 环节）
+
+登录账号名        显示名        担任岗位        角色键            密码（模拟，可改）
+yanlian_yewu      演练业务      业务部门        business          Demo@2026
+yanlian_woqa      演练我方QA    我方 QA         qa                Demo@2026
+yanlian_duiqa     演练对方QA    对方 QA 联络员  customer_qa       Demo@2026
+yanlian_caigou    演练采购      采购跟单员      purchase          Demo@2026
+yanlian_qc        演练QC        QC              qc                Demo@2026
+yanlian_bystander 演练旁观者    无岗位（权限验证用） -              Demo@2026
+
+创建方式：本机管理员登录 → 管理后台 → 账号管理 → 创建新账号 → 类型选「内部账号」、角色「普通用户」。
+注意：普通员工建单须担任其中一个岗位，故旁观者不能建单；建单用「演练业务」。
+切换账号：退出登录 → 用目标账号重新登录；或每个岗位用独立浏览器 profile（推荐）。
