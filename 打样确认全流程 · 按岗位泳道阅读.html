@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- saved from url=(0204)file:///C:/Users/QCAdmin/Desktop/%E6%B5%81%E7%A8%8B%E5%9B%BE/%E6%89%93%E6%A0%B7%E7%A1%AE%E8%AE%A4%E5%85%A8%E6%B5%81%E7%A8%8B%20%C2%B7%20%E6%8C%89%E5%B2%97%E4%BD%8D%E6%B3%B3%E9%81%93%E9%98%85%E8%AF%BB.html -->
+<!-- saved from url=(0241)file:///C:/Users/QCAdmin/Desktop/%E6%B6%A6%E6%A4%8D%E4%B8%9C%E6%9D%A5/%E6%B5%81%E7%A8%8B%E5%9B%BE/%E6%89%93%E6%A0%B7%E7%A1%AE%E8%AE%A4%E5%85%A8%E6%B5%81%E7%A8%8B%20%C2%B7%20%E6%8C%89%E5%B2%97%E4%BD%8D%E6%B3%B3%E9%81%93%E9%98%85%E8%AF%BB.html -->
 <html lang="zh-CN"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
 
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -123,7 +123,7 @@ details textarea{min-height:150px;font-family:Consolas,Monaco,monospace;font-siz
   </div>
 </div>
 
-<main class="workspace panel-collapsed">
+<main class="workspace">
   <section class="card" id="card">
     <div class="bar">
       <div>
@@ -144,7 +144,7 @@ details textarea{min-height:150px;font-family:Consolas,Monaco,monospace;font-siz
         <input id="nodeSearch" placeholder="搜索节点…" title="输入名称/副标题/说明，回车定位">
         <div id="searchHits" class="search-hits" hidden=""></div>
         <button id="snapToggle" class="on" title="网格吸附：拖动与微调对齐到 10px 网格">网格吸附</button>
-        <button id="panelToggle" title="展开侧栏">展开侧栏</button>
+        <button id="panelToggle" title="收起侧栏">收起侧栏</button>
       </div>
     </div>
     <div class="scroll" id="scroll">
@@ -588,30 +588,61 @@ function defaultData(){
       {id:'qc',       name:'QC',       color:'#f2f6fc'}
     ],
     nodes: [
-      {id:'n1', label:'打样通知', lane:'business', x:70, y:100, sub:['打样设计稿+其他说明','打样个数','完成日期'], note:'采购跟单员发出打样通知，随附客户打样设计稿及说明，明确打样个数与完成日期。'},
-      {id:'n2', label:'买手确认样', lane:'business', x:70, y:220, sub:'款式/颜色/规格核对', note:'买手核对样衣款式、颜色、规格及辅料，确认后进入 QA 检验。'},
-      {id:'n3', label:'QA样', lane:'qaOur', x:390, y:330, sub:['spec（采购负责）','checklist（我方QA负责）','1/2批次'], note:'采购跟单员提供 spec、我方 QA 提供 checklist，按 1/2 批次制作 QA样并寄送对方 QA；收到退回意见后按测试要求与样品修改意见重做。'},
-      {id:'nReceive', label:'接收QA样', lane:'qaClient', x:710, y:330, sub:'检查是否合格', note:'对方 QA 接收我方寄送的 QA样，对照 spec 与 checklist 检查样衣是否合格并反馈结论。'},
-      {id:'dJudge', label:'是否合格', lane:'qaClient', x:710, y:450, type:'decision', sub:'合格/退回', note:'对方 QA 判定：合格（是）→转测试样由我方 QA 安排测试；不合格（否）→退回 QA样，附测试要求与样品修改意见（v1/v2 版）重做。'},
-      {id:'n4', label:'测试样', lane:'qaOur', x:390, y:610, sub:'测试并记录结果', note:'我方 QA 与实验室对接安排样衣测试并记录结果。'},
-      {id:'n5', label:'我方签样', lane:'qaOur', x:390, y:896.47, sub:'样品/清单/包装/报告', note:'我方 QA 与对方 QA 共同对接签样，核对样品、清单、包装及测试报告后签字封样；双方同步确认，作为生产与验货依据。'},
-      {id:'nSignClient', label:'对方签样', lane:'qaOur', x:390, y:1090.14, sub:'样品/清单/包装/报告', note:'对方 QA 与我方 QA 共同对接签样，确认样品与资料后由对方 QA 回签；双方各留存签样记录，作为后续 QC 验货依据。'},
-      {id:'d2', label:'签样收到后', lane:'qc', x:1350, y:400, sub:'签样有效期·测试有效期', note:'签样收到后登记并跟踪有效期：记录签样有效期与测试有效期，到期前提醒复检或重新签样。'},
-      {id:'n7785', label:'QC验货', lane:'qc', x:1350, y:520, sub:'', note:'请填写节点说明。'},
-      {id:'nSpec', label:'提供QA样的spec', lane:'merch', x:1030, y:330, sub:['客户设计稿','规格/尺寸表','物料清单'], note:'采购跟单员依据客户设计稿整理并提供 QA样 spec（规格、尺寸、物料等），作为我方 QA 编制 checklist 及对方 QA 检验的依据。'}
+      {id:'n1', label:'打样通知', lane:'business', x:70,y:129.62, sub:['打样设计稿+其他说明','打样个数','完成日期'], note:'采购跟单员发出打样通知，随附客户打样设计稿及说明，明确打样个数与完成日期。'},
+      {id:'n2', label:'买手确认样', lane:'business', x:70,y:308.96, sub:'款式/颜色/规格核对', note:'买手核对样衣款式、颜色、规格及辅料，确认后进入 QA 检验。'},
+      {id:'n3', label:'QA样', lane:'qaOur', x:390,y:399.48, sub:['spec（采购负责）','checklist（我方QA负责）','批次数量'], note:'采购跟单员提供 spec、我方 QA 提供 checklist，按 1/2 批次制作 QA样并寄送对方 QA；收'},
+      {id:'nReceive', label:'接收QA样', lane:'qaClient', x:710,y:408.48, sub:['包含样品、spec、checklist','检查是否合格'], note:'对方 QA 接收我方寄送的 QA样，对照 spec 与 checklist 检查样衣是否合格并反馈结论。'},
+      {id:'dJudge', label:'QA样是否合格', lane:'qaClient', x:710,y:595.52, type:'decision', sub:'合格/退回', note:'对方 QA 判定：合格（是）→转测试样由我方 QA 安排测试；不合格（否）→退回 QA样，附测试要求与样'},
+      {id:'n4', label:'进行测验样的测试', lane:'business', x:70,y:1120.0, sub:'与实验室对接', note:'我方 QA 与实验室对接安排样品测试并记录结果。'},
+      {id:'nSpec', label:'提供spec', lane:'merch', x:1030,y:223.0, note:'采购跟单员依据客户设计稿整理并提供 QA样 spec（规格、尺寸、物料等）'},
+      {id:'n17034', label:'checklist', lane:'qaOur', x:390,y:226.15, note:'请填写节点说明。'},
+      {id:'n55542', label:'确定测试样数量', lane:'qaOur', x:390,y:800.0},
+      {id:'n28880', label:'确定测试样数量', lane:'business', x:70,y:800.0, sub:'与我方QA对接确定', note:'请填写节点说明。'},
+      {id:'n12112', label:'采购对应数量的测试样样品', lane:'merch', x:1030,y:932.14},
+      {id:'d86934', label:'测试样是否合格？', lane:'business', x:70,y:1260.0, type:'decision', sub:'checklist', note:'判断节点：是 → 继续下一步；否 → 退回修改。可将连线的 label 设为「是」或「否」。'},
+      {id:'n17577', label:'确定签样个数', lane:'qaOur', x:390,y:1570.0, sub:'通知采购', note:'请填写节点说明。'},
+      {id:'n67578', label:'采购签样', lane:'merch', x:1030,y:1716.0, sub:'两批次', note:'请填写节点说明。'},
+      {id:'n32832', label:'接收测试报告', lane:'qaOur', x:390,y:1430.0, sub:'实验室提供测试报告', note:'实验室提供测试报告'},
+      {id:'n21299', label:'上传信息', lane:'qaOur', x:390,y:2080.0, sub:['checklist/artwork/测试报告','上传到我系统和对方DSS'], note:'请填写节点说明。'},
+      {id:'n4657', label:'签样入库', lane:'merch', x:1030,y:2679.0, note:'请填写节点说明。'},
+      {id:'n87508', label:'记录签样有效期/测试有效期', lane:'qaOur', x:390,y:2612.0, sub:['签样有效期：1年','测试有效期：2年'], note:'请填写节点说明。'},
+      {id:'n29720', label:'QC验货', lane:'qc', x:1349,y:2846.0, sub:'签样list：1.领用记录2.归还记录', note:'请填写节点说明。'},
+      {id:'n98836', label:'有效期提前45天通知QA', lane:'qaOur', x:390,y:2830.0, note:'请填写节点说明。'},
+      {id:'n51381', label:'接收我方QA寄出的签样', lane:'qaClient', x:710,y:2086.0, note:'请填写节点说明。'},
+      {id:'n66396', label:'接收签样', lane:'qaOur', x:390,y:1890.0, note:'请填写节点说明。'},
+      {id:'d81439', label:'签样是否合格？', lane:'qaClient', x:710,y:2270.0, type:'decision', note:'判断节点：是 → 继续下一步；否 → 退回修改。可将连线的 label 设为「是」或「否」。'},
+      {id:'n22974', label:'接收对方QA寄回的签样', lane:'qaOur', x:390,y:2446.0, note:'请填写节点说明。'},
+      {id:'n2189', label:'签字并寄回签样', lane:'qaClient', x:710,y:2446.0, note:'请填写节点说明。'},
     ],
     connections: [
-      {from:'n3', to:'nReceive', label:'送对方QA', type:'normal', fixed:true, labelSize:11,
-       points:[{x:510,y:462},{x:666,y:462},{x:666,y:306},{x:830,y:306}], labelDx:-974,labelDy:76},
-      {from:'nReceive', to:'dJudge', label:'', type:'normal', fixed:true},
-      {from:'dJudge', to:'n4', label:'是', type:'normal', fixed:true, labelDx:-50},
-      {from:'dJudge', to:'n3', label:'1.测试要求 2.样品修改意见', type:'return', fixed:true, labelSize:10,
-       points:[{x:830,y:566},{x:674,y:566},{x:674,y:316},{x:510,y:316}], labelDx:494,labelDy:-145},
-      {from:'nSpec', to:'n3', label:'提供spec', type:'normal'}
-      /* 更多连线示例：
-      {from:'n5', to:'nSignClient', label:'双方对接', type:'accent'},
-      {from:'n5', to:'d2', label:'签样完成', type:'normal'}
-      */
+      {from:'nReceive', to:'dJudge', type:'normal', points:[{x:830.0,y:551.0},{x:830.0,y:551.0}]},
+      {from:'nSpec', to:'n3', type:'normal', points:[{x:1151.0,y:336.0},{x:1151.0,y:373.17},{x:510.0,y:372.44}]},
+      {from:'n3', to:'nReceive', type:'normal', points:[{x:648.0,y:457.48},{x:692.0,y:457.48}]},
+      {from:'n17034', to:'n3', type:'normal', points:[{x:510.0,y:324.15},{x:510.0,y:381.48}]},
+      {from:'n55542', to:'n28880', type:'normal', points:[{x:372.0,y:840.0},{x:328.0,y:840.0}]},
+      {from:'n28880', to:'n12112', type:'normal', points:[{x:190.0,y:898.0},{x:190.0,y:972.14},{x:1012.0,y:972.14}]},
+      {from:'n28880', to:'n55542', type:'normal', points:[{x:328.0,y:840.0},{x:372.0,y:840.0}]},
+      {from:'n12112', to:'n4', type:'normal', points:[{x:1150.0,y:1030.14},{x:1150.0,y:1102.0},{x:190.0,y:1102.0}]},
+      {from:'n4', to:'d86934', type:'normal', points:[{x:190.0,y:1218.0},{x:190.0,y:1242.0}]},
+      {from:'n87508', to:'n98836', type:'normal', points:[{x:510.0,y:2728.0},{x:510.0,y:2812.0}]},
+      {from:'n1', to:'n2', type:'normal', points:[{x:190.0,y:263.62},{x:190.0,y:290.96}]},
+      {from:'n2', to:'n3', type:'normal', points:[{x:190.0,y:406.96},{x:190.0,y:457.48},{x:372.0,y:457.48}]},
+      {from:'d86934', to:'n32832', type:'normal', points:[{x:190.0,y:1378.0},{x:190.0,y:1412.0},{x:510.0,y:1412.0}]},
+      {from:'dJudge', to:'n3', label:'不合格：客户QA反馈测试要求和样品修改意见', type:'return', points:[{x:692.0,y:645.52},{x:511.0,y:646.0},{x:510.0,y:533.48}]},
+      {from:'n67578', to:'n66396', type:'normal', points:[{x:1150.0,y:1814.0},{x:1150.0,y:1872.0},{x:510.0,y:1872.0}]},
+      {from:'d86934', to:'n12112', label:'不合格/有Fail点', type:'return', points:[{x:52.0,y:1310.0},{x:52.0,y:972.14},{x:1012.0,y:972.14}]},
+      {from:'n4657', to:'n29720', type:'normal', points:[{x:1150.0,y:2777.0},{x:1150.0,y:2828.0},{x:1469.0,y:2828.0}]},
+      {from:'n87508', to:'n4657', type:'normal', points:[{x:648.0,y:2661.0},{x:1150.0,y:2661.0}]},
+      {from:'n66396', to:'n21299', type:'normal', points:[{x:510.0,y:1988.0},{x:510.0,y:2062.0}]},
+      {from:'n66396', to:'n51381', type:'normal', points:[{x:648.0,y:1930.0},{x:832.0,y:1931.0},{x:830.0,y:2032.0}]},
+      {from:'n32832', to:'n17577', type:'normal', points:[{x:510.0,y:1528.0},{x:510.0,y:1552.0}]},
+      {from:'n51381', to:'d81439', type:'normal', points:[{x:830.0,y:2184.0},{x:830.0,y:2252.0}]},
+      {from:'d81439', to:'n67578', label:'不合格', type:'return', points:[{x:692.0,y:2320.0},{x:692.0,y:1756.0},{x:1012.0,y:1756.0}]},
+      {from:'n22974', to:'n87508', type:'normal', points:[{x:510.0,y:2544.0},{x:510.0,y:2594.0}]},
+      {from:'d81439', to:'n2189', type:'normal', points:[{x:830.0,y:2388.0},{x:830.0,y:2428.0}]},
+      {from:'n2189', to:'n22974', type:'normal', points:[{x:692.0,y:2486.0},{x:648.0,y:2486.0}]},
+      {from:'dJudge', to:'n55542', type:'normal', points:[{x:830.0,y:713.52},{x:830.0,y:840.0},{x:648.0,y:840.0}]},
+      {from:'n17577', to:'n67578', type:'normal', points:[{x:510.0,y:1668.0},{x:510.0,y:1698.0},{x:1150.0,y:1698.0}]},
     ]
   };
 }
@@ -689,7 +720,9 @@ function migrate(d){
 function load(){
   try{
     const raw = localStorage.getItem(STORAGE_KEY);
-    if(raw){ const d = JSON.parse(raw); if(d && d.lanes && d.nodes && d.connections) return migrate(normalize(d)); }
+    /* 完整性校验：旧版残缺快照（如 11 节点）不可信，回退到内置完整配置（25 节点）。
+       避免不同浏览器 localStorage 版本不一致导致显示不全。 */
+    if(raw){ const d = JSON.parse(raw); if(d && d.lanes && d.nodes && d.connections && d.nodes.length >= 20 && d.connections.length >= 20) return migrate(normalize(d)); }
   }catch(e){}
   return defaultData();
 }
@@ -1373,7 +1406,7 @@ applyView();  /* 初始化泳道高度与 viewBox */
 snapshot();   /* 撤销栈基线 */
 ct.value=JSON.stringify(data,null,2);  /* 覆盖另存为时残留的旧配置快照 */
 render();
-</script><div class="sticky-lanes" aria-hidden="true"><div class="sticky-lanes-inner"><div style="left: 162.553px; width: 250.911px;">业务部门</div><div style="left: 434.458px; width: 250.911px;">我方QA</div><div style="left: 706.363px; width: 250.911px;">对方QA</div><div style="left: 978.268px; width: 250.911px;">采购跟单员</div><div style="left: 1250.17px; width: 250.911px;">QC</div></div></div>
+</script><div class="sticky-lanes" aria-hidden="true"><div class="sticky-lanes-inner"><div style="left: 62.6967px; width: 117.464px;">业务部门</div><div style="left: 192.258px; width: 117.464px;">我方QA</div><div style="left: 321.82px; width: 117.464px;">对方QA</div><div style="left: 451.381px; width: 117.464px;">采购跟单员</div><div style="left: 580.943px; width: 117.464px;">QC</div></div></div>
 
 
 </body></html>
