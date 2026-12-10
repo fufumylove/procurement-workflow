@@ -1,0 +1,666 @@
+{
+  "view": {
+    "laneH": 3000,
+    "stickyFixV2": true
+  },
+  "lanes": [
+    {
+      "id": "business",
+      "name": "业务部门",
+      "color": "#f0f8f6"
+    },
+    {
+      "id": "qaOur",
+      "name": "我方QA",
+      "color": "#f5f2fa"
+    },
+    {
+      "id": "qaClient",
+      "name": "对方QA",
+      "color": "#f2f0fa"
+    },
+    {
+      "id": "merch",
+      "name": "采购跟单员",
+      "color": "#fff8ee"
+    },
+    {
+      "id": "qc",
+      "name": "QC",
+      "color": "#f2f6fc"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "n1",
+      "label": "打样通知",
+      "lane": "business",
+      "x": 70,
+      "y": 129.62,
+      "sub": [
+        "打样设计稿+其他说明",
+        "打样个数",
+        "完成日期"
+      ],
+      "note": "采购跟单员发出打样通知，随附客户打样设计稿及说明，明确打样个数与完成日期。"
+    },
+    {
+      "id": "n2",
+      "label": "买手确认样",
+      "lane": "business",
+      "x": 70,
+      "y": 308.96,
+      "sub": "款式/颜色/规格核对",
+      "note": "买手核对样衣款式、颜色、规格及辅料，确认后进入 QA 检验。"
+    },
+    {
+      "id": "n3",
+      "label": "QA样",
+      "lane": "qaOur",
+      "x": 390,
+      "y": 399.48,
+      "sub": [
+        "spec（采购负责）",
+        "checklist（我方QA负责）",
+        "批次数量"
+      ],
+      "note": "采购跟单员提供 spec、我方 QA 提供 checklist，按 1/2 批次制作 QA样并寄送对方 QA；收"
+    },
+    {
+      "id": "nReceive",
+      "label": "接收QA样",
+      "lane": "qaClient",
+      "x": 710,
+      "y": 408.48,
+      "sub": [
+        "包含样品、spec、checklist",
+        "检查是否合格"
+      ],
+      "note": "对方 QA 接收我方寄送的 QA样，对照 spec 与 checklist 检查样衣是否合格并反馈结论。"
+    },
+    {
+      "id": "dJudge",
+      "label": "QA样是否合格",
+      "lane": "qaClient",
+      "x": 710,
+      "y": 595.52,
+      "type": "decision",
+      "sub": "合格/退回",
+      "note": "对方 QA 判定：合格（是）→转测试样由我方 QA 安排测试；不合格（否）→退回 QA样，附测试要求与样"
+    },
+    {
+      "id": "n4",
+      "label": "进行测验样的测试",
+      "lane": "business",
+      "x": 70,
+      "y": 1120,
+      "sub": "与实验室对接",
+      "note": "我方 QA 与实验室对接安排样品测试并记录结果。"
+    },
+    {
+      "id": "nSpec",
+      "label": "提供spec",
+      "lane": "merch",
+      "x": 1030,
+      "y": 229,
+      "note": "采购跟单员依据客户设计稿整理并提供 QA样 spec（规格、尺寸、物料等）"
+    },
+    {
+      "id": "n17034",
+      "label": "checklist",
+      "lane": "qaOur",
+      "x": 390,
+      "y": 226.15,
+      "note": "请填写节点说明。"
+    },
+    {
+      "id": "n55542",
+      "label": "确定测试样数量",
+      "lane": "qaOur",
+      "x": 390,
+      "y": 800
+    },
+    {
+      "id": "n28880",
+      "label": "确定测试样数量",
+      "lane": "business",
+      "x": 70,
+      "y": 800,
+      "sub": "与我方QA对接确定",
+      "note": "请填写节点说明。"
+    },
+    {
+      "id": "n12112",
+      "label": "采购对应数量的测试样样品",
+      "lane": "merch",
+      "x": 1030,
+      "y": 934.14
+    },
+    {
+      "id": "d86934",
+      "label": "测试样是否合格？",
+      "lane": "business",
+      "x": 70,
+      "y": 1260,
+      "type": "decision",
+      "sub": "checklist",
+      "note": "判断节点：是 → 继续下一步；否 → 退回修改。可将连线的 label 设为「是」或「否」。"
+    },
+    {
+      "id": "n17577",
+      "label": "确定签样个数",
+      "lane": "qaOur",
+      "x": 390,
+      "y": 1570,
+      "sub": "通知采购",
+      "note": "请填写节点说明。"
+    },
+    {
+      "id": "n67578",
+      "label": "采购签样",
+      "lane": "merch",
+      "x": 1030,
+      "y": 1716,
+      "sub": "两批次",
+      "note": "请填写节点说明。"
+    },
+    {
+      "id": "n32832",
+      "label": "接收测试报告",
+      "lane": "qaOur",
+      "x": 390,
+      "y": 1430,
+      "sub": "实验室提供测试报告",
+      "note": "实验室提供测试报告"
+    },
+    {
+      "id": "n21299",
+      "label": "上传信息",
+      "lane": "qaOur",
+      "x": 390,
+      "y": 2080,
+      "sub": [
+        "checklist/artwork/测试报告",
+        "上传到我系统和对方DSS"
+      ],
+      "note": "请填写节点说明。"
+    },
+    {
+      "id": "n4657",
+      "label": "签样入库",
+      "lane": "merch",
+      "x": 1030,
+      "y": 2710,
+      "note": "请填写节点说明。"
+    },
+    {
+      "id": "n87508",
+      "label": "记录签样有效期/测试有效期",
+      "lane": "qaOur",
+      "x": 390,
+      "y": 2612,
+      "sub": [
+        "签样有效期：1年",
+        "测试有效期：2年"
+      ],
+      "note": "请填写节点说明。"
+    },
+    {
+      "id": "n29720",
+      "label": "QC验货",
+      "lane": "qc",
+      "x": 1349,
+      "y": 2846,
+      "sub": "签样list：1.领用记录2.归还记录",
+      "note": "请填写节点说明。"
+    },
+    {
+      "id": "n98836",
+      "label": "有效期提前45天通知QA",
+      "lane": "qaOur",
+      "x": 390,
+      "y": 2830,
+      "note": "请填写节点说明。"
+    },
+    {
+      "id": "n51381",
+      "label": "接收我方QA寄出的签样",
+      "lane": "qaClient",
+      "x": 710,
+      "y": 2082,
+      "note": "请填写节点说明。"
+    },
+    {
+      "id": "n66396",
+      "label": "接收签样",
+      "lane": "qaOur",
+      "x": 390,
+      "y": 1890,
+      "note": "请填写节点说明。"
+    },
+    {
+      "id": "d81439",
+      "label": "签样是否合格？",
+      "lane": "qaClient",
+      "x": 710,
+      "y": 2270,
+      "type": "decision",
+      "note": "判断节点：是 → 继续下一步；否 → 退回修改。可将连线的 label 设为「是」或「否」。"
+    },
+    {
+      "id": "n22974",
+      "label": "接收对方QA寄回的签样",
+      "lane": "qaOur",
+      "x": 390,
+      "y": 2446,
+      "note": "请填写节点说明。"
+    },
+    {
+      "id": "n2189",
+      "label": "签字并寄回签样",
+      "lane": "qaClient",
+      "x": 710,
+      "y": 2446,
+      "note": "请填写节点说明。"
+    }
+  ],
+  "connections": [
+    {
+      "from": "nReceive",
+      "to": "dJudge",
+      "type": "normal",
+      "points": [
+        {
+          "x": 830,
+          "y": 551
+        },
+        {
+          "x": 830,
+          "y": 551
+        }
+      ]
+    },
+    {
+      "from": "n3",
+      "to": "nReceive",
+      "type": "normal",
+      "points": [
+        {
+          "x": 648,
+          "y": 457.48
+        },
+        {
+          "x": 692,
+          "y": 457.48
+        }
+      ]
+    },
+    {
+      "from": "n17034",
+      "to": "n3",
+      "type": "normal",
+      "points": [
+        {
+          "x": 510,
+          "y": 324.15
+        },
+        {
+          "x": 510,
+          "y": 381.48
+        }
+      ]
+    },
+    {
+      "from": "n55542",
+      "to": "n28880",
+      "type": "normal",
+      "points": [
+        {
+          "x": 372,
+          "y": 840
+        },
+        {
+          "x": 328,
+          "y": 840
+        }
+      ]
+    },
+    {
+      "from": "n28880",
+      "to": "n55542",
+      "type": "normal",
+      "points": [
+        {
+          "x": 328,
+          "y": 840
+        },
+        {
+          "x": 372,
+          "y": 840
+        }
+      ]
+    },
+    {
+      "from": "n4",
+      "to": "d86934",
+      "type": "normal",
+      "points": [
+        {
+          "x": 190,
+          "y": 1218
+        },
+        {
+          "x": 190,
+          "y": 1242
+        }
+      ]
+    },
+    {
+      "from": "n87508",
+      "to": "n98836",
+      "type": "normal",
+      "points": [
+        {
+          "x": 510,
+          "y": 2728
+        },
+        {
+          "x": 510,
+          "y": 2812
+        }
+      ]
+    },
+    {
+      "from": "n1",
+      "to": "n2",
+      "type": "normal",
+      "points": [
+        {
+          "x": 190,
+          "y": 263.62
+        },
+        {
+          "x": 190,
+          "y": 290.96
+        }
+      ]
+    },
+    {
+      "from": "d86934",
+      "to": "n12112",
+      "label": "不合格/有Fail点",
+      "type": "return",
+      "points": [
+        {
+          "x": 52,
+          "y": 1310
+        },
+        {
+          "x": 52,
+          "y": 972.14
+        },
+        {
+          "x": 1012,
+          "y": 972.14
+        }
+      ],
+      "labelDx": -1475,
+      "labelDy": -38,
+      "labelSize": 16
+    },
+    {
+      "from": "n4657",
+      "to": "n29720",
+      "type": "normal",
+      "points": [
+        {
+          "x": 1150,
+          "y": 2777
+        },
+        {
+          "x": 1150,
+          "y": 2828
+        },
+        {
+          "x": 1469,
+          "y": 2828
+        }
+      ]
+    },
+    {
+      "from": "n87508",
+      "to": "n4657",
+      "type": "normal",
+      "points": [
+        {
+          "x": 648,
+          "y": 2661
+        },
+        {
+          "x": 1150,
+          "y": 2661
+        }
+      ]
+    },
+    {
+      "from": "n66396",
+      "to": "n21299",
+      "type": "normal",
+      "points": [
+        {
+          "x": 510,
+          "y": 1988
+        },
+        {
+          "x": 510,
+          "y": 2062
+        }
+      ]
+    },
+    {
+      "from": "n32832",
+      "to": "n17577",
+      "type": "normal",
+      "points": [
+        {
+          "x": 510,
+          "y": 1528
+        },
+        {
+          "x": 510,
+          "y": 1552
+        }
+      ]
+    },
+    {
+      "from": "n51381",
+      "to": "d81439",
+      "type": "normal",
+      "points": [
+        {
+          "x": 830,
+          "y": 2184
+        },
+        {
+          "x": 830,
+          "y": 2252
+        }
+      ]
+    },
+    {
+      "from": "d81439",
+      "to": "n67578",
+      "label": "不合格",
+      "type": "return",
+      "points": [
+        {
+          "x": 692,
+          "y": 2320
+        },
+        {
+          "x": 692,
+          "y": 1756
+        },
+        {
+          "x": 1012,
+          "y": 1756
+        }
+      ],
+      "labelDx": -855,
+      "labelDy": 218,
+      "labelSize": 16
+    },
+    {
+      "from": "n22974",
+      "to": "n87508",
+      "type": "normal",
+      "points": [
+        {
+          "x": 510,
+          "y": 2544
+        },
+        {
+          "x": 510,
+          "y": 2594
+        }
+      ]
+    },
+    {
+      "from": "d81439",
+      "to": "n2189",
+      "type": "normal",
+      "points": [
+        {
+          "x": 830,
+          "y": 2388
+        },
+        {
+          "x": 830,
+          "y": 2428
+        }
+      ],
+      "label": "合格",
+      "labelSize": 16,
+      "labelDx": -19,
+      "labelDy": 7
+    },
+    {
+      "from": "n2189",
+      "to": "n22974",
+      "type": "normal",
+      "points": [
+        {
+          "x": 692,
+          "y": 2486
+        },
+        {
+          "x": 648,
+          "y": 2486
+        }
+      ]
+    },
+    {
+      "from": "n12112",
+      "to": "n4",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "label": "",
+      "type": "normal"
+    },
+    {
+      "from": "dJudge",
+      "to": "n3",
+      "fromSide": "left",
+      "toSide": "bottom",
+      "label": "不合格：客户QA反馈测试要求和样品修改意见",
+      "type": "return",
+      "points": [
+        {
+          "x": 692,
+          "y": 645.52
+        },
+        {
+          "x": 509,
+          "y": 645
+        },
+        {
+          "x": 510,
+          "y": 533.48
+        }
+      ],
+      "labelDx": 449,
+      "labelDy": 94,
+      "labelSize": 16
+    },
+    {
+      "from": "dJudge",
+      "to": "n55542",
+      "fromSide": "bottom",
+      "toSide": "right",
+      "label": "合格",
+      "type": "normal",
+      "labelDx": 79,
+      "labelDy": 26,
+      "labelSize": 16
+    },
+    {
+      "from": "n17577",
+      "to": "n67578",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "label": "",
+      "type": "normal"
+    },
+    {
+      "from": "d86934",
+      "to": "n32832",
+      "fromSide": "bottom",
+      "toSide": "left",
+      "label": "合格",
+      "type": "normal",
+      "labelSize": 16,
+      "labelDx": -81,
+      "labelDy": 12
+    },
+    {
+      "from": "n67578",
+      "to": "n66396",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "label": "",
+      "type": "normal"
+    },
+    {
+      "from": "n66396",
+      "to": "n51381",
+      "fromSide": "right",
+      "toSide": "top",
+      "label": "",
+      "type": "normal"
+    },
+    {
+      "from": "n28880",
+      "to": "n12112",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "label": "",
+      "type": "normal"
+    },
+    {
+      "from": "nSpec",
+      "to": "n3",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "label": "",
+      "type": "normal"
+    },
+    {
+      "from": "n2",
+      "to": "n3",
+      "fromSide": "bottom",
+      "toSide": "left",
+      "label": "",
+      "type": "normal"
+    }
+  ]
+}
