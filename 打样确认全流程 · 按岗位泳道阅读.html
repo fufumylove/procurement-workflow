@@ -864,10 +864,23 @@ function defaultBends(c,an){
   }
   return legacyDefaultBends(c,an);
 }
+/* 正交化：把斜线段拆成横平竖直的直角折线（只改渲染，不改保存的数据）。
+   旧版拐点坐标与升级后的锚点算法不对齐，首尾段常出现斜线；这里自动补中间拐点。 */
+function orthogonalize(pts){
+  if(!pts || pts.length<2) return pts||[];
+  const out=[pts[0]];
+  for(let i=1;i<pts.length;i++){
+    const a=pts[i-1], b=pts[i];
+    out.push(b);
+    if(Math.abs(b.x-a.x)>0.5 && Math.abs(b.y-a.y)>0.5) out.splice(out.length-1,0,{x:a.x,y:b.y}); // 先竖后横
+  }
+  return out;
+}
 function edgeGeom(c){
   const an=edgeAnchors(c); if(!an) return null;
   const bends=(Array.isArray(c.points)&&c.points.length)?c.points:defaultBends(c,an);
-  const d=`M ${an.sx} ${an.sy} `+bends.map(p=>`L ${p.x} ${p.y}`).join(' ')+` L ${an.tx} ${an.ty}`;
+  const route=orthogonalize([{x:an.sx,y:an.sy},...bends,{x:an.tx,y:an.ty}]);
+  const d=`M ${route[0].x} ${route[0].y} `+route.slice(1).map(p=>`L ${p.x} ${p.y}`).join(' ');
   let base;
   if(Math.abs(an.ty-an.sy)<4 && c.type!=='return'){
     base={x:(an.sx+an.tx)/2, y:an.sy-6};  /* 水平直线：标签在线上方中点 */
