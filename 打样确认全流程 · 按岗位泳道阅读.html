@@ -133,14 +133,14 @@ details textarea{min-height:150px;font-family:Consolas,Monaco,monospace;font-siz
       <div class="tools">
         <button id="addEdge" title="点起点→终点，再分别点两节点四周圆点定起止边；Esc 取消" class="">＋ 添加连线</button>
         <button id="reset">恢复初始</button>
-        <button id="undoBtn" title="Ctrl+Z 撤销" disabled="">↶ 撤销</button><button id="redoBtn" title="Ctrl+Y 重做" disabled="">↷ 重做</button>
+        <button id="undoBtn" title="Ctrl+Z 撤销">↶ 撤销</button><button id="redoBtn" title="Ctrl+Y 重做" disabled="">↷ 重做</button>
         <button id="export">导出配置</button>
         <button id="exportSvg" title="导出可编辑矢量图">导出 SVG</button><button id="exportPng" title="导出高清图片">导出 PNG</button>
         <button id="importBtn">导入配置</button>
         <input type="file" id="importFile" accept="application/json,.json" hidden="">
         <button data-zoom="minus">−</button><span class="zoom-label">100%</span><button data-zoom="plus">＋</button>
         <button data-zoom="reset">适应</button>
-        <label class="lane-h">泳道高度<input id="laneH" type="range" min="500" max="4000" step="20" value="3000"><span id="laneHVal">3120</span></label>
+        <label class="lane-h">泳道高度<input id="laneH" type="range" min="500" max="4000" step="20" value="3000"><span id="laneHVal">3000</span></label>
         <input id="nodeSearch" placeholder="搜索节点…" title="输入名称/副标题/说明，回车定位">
         <div id="searchHits" class="search-hits" hidden=""></div>
         <button id="snapToggle" class="on" title="网格吸附：拖动与微调对齐到 10px 网格">网格吸附</button>
@@ -148,41 +148,41 @@ details textarea{min-height:150px;font-family:Consolas,Monaco,monospace;font-siz
       </div>
     </div>
     <div class="scroll" id="scroll">
-      <svg id="svg" viewBox="0 0 1660 3150" role="img" aria-label="打样确认全流程岗位泳道图" class="zoomable" style="width: 100%;"><defs>
+      <svg id="svg" viewBox="0 0 1660 3030" role="img" aria-label="打样确认全流程岗位泳道图" class="zoomable" style="width: 100%;"><defs>
     <marker id="arr" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8" fill="#597b8d"></path></marker>
     <marker id="arrRet" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8" fill="#b76544"></path></marker>
     <marker id="arrAcc" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8" fill="#107c80"></path></marker>
-  </defs><rect x="40" y="10" width="300" height="3120" rx="10" fill="#f0f8f6" stroke="#dce5eb"></rect><rect class="lane-head" data-lane-head="business" x="40" y="10" width="300" height="64" rx="9" fill="#19334a"></rect><text class="lane-name" data-lane="business" x="190" y="42" dominant-baseline="central" text-anchor="middle">业务部门</text><rect x="360" y="10" width="300" height="3120" rx="10" fill="#f5f2fa" stroke="#dce5eb"></rect><rect class="lane-head" data-lane-head="qaOur" x="360" y="10" width="300" height="64" rx="9" fill="#19334a"></rect><text class="lane-name" data-lane="qaOur" x="510" y="42" dominant-baseline="central" text-anchor="middle">我方QA</text><rect x="680" y="10" width="300" height="3120" rx="10" fill="#f2f0fa" stroke="#dce5eb"></rect><rect class="lane-head" data-lane-head="qaClient" x="680" y="10" width="300" height="64" rx="9" fill="#19334a"></rect><text class="lane-name" data-lane="qaClient" x="830" y="42" dominant-baseline="central" text-anchor="middle">对方QA</text><rect x="1000" y="10" width="300" height="3120" rx="10" fill="#fff8ee" stroke="#dce5eb"></rect><rect class="lane-head" data-lane-head="merch" x="1000" y="10" width="300" height="64" rx="9" fill="#19334a"></rect><text class="lane-name" data-lane="merch" x="1150" y="42" dominant-baseline="central" text-anchor="middle">采购跟单员</text><rect x="1320" y="10" width="300" height="3120" rx="10" fill="#f2f6fc" stroke="#dce5eb"></rect><rect class="lane-head" data-lane-head="qc" x="1320" y="10" width="300" height="64" rx="9" fill="#19334a"></rect><text class="lane-name" data-lane="qc" x="1470" y="42" dominant-baseline="central" text-anchor="middle">QC</text><path class="edge " d="M 830 506.48248291015625 L 830 550.9999694824219 L 830 550.9999694824219 L 830 595.5174560546875"></path><path class="edge-hit" data-ci="0" d="M 830 506.48248291015625 L 830 550.9999694824219 L 830 550.9999694824219 L 830 595.5174560546875"></path><path class="edge " d="M 1150 303 L 1151 336 L 1151 373.1720881427073 L 510 372.4354413890603 L 510 399.4824829101562"></path><path class="edge-hit" data-ci="1" d="M 1150 303 L 1151 336 L 1151 373.1720881427073 L 510 372.4354413890603 L 510 399.4824829101562"></path><path class="edge " d="M 630 457.4824829101562 L 648 457.4824829101562 L 692 457.48248291015625 L 710 457.48248291015625"></path><path class="edge-hit" data-ci="2" d="M 630 457.4824829101562 L 648 457.4824829101562 L 692 457.48248291015625 L 710 457.48248291015625"></path><text class="edge-label " data-ci="2" x="670" y="451.4824829101562" style="font-size:18px" text-anchor="middle">邮寄</text><path class="edge " d="M 510 306.1510925292969 L 510 324.1510925292969 L 510 381.4824829101562 L 510 399.4824829101562"></path><path class="edge-hit" data-ci="3" d="M 510 306.1510925292969 L 510 324.1510925292969 L 510 381.4824829101562 L 510 399.4824829101562"></path><path class="edge " d="M 390 840 L 372 840 L 328 840 L 310 840"></path><path class="edge-hit" data-ci="4" d="M 390 840 L 372 840 L 328 840 L 310 840"></path><path class="edge " d="M 190 880 L 190 898 L 190 972.1373291015625 L 1012 972.1373291015625 L 1030 972.1373291015625"></path><path class="edge-hit" data-ci="5" d="M 190 880 L 190 898 L 190 972.1373291015625 L 1012 972.1373291015625 L 1030 972.1373291015625"></path><path class="edge " d="M 310 840 L 328 840 L 372 840 L 390 840"></path><path class="edge-hit" data-ci="6" d="M 310 840 L 328 840 L 372 840 L 390 840"></path><path class="edge " d="M 1150 1012.1373291015625 L 1150 1030.1373291015625 L 1150 1102 L 190 1102 L 190 1120"></path><path class="edge-hit" data-ci="7" d="M 1150 1012.1373291015625 L 1150 1030.1373291015625 L 1150 1102 L 190 1102 L 190 1120"></path><path class="edge " d="M 190 1200 L 190 1218 L 190 1242 L 190 1260"></path><path class="edge-hit" data-ci="8" d="M 190 1200 L 190 1218 L 190 1242 L 190 1260"></path><path class="edge " d="M 510 2710 L 510 2728 L 510 2812 L 510 2830"></path><path class="edge-hit" data-ci="9" d="M 510 2710 L 510 2728 L 510 2812 L 510 2830"></path><path class="edge " d="M 190 245.62385321100902 L 190 263.623853211009 L 190 290.957550048828 L 190 308.957550048828"></path><path class="edge-hit" data-ci="10" d="M 190 245.62385321100902 L 190 263.623853211009 L 190 290.957550048828 L 190 308.957550048828"></path><path class="edge " d="M 190 388.957550048828 L 190 406.957550048828 L 190 457.4824829101562 L 372 457.4824829101562 L 390 457.4824829101562"></path><path class="edge-hit" data-ci="11" d="M 190 388.957550048828 L 190 406.957550048828 L 190 457.4824829101562 L 372 457.4824829101562 L 390 457.4824829101562"></path><path class="edge " d="M 190 1360 L 190 1378 L 190 1412 L 510 1412 L 510 1430"></path><path class="edge-hit" data-ci="12" d="M 190 1360 L 190 1378 L 190 1412 L 510 1412 L 510 1430"></path><text class="edge-label " data-ci="12" x="319" y="1407" style="font-size:16px" text-anchor="middle">合格</text><path class="edge return" d="M 710 645.5174560546875 L 692 645.5174560546875 L 511 646 L 510 533.4824829101562 L 510 515.4824829101562"></path><path class="edge-hit" data-ci="13" d="M 710 645.5174560546875 L 692 645.5174560546875 L 511 646 L 510 533.4824829101562 L 510 515.4824829101562"></path><text class="edge-label ret" data-ci="13" x="588" y="679.4999694824219" style="font-size:16px" text-anchor="middle">不合格：客户QA反馈测试要求和样品修改意见</text><path class="edge " d="M 1150 1796 L 1150 1814 L 1150 1872 L 510 1872 L 510 1890"></path><path class="edge-hit" data-ci="14" d="M 1150 1796 L 1150 1814 L 1150 1872 L 510 1872 L 510 1890"></path><path class="edge return" d="M 70 1310 L 52 1310 L 52 972.1373291015625 L 1012 972.1373291015625 L 1030 972.1373291015625"></path><path class="edge-hit" data-ci="15" d="M 70 1310 L 52 1310 L 52 972.1373291015625 L 1012 972.1373291015625 L 1030 972.1373291015625"></path><text class="edge-label ret" data-ci="15" x="104" y="1269.0686645507812" style="font-size:17px" text-anchor="middle">不合格/有Fail点</text><path class="edge " d="M 1150 2759 L 1150 2777 L 1150 2828 L 1469 2828 L 1469 2846"></path><path class="edge-hit" data-ci="16" d="M 1150 2759 L 1150 2777 L 1150 2828 L 1469 2828 L 1469 2846"></path><path class="edge " d="M 630 2661 L 648 2661 L 1150 2661 L 1150 2679"></path><path class="edge-hit" data-ci="17" d="M 630 2661 L 648 2661 L 1150 2661 L 1150 2679"></path><path class="edge " d="M 510 1970 L 510 1988 L 510 2062 L 510 2080"></path><path class="edge-hit" data-ci="18" d="M 510 1970 L 510 1988 L 510 2062 L 510 2080"></path><path class="edge " d="M 630 1930 L 648 1930 L 832 1931 L 830 2032 L 830 2086"></path><path class="edge-hit" data-ci="19" d="M 630 1930 L 648 1930 L 832 1931 L 830 2032 L 830 2086"></path><text class="edge-label " data-ci="19" x="745" y="1924" style="font-size:16px" text-anchor="middle">邮寄</text><path class="edge " d="M 510 1510 L 510 1528 L 510 1552 L 510 1570"></path><path class="edge-hit" data-ci="20" d="M 510 1510 L 510 1528 L 510 1552 L 510 1570"></path><path class="edge " d="M 830 2166 L 830 2184 L 830 2252 L 830 2270"></path><path class="edge-hit" data-ci="21" d="M 830 2166 L 830 2184 L 830 2252 L 830 2270"></path><path class="edge return" d="M 710 2320 L 692 2320 L 692 1756 L 1012 1756 L 1030 1756"></path><path class="edge-hit" data-ci="22" d="M 710 2320 L 692 2320 L 692 1756 L 1012 1756 L 1030 1756"></path><text class="edge-label ret" data-ci="22" x="716" y="2286" style="font-size:16px" text-anchor="middle">不合格</text><path class="edge " d="M 510 2526 L 510 2544 L 510 2594 L 510 2612"></path><path class="edge-hit" data-ci="23" d="M 510 2526 L 510 2544 L 510 2594 L 510 2612"></path><path class="edge " d="M 830 2370 L 830 2388 L 830 2428 L 830 2446"></path><path class="edge-hit" data-ci="24" d="M 830 2370 L 830 2388 L 830 2428 L 830 2446"></path><text class="edge-label " data-ci="24" x="855" y="2412" style="font-size:16px" text-anchor="middle">合格</text><path class="edge " d="M 710 2486 L 692 2486 L 648 2486 L 630 2486"></path><path class="edge-hit" data-ci="25" d="M 710 2486 L 692 2486 L 648 2486 L 630 2486"></path><text class="edge-label " data-ci="25" x="670" y="2480" style="font-size:16px" text-anchor="middle">邮寄</text><path class="edge " d="M 830 695.5174560546875 L 830 713.5174560546875 L 830 840 L 648 840 L 630 840"></path><path class="edge-hit" data-ci="26" d="M 830 695.5174560546875 L 830 713.5174560546875 L 830 840 L 648 840 L 630 840"></path><text class="edge-label " data-ci="26" x="907" y="760.7587280273438" style="font-size:16px" text-anchor="middle">合格，提供测试要求</text><path class="edge " d="M 510 1650 L 510 1668 L 510 1698 L 1150 1698 L 1150 1716"></path><path class="edge-hit" data-ci="27" d="M 510 1650 L 510 1668 L 510 1698 L 1150 1698 L 1150 1716"></path><g class="node" data-id="n1" tabindex="0" role="button" aria-label="打样通知：采购跟单员发出打样通知，随附客户打样设计稿及说明，明确打样个数与完成日期。">
-        <rect class="box" x="70" y="129.62385321100902" width="240" height="116" rx="10" fill="#fff" stroke="#19334a" stroke-width="1"></rect>
-        <text x="190" y="163.62385321100902" text-anchor="middle">打样通知</text>
-        <text class="sub" x="190" y="185.62385321100902" text-anchor="middle">打样设计稿+其他说明</text><text class="sub" x="190" y="203.62385321100902" text-anchor="middle">打样个数</text><text class="sub" x="190" y="221.62385321100902" text-anchor="middle">完成日期</text>
+  </defs><rect x="40" y="10" width="300" height="3000" rx="10" fill="#f0f8f6" stroke="#dce5eb"></rect><rect class="lane-head" data-lane-head="business" x="40" y="10" width="300" height="64" rx="9" fill="#19334a"></rect><text class="lane-name" data-lane="business" x="190" y="42" dominant-baseline="central" text-anchor="middle">业务部门</text><rect x="360" y="10" width="300" height="3000" rx="10" fill="#f5f2fa" stroke="#dce5eb"></rect><rect class="lane-head" data-lane-head="qaOur" x="360" y="10" width="300" height="64" rx="9" fill="#19334a"></rect><text class="lane-name" data-lane="qaOur" x="510" y="42" dominant-baseline="central" text-anchor="middle">我方QA</text><rect x="680" y="10" width="300" height="3000" rx="10" fill="#f2f0fa" stroke="#dce5eb"></rect><rect class="lane-head" data-lane-head="qaClient" x="680" y="10" width="300" height="64" rx="9" fill="#19334a"></rect><text class="lane-name" data-lane="qaClient" x="830" y="42" dominant-baseline="central" text-anchor="middle">对方QA</text><rect x="1000" y="10" width="300" height="3000" rx="10" fill="#fff8ee" stroke="#dce5eb"></rect><rect class="lane-head" data-lane-head="merch" x="1000" y="10" width="300" height="64" rx="9" fill="#19334a"></rect><text class="lane-name" data-lane="merch" x="1150" y="42" dominant-baseline="central" text-anchor="middle">采购跟单员</text><rect x="1320" y="10" width="300" height="3000" rx="10" fill="#f2f6fc" stroke="#dce5eb"></rect><rect class="lane-head" data-lane-head="qc" x="1320" y="10" width="300" height="64" rx="9" fill="#19334a"></rect><text class="lane-name" data-lane="qc" x="1470" y="42" dominant-baseline="central" text-anchor="middle">QC</text><path class="edge " d="M 830 506.48 L 830 551 L 830 551 L 830 595.52"></path><path class="edge-hit" data-ci="0" d="M 830 506.48 L 830 551 L 830 551 L 830 595.52"></path><path class="edge " d="M 630 457.48 L 648 457.48 L 692 457.48 L 710 457.48"></path><path class="edge-hit" data-ci="1" d="M 630 457.48 L 648 457.48 L 692 457.48 L 710 457.48"></path><path class="edge " d="M 510 306.15 L 510 324.15 L 510 381.48 L 510 399.48"></path><path class="edge-hit" data-ci="2" d="M 510 306.15 L 510 324.15 L 510 381.48 L 510 399.48"></path><path class="edge " d="M 390 840 L 372 840 L 328 840 L 310 840"></path><path class="edge-hit" data-ci="3" d="M 390 840 L 372 840 L 328 840 L 310 840"></path><path class="edge " d="M 310 840 L 328 840 L 372 840 L 390 840"></path><path class="edge-hit" data-ci="4" d="M 310 840 L 328 840 L 372 840 L 390 840"></path><path class="edge " d="M 190 1200 L 190 1218 L 190 1242 L 190 1260"></path><path class="edge-hit" data-ci="5" d="M 190 1200 L 190 1218 L 190 1242 L 190 1260"></path><path class="edge " d="M 510 2710 L 510 2728 L 510 2812 L 510 2830"></path><path class="edge-hit" data-ci="6" d="M 510 2710 L 510 2728 L 510 2812 L 510 2830"></path><path class="edge " d="M 190 245.62 L 190 263.62 L 190 290.96 L 190 308.96"></path><path class="edge-hit" data-ci="7" d="M 190 245.62 L 190 263.62 L 190 290.96 L 190 308.96"></path><path class="edge return" d="M 310 1310 L 52 1310 L 52 972.14 L 1012 972.14 L 1012 974.14 L 1030 974.14"></path><path class="edge-hit" data-ci="8" d="M 310 1310 L 52 1310 L 52 972.14 L 1012 972.14 L 1012 974.14 L 1030 974.14"></path><text class="edge-label ret" data-ci="8" x="89" y="1098.07" style="font-size:16px" text-anchor="middle">不合格/有Fail点</text><path class="edge " d="M 1270 2750 L 1270 2777 L 1150 2777 L 1150 2828 L 1469 2828 L 1469 2886 L 1349 2886"></path><path class="edge-hit" data-ci="9" d="M 1270 2750 L 1270 2777 L 1150 2777 L 1150 2828 L 1469 2828 L 1469 2886 L 1349 2886"></path><path class="edge " d="M 630 2661 L 648 2661 L 1150 2661 L 1150 2750 L 1030 2750"></path><path class="edge-hit" data-ci="10" d="M 630 2661 L 648 2661 L 1150 2661 L 1150 2750 L 1030 2750"></path><path class="edge " d="M 510 1970 L 510 1988 L 510 2062 L 510 2080"></path><path class="edge-hit" data-ci="11" d="M 510 1970 L 510 1988 L 510 2062 L 510 2080"></path><path class="edge " d="M 510 1510 L 510 1528 L 510 1552 L 510 1570"></path><path class="edge-hit" data-ci="12" d="M 510 1510 L 510 1528 L 510 1552 L 510 1570"></path><path class="edge " d="M 830 2162 L 830 2184 L 830 2252 L 830 2270"></path><path class="edge-hit" data-ci="13" d="M 830 2162 L 830 2184 L 830 2252 L 830 2270"></path><path class="edge return" d="M 950 2320 L 692 2320 L 692 1756 L 1012 1756 L 1030 1756"></path><path class="edge-hit" data-ci="14" d="M 950 2320 L 692 2320 L 692 1756 L 1012 1756 L 1030 1756"></path><text class="edge-label ret" data-ci="14" x="709" y="2250" style="font-size:16px" text-anchor="middle">不合格</text><path class="edge " d="M 510 2526 L 510 2544 L 510 2594 L 510 2612"></path><path class="edge-hit" data-ci="15" d="M 510 2526 L 510 2544 L 510 2594 L 510 2612"></path><path class="edge " d="M 830 2370 L 830 2388 L 830 2428 L 830 2446"></path><path class="edge-hit" data-ci="16" d="M 830 2370 L 830 2388 L 830 2428 L 830 2446"></path><text class="edge-label " data-ci="16" x="811" y="2409" style="font-size:16px" text-anchor="middle">合格</text><path class="edge " d="M 710 2486 L 692 2486 L 648 2486 L 630 2486"></path><path class="edge-hit" data-ci="17" d="M 710 2486 L 692 2486 L 648 2486 L 630 2486"></path><path class="edge " d="M 1150 1014.14 L 1150 1032.1399999999999 L 1150 1102 L 190 1102 L 190 1120"></path><path class="edge-hit" data-ci="18" d="M 1150 1014.14 L 1150 1032.1399999999999 L 1150 1102 L 190 1102 L 190 1120"></path><path class="edge return" d="M 710 645.52 L 692 645.52 L 692 645 L 509 645 L 509 533.48 L 510 533.48 L 510 515.48"></path><path class="edge-hit" data-ci="19" d="M 710 645.52 L 692 645.52 L 692 645 L 509 645 L 509 533.48 L 510 533.48 L 510 515.48"></path><text class="edge-label ret" data-ci="19" x="545" y="668.5" style="font-size:16px" text-anchor="middle">不合格：客户QA反馈测试要求和样品修改意见</text><path class="edge " d="M 830 695.52 L 830 713.52 L 830 840 L 648 840 L 630 840"></path><path class="edge-hit" data-ci="20" d="M 830 695.52 L 830 713.52 L 830 840 L 648 840 L 630 840"></path><text class="edge-label " data-ci="20" x="809" y="787.76" style="font-size:16px" text-anchor="middle">合格</text><path class="edge " d="M 510 1650 L 510 1668 L 510 1698 L 1150 1698 L 1150 1716"></path><path class="edge-hit" data-ci="21" d="M 510 1650 L 510 1668 L 510 1698 L 1150 1698 L 1150 1716"></path><path class="edge " d="M 190 1360 L 190 1378 L 190 1470 L 372 1470 L 390 1470"></path><path class="edge-hit" data-ci="22" d="M 190 1360 L 190 1378 L 190 1470 L 372 1470 L 390 1470"></path><text class="edge-label " data-ci="22" x="209" y="1421" style="font-size:16px" text-anchor="middle">合格</text><path class="edge " d="M 1150 1796 L 1150 1814 L 1150 1872 L 510 1872 L 510 1890"></path><path class="edge-hit" data-ci="23" d="M 1150 1796 L 1150 1814 L 1150 1872 L 510 1872 L 510 1890"></path><path class="edge " d="M 630 1930 L 648 1930 L 648 2064 L 830 2064 L 830 2082"></path><path class="edge-hit" data-ci="24" d="M 630 1930 L 648 1930 L 648 2064 L 830 2064 L 830 2082"></path><path class="edge " d="M 190 880 L 190 898 L 190 916.14 L 1150 916.14 L 1150 934.14"></path><path class="edge-hit" data-ci="25" d="M 190 880 L 190 898 L 190 916.14 L 1150 916.14 L 1150 934.14"></path><path class="edge " d="M 1150 309 L 1150 327 L 1150 381.48 L 510 381.48 L 510 399.48"></path><path class="edge-hit" data-ci="26" d="M 1150 309 L 1150 327 L 1150 381.48 L 510 381.48 L 510 399.48"></path><path class="edge " d="M 190 388.96 L 190 406.96 L 190 457.48 L 372 457.48 L 390 457.48"></path><path class="edge-hit" data-ci="27" d="M 190 388.96 L 190 406.96 L 190 457.48 L 372 457.48 L 390 457.48"></path><g class="node" data-id="n1" tabindex="0" role="button" aria-label="打样通知：采购跟单员发出打样通知，随附客户打样设计稿及说明，明确打样个数与完成日期。">
+        <rect class="box" x="70" y="129.62" width="240" height="116" rx="10" fill="#fff" stroke="#19334a" stroke-width="1"></rect>
+        <text x="190" y="163.62" text-anchor="middle">打样通知</text>
+        <text class="sub" x="190" y="185.62" text-anchor="middle">打样设计稿+其他说明</text><text class="sub" x="190" y="203.62" text-anchor="middle">打样个数</text><text class="sub" x="190" y="221.62" text-anchor="middle">完成日期</text>
       </g><g class="node" data-id="n2" tabindex="0" role="button" aria-label="买手确认样：买手核对样衣款式、颜色、规格及辅料，确认后进入 QA 检验。">
-        <rect class="box" x="70" y="308.957550048828" width="240" height="80" rx="10" fill="#fff" stroke="#19334a" stroke-width="1"></rect>
-        <text x="190" y="342.957550048828" text-anchor="middle">买手确认样</text>
-        <text class="sub" x="190" y="364.957550048828" text-anchor="middle">款式/颜色/规格核对</text>
-      </g><g class="node" data-id="n3" tabindex="0" role="button" aria-label="QA样：采购跟单员提供 spec、我方 QA 提供 checklist，按 1/2 批次制作 QA样并寄送对方 QA；收到退回意">
-        <rect class="box" x="390" y="399.4824829101562" width="240" height="116" rx="10" fill="#fff" stroke="#19334a" stroke-width="1"></rect>
-        <text x="510" y="433.4824829101562" text-anchor="middle">QA样</text>
-        <text class="sub" x="510" y="455.4824829101562" text-anchor="middle">spec（采购负责）</text><text class="sub" x="510" y="473.4824829101562" text-anchor="middle">checklist（我方QA负责）</text><text class="sub" x="510" y="491.4824829101562" text-anchor="middle">批次数量</text>
+        <rect class="box" x="70" y="308.96" width="240" height="80" rx="10" fill="#fff" stroke="#19334a" stroke-width="1"></rect>
+        <text x="190" y="342.96" text-anchor="middle">买手确认样</text>
+        <text class="sub" x="190" y="364.96" text-anchor="middle">款式/颜色/规格核对</text>
+      </g><g class="node" data-id="n3" tabindex="0" role="button" aria-label="QA样：采购跟单员提供 spec、我方 QA 提供 checklist，按 1/2 批次制作 QA样并寄送对方 QA；收">
+        <rect class="box" x="390" y="399.48" width="240" height="116" rx="10" fill="#fff" stroke="#19334a" stroke-width="1"></rect>
+        <text x="510" y="433.48" text-anchor="middle">QA样</text>
+        <text class="sub" x="510" y="455.48" text-anchor="middle">spec（采购负责）</text><text class="sub" x="510" y="473.48" text-anchor="middle">checklist（我方QA负责）</text><text class="sub" x="510" y="491.48" text-anchor="middle">批次数量</text>
       </g><g class="node" data-id="nReceive" tabindex="0" role="button" aria-label="接收QA样：对方 QA 接收我方寄送的 QA样，对照 spec 与 checklist 检查样衣是否合格并反馈结论。">
-        <rect class="box" x="710" y="408.48248291015625" width="240" height="98" rx="10" fill="#fff" stroke="#19334a" stroke-width="1"></rect>
-        <text x="830" y="442.48248291015625" text-anchor="middle">接收QA样</text>
-        <text class="sub" x="830" y="464.48248291015625" text-anchor="middle">包含样品、spec、checklist</text><text class="sub" x="830" y="482.48248291015625" text-anchor="middle">检查是否合格</text>
-      </g><g class="node decision" data-id="dJudge" tabindex="0" role="button" aria-label="QA样是否合格：对方 QA 判定：合格（是）→转测试样由我方 QA 安排测试；不合格（否）→退回 QA样，附测试要求与样品修改意见（v1">
-        <polygon class="box" points="830,595.5174560546875 950,645.5174560546875 830,695.5174560546875 710,645.5174560546875" fill="#fff5e5" stroke="#b76544" stroke-width="1.5"></polygon>
-        <text x="830" y="641.5174560546875" text-anchor="middle">QA样是否合格</text>
-        <text class="sub" x="830" y="651.5174560546875" text-anchor="middle">合格/退回</text>
+        <rect class="box" x="710" y="408.48" width="240" height="98" rx="10" fill="#fff" stroke="#19334a" stroke-width="1"></rect>
+        <text x="830" y="442.48" text-anchor="middle">接收QA样</text>
+        <text class="sub" x="830" y="464.48" text-anchor="middle">包含样品、spec、checklist</text><text class="sub" x="830" y="482.48" text-anchor="middle">检查是否合格</text>
+      </g><g class="node decision" data-id="dJudge" tabindex="0" role="button" aria-label="QA样是否合格：对方 QA 判定：合格（是）→转测试样由我方 QA 安排测试；不合格（否）→退回 QA样，附测试要求与样">
+        <polygon class="box" points="830,595.52 950,645.52 830,695.52 710,645.52" fill="#fff5e5" stroke="#b76544" stroke-width="1.5"></polygon>
+        <text x="830" y="641.52" text-anchor="middle">QA样是否合格</text>
+        <text class="sub" x="830" y="651.52" text-anchor="middle">合格/退回</text>
       </g><g class="node" data-id="n4" tabindex="0" role="button" aria-label="进行测验样的测试：我方 QA 与实验室对接安排样品测试并记录结果。">
         <rect class="box" x="70" y="1120" width="240" height="80" rx="10" fill="#fff" stroke="#19334a" stroke-width="1"></rect>
         <text x="190" y="1154" text-anchor="middle">进行测验样的测试</text>
         <text class="sub" x="190" y="1176" text-anchor="middle">与实验室对接</text>
       </g><g class="node" data-id="nSpec" tabindex="0" role="button" aria-label="提供spec：采购跟单员依据客户设计稿整理并提供 QA样 spec（规格、尺寸、物料等）">
-        <rect class="box" x="1030" y="223" width="240" height="80" rx="10" fill="#fff" stroke="#19334a" stroke-width="1"></rect>
-        <text x="1150" y="257" text-anchor="middle">提供spec</text>
+        <rect class="box" x="1030" y="229" width="240" height="80" rx="10" fill="#fff" stroke="#19334a" stroke-width="1"></rect>
+        <text x="1150" y="263" text-anchor="middle">提供spec</text>
         
       </g><g class="node" data-id="n17034" tabindex="0" role="button" aria-label="checklist：请填写节点说明。">
-        <rect class="box" x="390" y="226.15109252929688" width="240" height="80" rx="10" fill="#fff" stroke="#19334a" stroke-width="1"></rect>
-        <text x="510" y="260.1510925292969" text-anchor="middle">checklist</text>
+        <rect class="box" x="390" y="226.15" width="240" height="80" rx="10" fill="#fff" stroke="#19334a" stroke-width="1"></rect>
+        <text x="510" y="260.15" text-anchor="middle">checklist</text>
         
       </g><g class="node" data-id="n55542" tabindex="0" role="button" aria-label="确定测试样数量：">
         <rect class="box" x="390" y="800" width="240" height="80" rx="10" fill="#fff" stroke="#19334a" stroke-width="1"></rect>
@@ -193,8 +193,8 @@ details textarea{min-height:150px;font-family:Consolas,Monaco,monospace;font-siz
         <text x="190" y="834" text-anchor="middle">确定测试样数量</text>
         <text class="sub" x="190" y="856" text-anchor="middle">与我方QA对接确定</text>
       </g><g class="node" data-id="n12112" tabindex="0" role="button" aria-label="采购对应数量的测试样样品：">
-        <rect class="box" x="1030" y="932.1373291015625" width="240" height="80" rx="10" fill="#fff" stroke="#19334a" stroke-width="1"></rect>
-        <text x="1150" y="966.1373291015625" text-anchor="middle">采购对应数量的测试样样品</text>
+        <rect class="box" x="1030" y="934.14" width="240" height="80" rx="10" fill="#fff" stroke="#19334a" stroke-width="1"></rect>
+        <text x="1150" y="968.14" text-anchor="middle">采购对应数量的测试样样品</text>
         
       </g><g class="node decision" data-id="d86934" tabindex="0" role="button" aria-label="测试样是否合格？：判断节点：是 → 继续下一步；否 → 退回修改。可将连线的 label 设为「是」或「否」。">
         <polygon class="box" points="190,1260 310,1310 190,1360 70,1310" fill="#fff5e5" stroke="#b76544" stroke-width="1.5"></polygon>
@@ -217,8 +217,8 @@ details textarea{min-height:150px;font-family:Consolas,Monaco,monospace;font-siz
         <text x="510" y="2114" text-anchor="middle">上传信息</text>
         <text class="sub" x="510" y="2136" text-anchor="middle">checklist/artwork/测试报告</text><text class="sub" x="510" y="2154" text-anchor="middle">上传到我系统和对方DSS</text>
       </g><g class="node" data-id="n4657" tabindex="0" role="button" aria-label="签样入库：请填写节点说明。">
-        <rect class="box" x="1030" y="2679" width="240" height="80" rx="10" fill="#fff" stroke="#19334a" stroke-width="1"></rect>
-        <text x="1150" y="2713" text-anchor="middle">签样入库</text>
+        <rect class="box" x="1030" y="2710" width="240" height="80" rx="10" fill="#fff" stroke="#19334a" stroke-width="1"></rect>
+        <text x="1150" y="2744" text-anchor="middle">签样入库</text>
         
       </g><g class="node" data-id="n87508" tabindex="0" role="button" aria-label="记录签样有效期/测试有效期：请填写节点说明。">
         <rect class="box" x="390" y="2612" width="240" height="98" rx="10" fill="#fff" stroke="#19334a" stroke-width="1"></rect>
@@ -233,8 +233,8 @@ details textarea{min-height:150px;font-family:Consolas,Monaco,monospace;font-siz
         <text x="510" y="2864" text-anchor="middle">有效期提前45天通知QA</text>
         
       </g><g class="node" data-id="n51381" tabindex="0" role="button" aria-label="接收我方QA寄出的签样：请填写节点说明。">
-        <rect class="box" x="710" y="2086" width="240" height="80" rx="10" fill="#fff" stroke="#19334a" stroke-width="1"></rect>
-        <text x="830" y="2120" text-anchor="middle">接收我方QA寄出的签样</text>
+        <rect class="box" x="710" y="2082" width="240" height="80" rx="10" fill="#fff" stroke="#19334a" stroke-width="1"></rect>
+        <text x="830" y="2116" text-anchor="middle">接收我方QA寄出的签样</text>
         
       </g><g class="node" data-id="n66396" tabindex="0" role="button" aria-label="接收签样：请填写节点说明。">
         <rect class="box" x="390" y="1890" width="240" height="80" rx="10" fill="#fff" stroke="#19334a" stroke-width="1"></rect>
@@ -275,7 +275,7 @@ details textarea{min-height:150px;font-family:Consolas,Monaco,monospace;font-siz
         <button class="danger" data-del-edge="0" style="padding:3px 7px">删</button></div>
         <div style="padding:0 0 6px 2px;display:flex;gap:4px;align-items:center"><input data-ci="0" data-field="label" value="" placeholder="分支：是 / 否 / 说明" style="padding:4px 7px"><button data-branch="0" data-v="是" style="padding:3px 7px">是</button><button data-branch="0" data-v="否" style="padding:3px 7px">否</button></div>
         <div style="padding:0 0 6px 2px;display:flex;gap:4px;align-items:center;flex-wrap:wrap"><button data-add-point="0" style="padding:3px 7px">＋拐点</button><button data-list-points="0" style="padding:3px 7px">删拐点</button><button data-reset-edge="0" style="padding:3px 7px">重置位置</button><span style="font-size:11px;color:#607283">字号</span><input type="number" min="8" max="24" step="1" data-ci="0" data-field="labelSize" value="10" style="width:54px;padding:3px 6px"></div>
-        <div class="row" data-edge-row="1"><span class="nm">提供spec → QA样</span>
+        <div class="row" data-edge-row="1"><span class="nm">QA样 → 接收QA样</span>
         <select data-ci="1" data-field="type" style="width:76px;padding:3px">
           <option value="normal" selected="">实线</option>
           <option value="return">退回</option>
@@ -284,16 +284,16 @@ details textarea{min-height:150px;font-family:Consolas,Monaco,monospace;font-siz
         <button class="danger" data-del-edge="1" style="padding:3px 7px">删</button></div>
         <div style="padding:0 0 6px 2px;display:flex;gap:4px;align-items:center"><input data-ci="1" data-field="label" value="" placeholder="分支：是 / 否 / 说明" style="padding:4px 7px"><button data-branch="1" data-v="是" style="padding:3px 7px">是</button><button data-branch="1" data-v="否" style="padding:3px 7px">否</button></div>
         <div style="padding:0 0 6px 2px;display:flex;gap:4px;align-items:center;flex-wrap:wrap"><button data-add-point="1" style="padding:3px 7px">＋拐点</button><button data-list-points="1" style="padding:3px 7px">删拐点</button><button data-reset-edge="1" style="padding:3px 7px">重置位置</button><span style="font-size:11px;color:#607283">字号</span><input type="number" min="8" max="24" step="1" data-ci="1" data-field="labelSize" value="10" style="width:54px;padding:3px 6px"></div>
-        <div class="row" data-edge-row="2"><span class="nm">QA样 → 接收QA样</span>
+        <div class="row" data-edge-row="2"><span class="nm">checklist → QA样</span>
         <select data-ci="2" data-field="type" style="width:76px;padding:3px">
           <option value="normal" selected="">实线</option>
           <option value="return">退回</option>
           <option value="accent">强调</option>
         </select>
         <button class="danger" data-del-edge="2" style="padding:3px 7px">删</button></div>
-        <div style="padding:0 0 6px 2px;display:flex;gap:4px;align-items:center"><input data-ci="2" data-field="label" value="邮寄" placeholder="分支：是 / 否 / 说明" style="padding:4px 7px"><button data-branch="2" data-v="是" style="padding:3px 7px">是</button><button data-branch="2" data-v="否" style="padding:3px 7px">否</button></div>
-        <div style="padding:0 0 6px 2px;display:flex;gap:4px;align-items:center;flex-wrap:wrap"><button data-add-point="2" style="padding:3px 7px">＋拐点</button><button data-list-points="2" style="padding:3px 7px">删拐点</button><button data-reset-edge="2" style="padding:3px 7px">重置位置</button><span style="font-size:11px;color:#607283">字号</span><input type="number" min="8" max="24" step="1" data-ci="2" data-field="labelSize" value="18" style="width:54px;padding:3px 6px"></div>
-        <div class="row" data-edge-row="3"><span class="nm">checklist → QA样</span>
+        <div style="padding:0 0 6px 2px;display:flex;gap:4px;align-items:center"><input data-ci="2" data-field="label" value="" placeholder="分支：是 / 否 / 说明" style="padding:4px 7px"><button data-branch="2" data-v="是" style="padding:3px 7px">是</button><button data-branch="2" data-v="否" style="padding:3px 7px">否</button></div>
+        <div style="padding:0 0 6px 2px;display:flex;gap:4px;align-items:center;flex-wrap:wrap"><button data-add-point="2" style="padding:3px 7px">＋拐点</button><button data-list-points="2" style="padding:3px 7px">删拐点</button><button data-reset-edge="2" style="padding:3px 7px">重置位置</button><span style="font-size:11px;color:#607283">字号</span><input type="number" min="8" max="24" step="1" data-ci="2" data-field="labelSize" value="10" style="width:54px;padding:3px 6px"></div>
+        <div class="row" data-edge-row="3"><span class="nm">确定测试样数量 → 确定测试样数量</span>
         <select data-ci="3" data-field="type" style="width:76px;padding:3px">
           <option value="normal" selected="">实线</option>
           <option value="return">退回</option>
@@ -311,7 +311,7 @@ details textarea{min-height:150px;font-family:Consolas,Monaco,monospace;font-siz
         <button class="danger" data-del-edge="4" style="padding:3px 7px">删</button></div>
         <div style="padding:0 0 6px 2px;display:flex;gap:4px;align-items:center"><input data-ci="4" data-field="label" value="" placeholder="分支：是 / 否 / 说明" style="padding:4px 7px"><button data-branch="4" data-v="是" style="padding:3px 7px">是</button><button data-branch="4" data-v="否" style="padding:3px 7px">否</button></div>
         <div style="padding:0 0 6px 2px;display:flex;gap:4px;align-items:center;flex-wrap:wrap"><button data-add-point="4" style="padding:3px 7px">＋拐点</button><button data-list-points="4" style="padding:3px 7px">删拐点</button><button data-reset-edge="4" style="padding:3px 7px">重置位置</button><span style="font-size:11px;color:#607283">字号</span><input type="number" min="8" max="24" step="1" data-ci="4" data-field="labelSize" value="10" style="width:54px;padding:3px 6px"></div>
-        <div class="row" data-edge-row="5"><span class="nm">确定测试样数量 → 采购对应数量的测试样样品</span>
+        <div class="row" data-edge-row="5"><span class="nm">进行测验样的测试 → 测试样是否合格？</span>
         <select data-ci="5" data-field="type" style="width:76px;padding:3px">
           <option value="normal" selected="">实线</option>
           <option value="return">退回</option>
@@ -320,7 +320,7 @@ details textarea{min-height:150px;font-family:Consolas,Monaco,monospace;font-siz
         <button class="danger" data-del-edge="5" style="padding:3px 7px">删</button></div>
         <div style="padding:0 0 6px 2px;display:flex;gap:4px;align-items:center"><input data-ci="5" data-field="label" value="" placeholder="分支：是 / 否 / 说明" style="padding:4px 7px"><button data-branch="5" data-v="是" style="padding:3px 7px">是</button><button data-branch="5" data-v="否" style="padding:3px 7px">否</button></div>
         <div style="padding:0 0 6px 2px;display:flex;gap:4px;align-items:center;flex-wrap:wrap"><button data-add-point="5" style="padding:3px 7px">＋拐点</button><button data-list-points="5" style="padding:3px 7px">删拐点</button><button data-reset-edge="5" style="padding:3px 7px">重置位置</button><span style="font-size:11px;color:#607283">字号</span><input type="number" min="8" max="24" step="1" data-ci="5" data-field="labelSize" value="10" style="width:54px;padding:3px 6px"></div>
-        <div class="row" data-edge-row="6"><span class="nm">确定测试样数量 → 确定测试样数量</span>
+        <div class="row" data-edge-row="6"><span class="nm">记录签样有效期/测试有效期 → 有效期提前45天通知QA</span>
         <select data-ci="6" data-field="type" style="width:76px;padding:3px">
           <option value="normal" selected="">实线</option>
           <option value="return">退回</option>
@@ -329,7 +329,7 @@ details textarea{min-height:150px;font-family:Consolas,Monaco,monospace;font-siz
         <button class="danger" data-del-edge="6" style="padding:3px 7px">删</button></div>
         <div style="padding:0 0 6px 2px;display:flex;gap:4px;align-items:center"><input data-ci="6" data-field="label" value="" placeholder="分支：是 / 否 / 说明" style="padding:4px 7px"><button data-branch="6" data-v="是" style="padding:3px 7px">是</button><button data-branch="6" data-v="否" style="padding:3px 7px">否</button></div>
         <div style="padding:0 0 6px 2px;display:flex;gap:4px;align-items:center;flex-wrap:wrap"><button data-add-point="6" style="padding:3px 7px">＋拐点</button><button data-list-points="6" style="padding:3px 7px">删拐点</button><button data-reset-edge="6" style="padding:3px 7px">重置位置</button><span style="font-size:11px;color:#607283">字号</span><input type="number" min="8" max="24" step="1" data-ci="6" data-field="labelSize" value="10" style="width:54px;padding:3px 6px"></div>
-        <div class="row" data-edge-row="7"><span class="nm">采购对应数量的测试样样品 → 进行测验样的测试</span>
+        <div class="row" data-edge-row="7"><span class="nm">打样通知 → 买手确认样</span>
         <select data-ci="7" data-field="type" style="width:76px;padding:3px">
           <option value="normal" selected="">实线</option>
           <option value="return">退回</option>
@@ -338,16 +338,16 @@ details textarea{min-height:150px;font-family:Consolas,Monaco,monospace;font-siz
         <button class="danger" data-del-edge="7" style="padding:3px 7px">删</button></div>
         <div style="padding:0 0 6px 2px;display:flex;gap:4px;align-items:center"><input data-ci="7" data-field="label" value="" placeholder="分支：是 / 否 / 说明" style="padding:4px 7px"><button data-branch="7" data-v="是" style="padding:3px 7px">是</button><button data-branch="7" data-v="否" style="padding:3px 7px">否</button></div>
         <div style="padding:0 0 6px 2px;display:flex;gap:4px;align-items:center;flex-wrap:wrap"><button data-add-point="7" style="padding:3px 7px">＋拐点</button><button data-list-points="7" style="padding:3px 7px">删拐点</button><button data-reset-edge="7" style="padding:3px 7px">重置位置</button><span style="font-size:11px;color:#607283">字号</span><input type="number" min="8" max="24" step="1" data-ci="7" data-field="labelSize" value="10" style="width:54px;padding:3px 6px"></div>
-        <div class="row" data-edge-row="8"><span class="nm">进行测验样的测试 → 测试样是否合格？</span>
+        <div class="row" data-edge-row="8"><span class="nm">测试样是否合格？ → 采购对应数量的测试样样品</span>
         <select data-ci="8" data-field="type" style="width:76px;padding:3px">
-          <option value="normal" selected="">实线</option>
-          <option value="return">退回</option>
+          <option value="normal">实线</option>
+          <option value="return" selected="">退回</option>
           <option value="accent">强调</option>
         </select>
         <button class="danger" data-del-edge="8" style="padding:3px 7px">删</button></div>
-        <div style="padding:0 0 6px 2px;display:flex;gap:4px;align-items:center"><input data-ci="8" data-field="label" value="" placeholder="分支：是 / 否 / 说明" style="padding:4px 7px"><button data-branch="8" data-v="是" style="padding:3px 7px">是</button><button data-branch="8" data-v="否" style="padding:3px 7px">否</button></div>
-        <div style="padding:0 0 6px 2px;display:flex;gap:4px;align-items:center;flex-wrap:wrap"><button data-add-point="8" style="padding:3px 7px">＋拐点</button><button data-list-points="8" style="padding:3px 7px">删拐点</button><button data-reset-edge="8" style="padding:3px 7px">重置位置</button><span style="font-size:11px;color:#607283">字号</span><input type="number" min="8" max="24" step="1" data-ci="8" data-field="labelSize" value="10" style="width:54px;padding:3px 6px"></div>
-        <div class="row" data-edge-row="9"><span class="nm">记录签样有效期/测试有效期 → 有效期提前45天通知QA</span>
+        <div style="padding:0 0 6px 2px;display:flex;gap:4px;align-items:center"><input data-ci="8" data-field="label" value="不合格/有Fail点" placeholder="分支：是 / 否 / 说明" style="padding:4px 7px"><button data-branch="8" data-v="是" style="padding:3px 7px">是</button><button data-branch="8" data-v="否" style="padding:3px 7px">否</button></div>
+        <div style="padding:0 0 6px 2px;display:flex;gap:4px;align-items:center;flex-wrap:wrap"><button data-add-point="8" style="padding:3px 7px">＋拐点</button><button data-list-points="8" style="padding:3px 7px">删拐点</button><button data-reset-edge="8" style="padding:3px 7px">重置位置</button><span style="font-size:11px;color:#607283">字号</span><input type="number" min="8" max="24" step="1" data-ci="8" data-field="labelSize" value="16" style="width:54px;padding:3px 6px"></div>
+        <div class="row" data-edge-row="9"><span class="nm">签样入库 → QC验货</span>
         <select data-ci="9" data-field="type" style="width:76px;padding:3px">
           <option value="normal" selected="">实线</option>
           <option value="return">退回</option>
@@ -356,7 +356,7 @@ details textarea{min-height:150px;font-family:Consolas,Monaco,monospace;font-siz
         <button class="danger" data-del-edge="9" style="padding:3px 7px">删</button></div>
         <div style="padding:0 0 6px 2px;display:flex;gap:4px;align-items:center"><input data-ci="9" data-field="label" value="" placeholder="分支：是 / 否 / 说明" style="padding:4px 7px"><button data-branch="9" data-v="是" style="padding:3px 7px">是</button><button data-branch="9" data-v="否" style="padding:3px 7px">否</button></div>
         <div style="padding:0 0 6px 2px;display:flex;gap:4px;align-items:center;flex-wrap:wrap"><button data-add-point="9" style="padding:3px 7px">＋拐点</button><button data-list-points="9" style="padding:3px 7px">删拐点</button><button data-reset-edge="9" style="padding:3px 7px">重置位置</button><span style="font-size:11px;color:#607283">字号</span><input type="number" min="8" max="24" step="1" data-ci="9" data-field="labelSize" value="10" style="width:54px;padding:3px 6px"></div>
-        <div class="row" data-edge-row="10"><span class="nm">打样通知 → 买手确认样</span>
+        <div class="row" data-edge-row="10"><span class="nm">记录签样有效期/测试有效期 → 签样入库</span>
         <select data-ci="10" data-field="type" style="width:76px;padding:3px">
           <option value="normal" selected="">实线</option>
           <option value="return">退回</option>
@@ -365,7 +365,7 @@ details textarea{min-height:150px;font-family:Consolas,Monaco,monospace;font-siz
         <button class="danger" data-del-edge="10" style="padding:3px 7px">删</button></div>
         <div style="padding:0 0 6px 2px;display:flex;gap:4px;align-items:center"><input data-ci="10" data-field="label" value="" placeholder="分支：是 / 否 / 说明" style="padding:4px 7px"><button data-branch="10" data-v="是" style="padding:3px 7px">是</button><button data-branch="10" data-v="否" style="padding:3px 7px">否</button></div>
         <div style="padding:0 0 6px 2px;display:flex;gap:4px;align-items:center;flex-wrap:wrap"><button data-add-point="10" style="padding:3px 7px">＋拐点</button><button data-list-points="10" style="padding:3px 7px">删拐点</button><button data-reset-edge="10" style="padding:3px 7px">重置位置</button><span style="font-size:11px;color:#607283">字号</span><input type="number" min="8" max="24" step="1" data-ci="10" data-field="labelSize" value="10" style="width:54px;padding:3px 6px"></div>
-        <div class="row" data-edge-row="11"><span class="nm">买手确认样 → QA样</span>
+        <div class="row" data-edge-row="11"><span class="nm">接收签样 → 上传信息</span>
         <select data-ci="11" data-field="type" style="width:76px;padding:3px">
           <option value="normal" selected="">实线</option>
           <option value="return">退回</option>
@@ -374,52 +374,52 @@ details textarea{min-height:150px;font-family:Consolas,Monaco,monospace;font-siz
         <button class="danger" data-del-edge="11" style="padding:3px 7px">删</button></div>
         <div style="padding:0 0 6px 2px;display:flex;gap:4px;align-items:center"><input data-ci="11" data-field="label" value="" placeholder="分支：是 / 否 / 说明" style="padding:4px 7px"><button data-branch="11" data-v="是" style="padding:3px 7px">是</button><button data-branch="11" data-v="否" style="padding:3px 7px">否</button></div>
         <div style="padding:0 0 6px 2px;display:flex;gap:4px;align-items:center;flex-wrap:wrap"><button data-add-point="11" style="padding:3px 7px">＋拐点</button><button data-list-points="11" style="padding:3px 7px">删拐点</button><button data-reset-edge="11" style="padding:3px 7px">重置位置</button><span style="font-size:11px;color:#607283">字号</span><input type="number" min="8" max="24" step="1" data-ci="11" data-field="labelSize" value="10" style="width:54px;padding:3px 6px"></div>
-        <div class="row" data-edge-row="12"><span class="nm">测试样是否合格？ → 接收测试报告</span>
+        <div class="row" data-edge-row="12"><span class="nm">接收测试报告 → 确定签样个数</span>
         <select data-ci="12" data-field="type" style="width:76px;padding:3px">
           <option value="normal" selected="">实线</option>
           <option value="return">退回</option>
           <option value="accent">强调</option>
         </select>
         <button class="danger" data-del-edge="12" style="padding:3px 7px">删</button></div>
-        <div style="padding:0 0 6px 2px;display:flex;gap:4px;align-items:center"><input data-ci="12" data-field="label" value="合格" placeholder="分支：是 / 否 / 说明" style="padding:4px 7px"><button data-branch="12" data-v="是" style="padding:3px 7px">是</button><button data-branch="12" data-v="否" style="padding:3px 7px">否</button></div>
-        <div style="padding:0 0 6px 2px;display:flex;gap:4px;align-items:center;flex-wrap:wrap"><button data-add-point="12" style="padding:3px 7px">＋拐点</button><button data-list-points="12" style="padding:3px 7px">删拐点</button><button data-reset-edge="12" style="padding:3px 7px">重置位置</button><span style="font-size:11px;color:#607283">字号</span><input type="number" min="8" max="24" step="1" data-ci="12" data-field="labelSize" value="16" style="width:54px;padding:3px 6px"></div>
-        <div class="row" data-edge-row="13"><span class="nm">QA样是否合格 → QA样</span>
+        <div style="padding:0 0 6px 2px;display:flex;gap:4px;align-items:center"><input data-ci="12" data-field="label" value="" placeholder="分支：是 / 否 / 说明" style="padding:4px 7px"><button data-branch="12" data-v="是" style="padding:3px 7px">是</button><button data-branch="12" data-v="否" style="padding:3px 7px">否</button></div>
+        <div style="padding:0 0 6px 2px;display:flex;gap:4px;align-items:center;flex-wrap:wrap"><button data-add-point="12" style="padding:3px 7px">＋拐点</button><button data-list-points="12" style="padding:3px 7px">删拐点</button><button data-reset-edge="12" style="padding:3px 7px">重置位置</button><span style="font-size:11px;color:#607283">字号</span><input type="number" min="8" max="24" step="1" data-ci="12" data-field="labelSize" value="10" style="width:54px;padding:3px 6px"></div>
+        <div class="row" data-edge-row="13"><span class="nm">接收我方QA寄出的签样 → 签样是否合格？</span>
         <select data-ci="13" data-field="type" style="width:76px;padding:3px">
-          <option value="normal">实线</option>
-          <option value="return" selected="">退回</option>
-          <option value="accent">强调</option>
-        </select>
-        <button class="danger" data-del-edge="13" style="padding:3px 7px">删</button></div>
-        <div style="padding:0 0 6px 2px;display:flex;gap:4px;align-items:center"><input data-ci="13" data-field="label" value="不合格：客户QA反馈测试要求和样品修改意见" placeholder="分支：是 / 否 / 说明" style="padding:4px 7px"><button data-branch="13" data-v="是" style="padding:3px 7px">是</button><button data-branch="13" data-v="否" style="padding:3px 7px">否</button></div>
-        <div style="padding:0 0 6px 2px;display:flex;gap:4px;align-items:center;flex-wrap:wrap"><button data-add-point="13" style="padding:3px 7px">＋拐点</button><button data-list-points="13" style="padding:3px 7px">删拐点</button><button data-reset-edge="13" style="padding:3px 7px">重置位置</button><span style="font-size:11px;color:#607283">字号</span><input type="number" min="8" max="24" step="1" data-ci="13" data-field="labelSize" value="16" style="width:54px;padding:3px 6px"></div>
-        <div class="row" data-edge-row="14"><span class="nm">采购签样 → 接收签样</span>
-        <select data-ci="14" data-field="type" style="width:76px;padding:3px">
           <option value="normal" selected="">实线</option>
           <option value="return">退回</option>
           <option value="accent">强调</option>
         </select>
-        <button class="danger" data-del-edge="14" style="padding:3px 7px">删</button></div>
-        <div style="padding:0 0 6px 2px;display:flex;gap:4px;align-items:center"><input data-ci="14" data-field="label" value="" placeholder="分支：是 / 否 / 说明" style="padding:4px 7px"><button data-branch="14" data-v="是" style="padding:3px 7px">是</button><button data-branch="14" data-v="否" style="padding:3px 7px">否</button></div>
-        <div style="padding:0 0 6px 2px;display:flex;gap:4px;align-items:center;flex-wrap:wrap"><button data-add-point="14" style="padding:3px 7px">＋拐点</button><button data-list-points="14" style="padding:3px 7px">删拐点</button><button data-reset-edge="14" style="padding:3px 7px">重置位置</button><span style="font-size:11px;color:#607283">字号</span><input type="number" min="8" max="24" step="1" data-ci="14" data-field="labelSize" value="10" style="width:54px;padding:3px 6px"></div>
-        <div class="row" data-edge-row="15"><span class="nm">测试样是否合格？ → 采购对应数量的测试样样品</span>
-        <select data-ci="15" data-field="type" style="width:76px;padding:3px">
+        <button class="danger" data-del-edge="13" style="padding:3px 7px">删</button></div>
+        <div style="padding:0 0 6px 2px;display:flex;gap:4px;align-items:center"><input data-ci="13" data-field="label" value="" placeholder="分支：是 / 否 / 说明" style="padding:4px 7px"><button data-branch="13" data-v="是" style="padding:3px 7px">是</button><button data-branch="13" data-v="否" style="padding:3px 7px">否</button></div>
+        <div style="padding:0 0 6px 2px;display:flex;gap:4px;align-items:center;flex-wrap:wrap"><button data-add-point="13" style="padding:3px 7px">＋拐点</button><button data-list-points="13" style="padding:3px 7px">删拐点</button><button data-reset-edge="13" style="padding:3px 7px">重置位置</button><span style="font-size:11px;color:#607283">字号</span><input type="number" min="8" max="24" step="1" data-ci="13" data-field="labelSize" value="10" style="width:54px;padding:3px 6px"></div>
+        <div class="row" data-edge-row="14"><span class="nm">签样是否合格？ → 采购签样</span>
+        <select data-ci="14" data-field="type" style="width:76px;padding:3px">
           <option value="normal">实线</option>
           <option value="return" selected="">退回</option>
           <option value="accent">强调</option>
         </select>
+        <button class="danger" data-del-edge="14" style="padding:3px 7px">删</button></div>
+        <div style="padding:0 0 6px 2px;display:flex;gap:4px;align-items:center"><input data-ci="14" data-field="label" value="不合格" placeholder="分支：是 / 否 / 说明" style="padding:4px 7px"><button data-branch="14" data-v="是" style="padding:3px 7px">是</button><button data-branch="14" data-v="否" style="padding:3px 7px">否</button></div>
+        <div style="padding:0 0 6px 2px;display:flex;gap:4px;align-items:center;flex-wrap:wrap"><button data-add-point="14" style="padding:3px 7px">＋拐点</button><button data-list-points="14" style="padding:3px 7px">删拐点</button><button data-reset-edge="14" style="padding:3px 7px">重置位置</button><span style="font-size:11px;color:#607283">字号</span><input type="number" min="8" max="24" step="1" data-ci="14" data-field="labelSize" value="16" style="width:54px;padding:3px 6px"></div>
+        <div class="row" data-edge-row="15"><span class="nm">接收对方QA寄回的签样 → 记录签样有效期/测试有效期</span>
+        <select data-ci="15" data-field="type" style="width:76px;padding:3px">
+          <option value="normal" selected="">实线</option>
+          <option value="return">退回</option>
+          <option value="accent">强调</option>
+        </select>
         <button class="danger" data-del-edge="15" style="padding:3px 7px">删</button></div>
-        <div style="padding:0 0 6px 2px;display:flex;gap:4px;align-items:center"><input data-ci="15" data-field="label" value="不合格/有Fail点" placeholder="分支：是 / 否 / 说明" style="padding:4px 7px"><button data-branch="15" data-v="是" style="padding:3px 7px">是</button><button data-branch="15" data-v="否" style="padding:3px 7px">否</button></div>
-        <div style="padding:0 0 6px 2px;display:flex;gap:4px;align-items:center;flex-wrap:wrap"><button data-add-point="15" style="padding:3px 7px">＋拐点</button><button data-list-points="15" style="padding:3px 7px">删拐点</button><button data-reset-edge="15" style="padding:3px 7px">重置位置</button><span style="font-size:11px;color:#607283">字号</span><input type="number" min="8" max="24" step="1" data-ci="15" data-field="labelSize" value="17" style="width:54px;padding:3px 6px"></div>
-        <div class="row" data-edge-row="16"><span class="nm">签样入库 → QC验货</span>
+        <div style="padding:0 0 6px 2px;display:flex;gap:4px;align-items:center"><input data-ci="15" data-field="label" value="" placeholder="分支：是 / 否 / 说明" style="padding:4px 7px"><button data-branch="15" data-v="是" style="padding:3px 7px">是</button><button data-branch="15" data-v="否" style="padding:3px 7px">否</button></div>
+        <div style="padding:0 0 6px 2px;display:flex;gap:4px;align-items:center;flex-wrap:wrap"><button data-add-point="15" style="padding:3px 7px">＋拐点</button><button data-list-points="15" style="padding:3px 7px">删拐点</button><button data-reset-edge="15" style="padding:3px 7px">重置位置</button><span style="font-size:11px;color:#607283">字号</span><input type="number" min="8" max="24" step="1" data-ci="15" data-field="labelSize" value="10" style="width:54px;padding:3px 6px"></div>
+        <div class="row" data-edge-row="16"><span class="nm">签样是否合格？ → 签字并寄回签样</span>
         <select data-ci="16" data-field="type" style="width:76px;padding:3px">
           <option value="normal" selected="">实线</option>
           <option value="return">退回</option>
           <option value="accent">强调</option>
         </select>
         <button class="danger" data-del-edge="16" style="padding:3px 7px">删</button></div>
-        <div style="padding:0 0 6px 2px;display:flex;gap:4px;align-items:center"><input data-ci="16" data-field="label" value="" placeholder="分支：是 / 否 / 说明" style="padding:4px 7px"><button data-branch="16" data-v="是" style="padding:3px 7px">是</button><button data-branch="16" data-v="否" style="padding:3px 7px">否</button></div>
-        <div style="padding:0 0 6px 2px;display:flex;gap:4px;align-items:center;flex-wrap:wrap"><button data-add-point="16" style="padding:3px 7px">＋拐点</button><button data-list-points="16" style="padding:3px 7px">删拐点</button><button data-reset-edge="16" style="padding:3px 7px">重置位置</button><span style="font-size:11px;color:#607283">字号</span><input type="number" min="8" max="24" step="1" data-ci="16" data-field="labelSize" value="10" style="width:54px;padding:3px 6px"></div>
-        <div class="row" data-edge-row="17"><span class="nm">记录签样有效期/测试有效期 → 签样入库</span>
+        <div style="padding:0 0 6px 2px;display:flex;gap:4px;align-items:center"><input data-ci="16" data-field="label" value="合格" placeholder="分支：是 / 否 / 说明" style="padding:4px 7px"><button data-branch="16" data-v="是" style="padding:3px 7px">是</button><button data-branch="16" data-v="否" style="padding:3px 7px">否</button></div>
+        <div style="padding:0 0 6px 2px;display:flex;gap:4px;align-items:center;flex-wrap:wrap"><button data-add-point="16" style="padding:3px 7px">＋拐点</button><button data-list-points="16" style="padding:3px 7px">删拐点</button><button data-reset-edge="16" style="padding:3px 7px">重置位置</button><span style="font-size:11px;color:#607283">字号</span><input type="number" min="8" max="24" step="1" data-ci="16" data-field="labelSize" value="16" style="width:54px;padding:3px 6px"></div>
+        <div class="row" data-edge-row="17"><span class="nm">签字并寄回签样 → 接收对方QA寄回的签样</span>
         <select data-ci="17" data-field="type" style="width:76px;padding:3px">
           <option value="normal" selected="">实线</option>
           <option value="return">退回</option>
@@ -428,7 +428,7 @@ details textarea{min-height:150px;font-family:Consolas,Monaco,monospace;font-siz
         <button class="danger" data-del-edge="17" style="padding:3px 7px">删</button></div>
         <div style="padding:0 0 6px 2px;display:flex;gap:4px;align-items:center"><input data-ci="17" data-field="label" value="" placeholder="分支：是 / 否 / 说明" style="padding:4px 7px"><button data-branch="17" data-v="是" style="padding:3px 7px">是</button><button data-branch="17" data-v="否" style="padding:3px 7px">否</button></div>
         <div style="padding:0 0 6px 2px;display:flex;gap:4px;align-items:center;flex-wrap:wrap"><button data-add-point="17" style="padding:3px 7px">＋拐点</button><button data-list-points="17" style="padding:3px 7px">删拐点</button><button data-reset-edge="17" style="padding:3px 7px">重置位置</button><span style="font-size:11px;color:#607283">字号</span><input type="number" min="8" max="24" step="1" data-ci="17" data-field="labelSize" value="10" style="width:54px;padding:3px 6px"></div>
-        <div class="row" data-edge-row="18"><span class="nm">接收签样 → 上传信息</span>
+        <div class="row" data-edge-row="18"><span class="nm">采购对应数量的测试样样品 → 进行测验样的测试</span>
         <select data-ci="18" data-field="type" style="width:76px;padding:3px">
           <option value="normal" selected="">实线</option>
           <option value="return">退回</option>
@@ -437,25 +437,25 @@ details textarea{min-height:150px;font-family:Consolas,Monaco,monospace;font-siz
         <button class="danger" data-del-edge="18" style="padding:3px 7px">删</button></div>
         <div style="padding:0 0 6px 2px;display:flex;gap:4px;align-items:center"><input data-ci="18" data-field="label" value="" placeholder="分支：是 / 否 / 说明" style="padding:4px 7px"><button data-branch="18" data-v="是" style="padding:3px 7px">是</button><button data-branch="18" data-v="否" style="padding:3px 7px">否</button></div>
         <div style="padding:0 0 6px 2px;display:flex;gap:4px;align-items:center;flex-wrap:wrap"><button data-add-point="18" style="padding:3px 7px">＋拐点</button><button data-list-points="18" style="padding:3px 7px">删拐点</button><button data-reset-edge="18" style="padding:3px 7px">重置位置</button><span style="font-size:11px;color:#607283">字号</span><input type="number" min="8" max="24" step="1" data-ci="18" data-field="labelSize" value="10" style="width:54px;padding:3px 6px"></div>
-        <div class="row" data-edge-row="19"><span class="nm">接收签样 → 接收我方QA寄出的签样</span>
+        <div class="row" data-edge-row="19"><span class="nm">QA样是否合格 → QA样</span>
         <select data-ci="19" data-field="type" style="width:76px;padding:3px">
-          <option value="normal" selected="">实线</option>
-          <option value="return">退回</option>
+          <option value="normal">实线</option>
+          <option value="return" selected="">退回</option>
           <option value="accent">强调</option>
         </select>
         <button class="danger" data-del-edge="19" style="padding:3px 7px">删</button></div>
-        <div style="padding:0 0 6px 2px;display:flex;gap:4px;align-items:center"><input data-ci="19" data-field="label" value="邮寄" placeholder="分支：是 / 否 / 说明" style="padding:4px 7px"><button data-branch="19" data-v="是" style="padding:3px 7px">是</button><button data-branch="19" data-v="否" style="padding:3px 7px">否</button></div>
+        <div style="padding:0 0 6px 2px;display:flex;gap:4px;align-items:center"><input data-ci="19" data-field="label" value="不合格：客户QA反馈测试要求和样品修改意见" placeholder="分支：是 / 否 / 说明" style="padding:4px 7px"><button data-branch="19" data-v="是" style="padding:3px 7px">是</button><button data-branch="19" data-v="否" style="padding:3px 7px">否</button></div>
         <div style="padding:0 0 6px 2px;display:flex;gap:4px;align-items:center;flex-wrap:wrap"><button data-add-point="19" style="padding:3px 7px">＋拐点</button><button data-list-points="19" style="padding:3px 7px">删拐点</button><button data-reset-edge="19" style="padding:3px 7px">重置位置</button><span style="font-size:11px;color:#607283">字号</span><input type="number" min="8" max="24" step="1" data-ci="19" data-field="labelSize" value="16" style="width:54px;padding:3px 6px"></div>
-        <div class="row" data-edge-row="20"><span class="nm">接收测试报告 → 确定签样个数</span>
+        <div class="row" data-edge-row="20"><span class="nm">QA样是否合格 → 确定测试样数量</span>
         <select data-ci="20" data-field="type" style="width:76px;padding:3px">
           <option value="normal" selected="">实线</option>
           <option value="return">退回</option>
           <option value="accent">强调</option>
         </select>
         <button class="danger" data-del-edge="20" style="padding:3px 7px">删</button></div>
-        <div style="padding:0 0 6px 2px;display:flex;gap:4px;align-items:center"><input data-ci="20" data-field="label" value="" placeholder="分支：是 / 否 / 说明" style="padding:4px 7px"><button data-branch="20" data-v="是" style="padding:3px 7px">是</button><button data-branch="20" data-v="否" style="padding:3px 7px">否</button></div>
-        <div style="padding:0 0 6px 2px;display:flex;gap:4px;align-items:center;flex-wrap:wrap"><button data-add-point="20" style="padding:3px 7px">＋拐点</button><button data-list-points="20" style="padding:3px 7px">删拐点</button><button data-reset-edge="20" style="padding:3px 7px">重置位置</button><span style="font-size:11px;color:#607283">字号</span><input type="number" min="8" max="24" step="1" data-ci="20" data-field="labelSize" value="10" style="width:54px;padding:3px 6px"></div>
-        <div class="row" data-edge-row="21"><span class="nm">接收我方QA寄出的签样 → 签样是否合格？</span>
+        <div style="padding:0 0 6px 2px;display:flex;gap:4px;align-items:center"><input data-ci="20" data-field="label" value="合格" placeholder="分支：是 / 否 / 说明" style="padding:4px 7px"><button data-branch="20" data-v="是" style="padding:3px 7px">是</button><button data-branch="20" data-v="否" style="padding:3px 7px">否</button></div>
+        <div style="padding:0 0 6px 2px;display:flex;gap:4px;align-items:center;flex-wrap:wrap"><button data-add-point="20" style="padding:3px 7px">＋拐点</button><button data-list-points="20" style="padding:3px 7px">删拐点</button><button data-reset-edge="20" style="padding:3px 7px">重置位置</button><span style="font-size:11px;color:#607283">字号</span><input type="number" min="8" max="24" step="1" data-ci="20" data-field="labelSize" value="16" style="width:54px;padding:3px 6px"></div>
+        <div class="row" data-edge-row="21"><span class="nm">确定签样个数 → 采购签样</span>
         <select data-ci="21" data-field="type" style="width:76px;padding:3px">
           <option value="normal" selected="">实线</option>
           <option value="return">退回</option>
@@ -464,16 +464,16 @@ details textarea{min-height:150px;font-family:Consolas,Monaco,monospace;font-siz
         <button class="danger" data-del-edge="21" style="padding:3px 7px">删</button></div>
         <div style="padding:0 0 6px 2px;display:flex;gap:4px;align-items:center"><input data-ci="21" data-field="label" value="" placeholder="分支：是 / 否 / 说明" style="padding:4px 7px"><button data-branch="21" data-v="是" style="padding:3px 7px">是</button><button data-branch="21" data-v="否" style="padding:3px 7px">否</button></div>
         <div style="padding:0 0 6px 2px;display:flex;gap:4px;align-items:center;flex-wrap:wrap"><button data-add-point="21" style="padding:3px 7px">＋拐点</button><button data-list-points="21" style="padding:3px 7px">删拐点</button><button data-reset-edge="21" style="padding:3px 7px">重置位置</button><span style="font-size:11px;color:#607283">字号</span><input type="number" min="8" max="24" step="1" data-ci="21" data-field="labelSize" value="10" style="width:54px;padding:3px 6px"></div>
-        <div class="row" data-edge-row="22"><span class="nm">签样是否合格？ → 采购签样</span>
+        <div class="row" data-edge-row="22"><span class="nm">测试样是否合格？ → 接收测试报告</span>
         <select data-ci="22" data-field="type" style="width:76px;padding:3px">
-          <option value="normal">实线</option>
-          <option value="return" selected="">退回</option>
+          <option value="normal" selected="">实线</option>
+          <option value="return">退回</option>
           <option value="accent">强调</option>
         </select>
         <button class="danger" data-del-edge="22" style="padding:3px 7px">删</button></div>
-        <div style="padding:0 0 6px 2px;display:flex;gap:4px;align-items:center"><input data-ci="22" data-field="label" value="不合格" placeholder="分支：是 / 否 / 说明" style="padding:4px 7px"><button data-branch="22" data-v="是" style="padding:3px 7px">是</button><button data-branch="22" data-v="否" style="padding:3px 7px">否</button></div>
+        <div style="padding:0 0 6px 2px;display:flex;gap:4px;align-items:center"><input data-ci="22" data-field="label" value="合格" placeholder="分支：是 / 否 / 说明" style="padding:4px 7px"><button data-branch="22" data-v="是" style="padding:3px 7px">是</button><button data-branch="22" data-v="否" style="padding:3px 7px">否</button></div>
         <div style="padding:0 0 6px 2px;display:flex;gap:4px;align-items:center;flex-wrap:wrap"><button data-add-point="22" style="padding:3px 7px">＋拐点</button><button data-list-points="22" style="padding:3px 7px">删拐点</button><button data-reset-edge="22" style="padding:3px 7px">重置位置</button><span style="font-size:11px;color:#607283">字号</span><input type="number" min="8" max="24" step="1" data-ci="22" data-field="labelSize" value="16" style="width:54px;padding:3px 6px"></div>
-        <div class="row" data-edge-row="23"><span class="nm">接收对方QA寄回的签样 → 记录签样有效期/测试有效期</span>
+        <div class="row" data-edge-row="23"><span class="nm">采购签样 → 接收签样</span>
         <select data-ci="23" data-field="type" style="width:76px;padding:3px">
           <option value="normal" selected="">实线</option>
           <option value="return">退回</option>
@@ -482,34 +482,34 @@ details textarea{min-height:150px;font-family:Consolas,Monaco,monospace;font-siz
         <button class="danger" data-del-edge="23" style="padding:3px 7px">删</button></div>
         <div style="padding:0 0 6px 2px;display:flex;gap:4px;align-items:center"><input data-ci="23" data-field="label" value="" placeholder="分支：是 / 否 / 说明" style="padding:4px 7px"><button data-branch="23" data-v="是" style="padding:3px 7px">是</button><button data-branch="23" data-v="否" style="padding:3px 7px">否</button></div>
         <div style="padding:0 0 6px 2px;display:flex;gap:4px;align-items:center;flex-wrap:wrap"><button data-add-point="23" style="padding:3px 7px">＋拐点</button><button data-list-points="23" style="padding:3px 7px">删拐点</button><button data-reset-edge="23" style="padding:3px 7px">重置位置</button><span style="font-size:11px;color:#607283">字号</span><input type="number" min="8" max="24" step="1" data-ci="23" data-field="labelSize" value="10" style="width:54px;padding:3px 6px"></div>
-        <div class="row" data-edge-row="24"><span class="nm">签样是否合格？ → 签字并寄回签样</span>
+        <div class="row" data-edge-row="24"><span class="nm">接收签样 → 接收我方QA寄出的签样</span>
         <select data-ci="24" data-field="type" style="width:76px;padding:3px">
           <option value="normal" selected="">实线</option>
           <option value="return">退回</option>
           <option value="accent">强调</option>
         </select>
         <button class="danger" data-del-edge="24" style="padding:3px 7px">删</button></div>
-        <div style="padding:0 0 6px 2px;display:flex;gap:4px;align-items:center"><input data-ci="24" data-field="label" value="合格" placeholder="分支：是 / 否 / 说明" style="padding:4px 7px"><button data-branch="24" data-v="是" style="padding:3px 7px">是</button><button data-branch="24" data-v="否" style="padding:3px 7px">否</button></div>
-        <div style="padding:0 0 6px 2px;display:flex;gap:4px;align-items:center;flex-wrap:wrap"><button data-add-point="24" style="padding:3px 7px">＋拐点</button><button data-list-points="24" style="padding:3px 7px">删拐点</button><button data-reset-edge="24" style="padding:3px 7px">重置位置</button><span style="font-size:11px;color:#607283">字号</span><input type="number" min="8" max="24" step="1" data-ci="24" data-field="labelSize" value="16" style="width:54px;padding:3px 6px"></div>
-        <div class="row" data-edge-row="25"><span class="nm">签字并寄回签样 → 接收对方QA寄回的签样</span>
+        <div style="padding:0 0 6px 2px;display:flex;gap:4px;align-items:center"><input data-ci="24" data-field="label" value="" placeholder="分支：是 / 否 / 说明" style="padding:4px 7px"><button data-branch="24" data-v="是" style="padding:3px 7px">是</button><button data-branch="24" data-v="否" style="padding:3px 7px">否</button></div>
+        <div style="padding:0 0 6px 2px;display:flex;gap:4px;align-items:center;flex-wrap:wrap"><button data-add-point="24" style="padding:3px 7px">＋拐点</button><button data-list-points="24" style="padding:3px 7px">删拐点</button><button data-reset-edge="24" style="padding:3px 7px">重置位置</button><span style="font-size:11px;color:#607283">字号</span><input type="number" min="8" max="24" step="1" data-ci="24" data-field="labelSize" value="10" style="width:54px;padding:3px 6px"></div>
+        <div class="row" data-edge-row="25"><span class="nm">确定测试样数量 → 采购对应数量的测试样样品</span>
         <select data-ci="25" data-field="type" style="width:76px;padding:3px">
           <option value="normal" selected="">实线</option>
           <option value="return">退回</option>
           <option value="accent">强调</option>
         </select>
         <button class="danger" data-del-edge="25" style="padding:3px 7px">删</button></div>
-        <div style="padding:0 0 6px 2px;display:flex;gap:4px;align-items:center"><input data-ci="25" data-field="label" value="邮寄" placeholder="分支：是 / 否 / 说明" style="padding:4px 7px"><button data-branch="25" data-v="是" style="padding:3px 7px">是</button><button data-branch="25" data-v="否" style="padding:3px 7px">否</button></div>
-        <div style="padding:0 0 6px 2px;display:flex;gap:4px;align-items:center;flex-wrap:wrap"><button data-add-point="25" style="padding:3px 7px">＋拐点</button><button data-list-points="25" style="padding:3px 7px">删拐点</button><button data-reset-edge="25" style="padding:3px 7px">重置位置</button><span style="font-size:11px;color:#607283">字号</span><input type="number" min="8" max="24" step="1" data-ci="25" data-field="labelSize" value="16" style="width:54px;padding:3px 6px"></div>
-        <div class="row" data-edge-row="26"><span class="nm">QA样是否合格 → 确定测试样数量</span>
+        <div style="padding:0 0 6px 2px;display:flex;gap:4px;align-items:center"><input data-ci="25" data-field="label" value="" placeholder="分支：是 / 否 / 说明" style="padding:4px 7px"><button data-branch="25" data-v="是" style="padding:3px 7px">是</button><button data-branch="25" data-v="否" style="padding:3px 7px">否</button></div>
+        <div style="padding:0 0 6px 2px;display:flex;gap:4px;align-items:center;flex-wrap:wrap"><button data-add-point="25" style="padding:3px 7px">＋拐点</button><button data-list-points="25" style="padding:3px 7px">删拐点</button><button data-reset-edge="25" style="padding:3px 7px">重置位置</button><span style="font-size:11px;color:#607283">字号</span><input type="number" min="8" max="24" step="1" data-ci="25" data-field="labelSize" value="10" style="width:54px;padding:3px 6px"></div>
+        <div class="row" data-edge-row="26"><span class="nm">提供spec → QA样</span>
         <select data-ci="26" data-field="type" style="width:76px;padding:3px">
           <option value="normal" selected="">实线</option>
           <option value="return">退回</option>
           <option value="accent">强调</option>
         </select>
         <button class="danger" data-del-edge="26" style="padding:3px 7px">删</button></div>
-        <div style="padding:0 0 6px 2px;display:flex;gap:4px;align-items:center"><input data-ci="26" data-field="label" value="合格，提供测试要求" placeholder="分支：是 / 否 / 说明" style="padding:4px 7px"><button data-branch="26" data-v="是" style="padding:3px 7px">是</button><button data-branch="26" data-v="否" style="padding:3px 7px">否</button></div>
-        <div style="padding:0 0 6px 2px;display:flex;gap:4px;align-items:center;flex-wrap:wrap"><button data-add-point="26" style="padding:3px 7px">＋拐点</button><button data-list-points="26" style="padding:3px 7px">删拐点</button><button data-reset-edge="26" style="padding:3px 7px">重置位置</button><span style="font-size:11px;color:#607283">字号</span><input type="number" min="8" max="24" step="1" data-ci="26" data-field="labelSize" value="16" style="width:54px;padding:3px 6px"></div>
-        <div class="row" data-edge-row="27"><span class="nm">确定签样个数 → 采购签样</span>
+        <div style="padding:0 0 6px 2px;display:flex;gap:4px;align-items:center"><input data-ci="26" data-field="label" value="" placeholder="分支：是 / 否 / 说明" style="padding:4px 7px"><button data-branch="26" data-v="是" style="padding:3px 7px">是</button><button data-branch="26" data-v="否" style="padding:3px 7px">否</button></div>
+        <div style="padding:0 0 6px 2px;display:flex;gap:4px;align-items:center;flex-wrap:wrap"><button data-add-point="26" style="padding:3px 7px">＋拐点</button><button data-list-points="26" style="padding:3px 7px">删拐点</button><button data-reset-edge="26" style="padding:3px 7px">重置位置</button><span style="font-size:11px;color:#607283">字号</span><input type="number" min="8" max="24" step="1" data-ci="26" data-field="labelSize" value="10" style="width:54px;padding:3px 6px"></div>
+        <div class="row" data-edge-row="27"><span class="nm">买手确认样 → QA样</span>
         <select data-ci="27" data-field="type" style="width:76px;padding:3px">
           <option value="normal" selected="">实线</option>
           <option value="return">退回</option>
@@ -519,7 +519,7 @@ details textarea{min-height:150px;font-family:Consolas,Monaco,monospace;font-siz
         <div style="padding:0 0 6px 2px;display:flex;gap:4px;align-items:center"><input data-ci="27" data-field="label" value="" placeholder="分支：是 / 否 / 说明" style="padding:4px 7px"><button data-branch="27" data-v="是" style="padding:3px 7px">是</button><button data-branch="27" data-v="否" style="padding:3px 7px">否</button></div>
         <div style="padding:0 0 6px 2px;display:flex;gap:4px;align-items:center;flex-wrap:wrap"><button data-add-point="27" style="padding:3px 7px">＋拐点</button><button data-list-points="27" style="padding:3px 7px">删拐点</button><button data-reset-edge="27" style="padding:3px 7px">重置位置</button><span style="font-size:11px;color:#607283">字号</span><input type="number" min="8" max="24" step="1" data-ci="27" data-field="labelSize" value="10" style="width:54px;padding:3px 6px"></div>
         </div>
-      <div class="status" id="status">已自动保存：签样入库</div>
+      <div class="status" id="status">连线已添加（undefined→左边），可在右侧改类型与说明。</div>
     </div>
     <div class="sec">
       <h3>节点 <span style="display:flex;gap:5px"><button id="addNode">＋ 新增步骤</button><button id="addDecision">＋ 判断框</button></span></h3>
@@ -544,7 +544,7 @@ details textarea{min-height:150px;font-family:Consolas,Monaco,monospace;font-siz
 
 <aside id="noteDrawer" class="note-drawer" aria-live="polite" hidden="">
   <button id="noteClose" aria-label="关闭说明">×</button>
-  <h3 id="noteTitle">签样入库</h3><p id="noteBody">暂无说明，可在右侧「节点说明」中补充。</p>
+  <h3 id="noteTitle">买手确认样</h3><p id="noteBody">买手核对样衣款式、颜色、规格及辅料，确认后进入 QA 检验。</p>
 </aside>
 <details class="help-guide"><summary>使用说明 / 操作步骤（点击展开）</summary><div class="help-body"><ol>
 <li>查看说明：单击节点，右下抽屉显示名称与说明；Tab 聚焦后按 Enter 亦可。</li>
@@ -1419,7 +1419,7 @@ applyView();  /* 初始化泳道高度与 viewBox */
 snapshot();   /* 撤销栈基线 */
 ct.value=JSON.stringify(data,null,2);  /* 覆盖另存为时残留的旧配置快照 */
 render();
-</script><div class="sticky-lanes" aria-hidden="true"><div class="sticky-lanes-inner"><div style="left: 62.6967px; width: 117.464px;">业务部门</div><div style="left: 192.258px; width: 117.464px;">我方QA</div><div style="left: 321.82px; width: 117.464px;">对方QA</div><div style="left: 451.381px; width: 117.464px;">采购跟单员</div><div style="left: 580.943px; width: 117.464px;">QC</div></div></div>
+</script><div class="sticky-lanes" aria-hidden="true"><div class="sticky-lanes-inner"><div style="left: 62.89px; width: 118.925px;">业务部门</div><div style="left: 194.01px; width: 118.925px;">我方QA</div><div style="left: 325.13px; width: 118.925px;">对方QA</div><div style="left: 456.249px; width: 118.925px;">采购跟单员</div><div style="left: 587.369px; width: 118.925px;">QC</div></div></div>
 
 
 </body></html>
