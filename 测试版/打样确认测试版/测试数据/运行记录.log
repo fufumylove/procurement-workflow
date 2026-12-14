@@ -259,3 +259,395 @@
 12-14 10:45:49 [业务1] 打开 /product-workflow/sampling/9e329d1d4b534d5281e23d1d465be1e4?act=buyer&from=%2Fproduct-workflow%2Fsampling%2F9e329d1d4b534d5281e23d1d465be1e4%3Ffrom%3D%252Fproduct-workflow%252Fsampling
 12-14 10:49:52 [业务1] 打开 /product-workflow/sampling/9e329d1d4b534d5281e23d1d465be1e4?act=buyer&from=%2Fproduct-workflow%2Fsampling%2F9e329d1d4b534d5281e23d1d465be1e4%3Ffrom%3D%252Fproduct-workflow%252Fsampling
 12-14 10:50:01 [业务1] 上传 buyer_check 参考图.png（单 9e329d）
+12-14 10:51:51 [业务1] 打开 /product-workflow/sampling/9e329d1d4b534d5281e23d1d465be1e4?act=buyer&from=%2Fproduct-workflow%2Fsampling%2F9e329d1d4b534d5281e23d1d465be1e4%3Ffrom%3D%252Fproduct-workflow%252Fsampling
+12-14 10:51:52 [业务1] 打开 /product-workflow/sampling/9e329d1d4b534d5281e23d1d465be1e4?act=buyer&from=%2Fproduct-workflow%2Fsampling%2F9e329d1d4b534d5281e23d1d465be1e4%3Ffrom%3D%252Fproduct-workflow%252Fsampling
+12-14 10:51:53 [业务1] 打开 /product-workflow/sampling/9e329d1d4b534d5281e23d1d465be1e4?act=buyer&from=%2Fproduct-workflow%2Fsampling%2F9e329d1d4b534d5281e23d1d465be1e4%3Ffrom%3D%252Fproduct-workflow%252Fsampling
+12-14 10:52:40 [业务1] 打开 /product-workflow/sampling/9e329d1d4b534d5281e23d1d465be1e4?act=buyer&from=%2Fproduct-workflow%2Fsampling%2F9e329d1d4b534d5281e23d1d465be1e4%3Ffrom%3D%252Fproduct-workflow%252Fsampling
+12-14 10:52:41 [业务1] 打开 /product-workflow/sampling/9e329d1d4b534d5281e23d1d465be1e4?act=buyer&from=%2Fproduct-workflow%2Fsampling%2F9e329d1d4b534d5281e23d1d465be1e4%3Ffrom%3D%252Fproduct-workflow%252Fsampling
+12-14 10:52:43 [业务1] 打开 /product-workflow/sampling/9e329d1d4b534d5281e23d1d465be1e4?from=%2Fproduct-workflow%2Fsampling
+12-14 10:52:43 [业务1] 打开 /product-workflow/sampling/9e329d1d4b534d5281e23d1d465be1e4?from=%2Fproduct-workflow%2Fsampling
+12-14 10:52:46 [业务1] 打开 /product-workflow/sampling/9e329d1d4b534d5281e23d1d465be1e4?act=buyer&from=%2Fproduct-workflow%2Fsampling%2F9e329d1d4b534d5281e23d1d465be1e4%3Ffrom%3D%252Fproduct-workflow%252Fsampling
+12-14 10:53:01 重新开始一轮：原记录已移到 20261214-105301
+12-14 10:53:02 演练单已备好 12 张（1.4 秒）
+12-14 10:53:06 [业务1] 打开 /product-workflow/sampling
+12-14 10:53:30 [业务1] 打开 /product-workflow/sampling
+12-14 10:53:32 [业务1] 打开 /product-workflow/sampling/bd52545155c04283b344ba980ba259cb?from=%2Fproduct-workflow%2Fsampling
+12-14 10:53:35 [业务1] 打开 /product-workflow/sampling/bd52545155c04283b344ba980ba259cb?act=notice&from=%2Fproduct-workflow%2Fsampling%2Fbd52545155c04283b344ba980ba259cb%3Ffrom%3D%252Fproduct-workflow%252Fsampling
+12-14 10:54:05 [业务1] 上传 artwork 参考图.png（单 bd5254）
+12-14 10:54:05 [业务1] 办理 notice（单 bd5254）
+12-14 10:54:05 [业务1] 打开 /product-workflow/sampling/bd52545155c04283b344ba980ba259cb?from=%2Fproduct-workflow%2Fsampling
+12-14 10:54:09 [业务1] 打开 /product-workflow/sampling/bd52545155c04283b344ba980ba259cb?act=buyer&from=%2Fproduct-workflow%2Fsampling%2Fbd52545155c04283b344ba980ba259cb%3Ffrom%3D%252Fproduct-workflow%252Fsampling
+12-14 10:54:11 [业务1] 打开 /product-workflow/sampling/bd52545155c04283b344ba980ba259cb?act=buyer&from=%2Fproduct-workflow%2Fsampling%2Fbd52545155c04283b344ba980ba259cb%3Ffrom%3D%252Fproduct-workflow%252Fsampling
+12-14 10:54:29 [业务1] 打开 /product-workflow/sampling?view=todo
+12-14 10:54:34 [业务1] 打开 /product-workflow/sampling/bd52545155c04283b344ba980ba259cb?act=buyer&from=%2Fproduct-workflow%2Fsampling%3Fview%3Dtodo
+12-14 10:54:36 [业务1] 打开 /product-workflow/sampling/bd52545155c04283b344ba980ba259cb?from=%2Fproduct-workflow%2Fsampling%3Fview%3Dtodo
+12-14 10:54:50 [业务1] 打开 /product-workflow/sampling/bd52545155c04283b344ba980ba259cb?from=%2Fproduct-workflow%2Fsampling%3Fview%3Dtodo
+12-14 10:54:55 [业务1] 打开 /product-workflow/sampling/bd52545155c04283b344ba980ba259cb?act=buyer&from=%2Fproduct-workflow%2Fsampling%2Fbd52545155c04283b344ba980ba259cb%3Ffrom%3D%252Fproduct-workflow%252Fsampling%253Fview%253Dtodo
+12-14 10:54:55 [业务1] 打开 /product-workflow/sampling/bd52545155c04283b344ba980ba259cb?act=buyer&from=%2Fproduct-workflow%2Fsampling%2Fbd52545155c04283b344ba980ba259cb%3Ffrom%3D%252Fproduct-workflow%252Fsampling%253Fview%253Dtodo
+12-14 10:54:56 [业务1] 打开 /product-workflow/sampling/bd52545155c04283b344ba980ba259cb?act=buyer&from=%2Fproduct-workflow%2Fsampling%2Fbd52545155c04283b344ba980ba259cb%3Ffrom%3D%252Fproduct-workflow%252Fsampling%253Fview%253Dtodo
+12-14 10:55:01 [业务1] 打开 /product-workflow/sampling/bd52545155c04283b344ba980ba259cb?act=buyer&from=%2Fproduct-workflow%2Fsampling%2Fbd52545155c04283b344ba980ba259cb%3Ffrom%3D%252Fproduct-workflow%252Fsampling%253Fview%253Dtodo
+12-14 10:55:34 [业务1] 打开 /product-workflow/sampling?view=todo
+12-14 10:55:37 [业务1] 打开 /product-workflow/sampling/bd52545155c04283b344ba980ba259cb?act=buyer&from=%2Fproduct-workflow%2Fsampling%3Fview%3Dtodo
+12-14 10:55:45 重新开始一轮：原记录已移到 20261214-105545
+12-14 10:55:46 演练单已备好 12 张（0.9 秒）
+12-14 10:55:49 [业务1] 打开 /product-workflow/sampling/bd52545155c04283b344ba980ba259cb?act=buyer&from=%2Fproduct-workflow%2Fsampling%3Fview%3Dtodo → 404
+12-14 10:55:51 [业务1] 打开 /product-workflow/sampling
+12-14 10:55:54 [业务1] 打开 /product-workflow/sampling/cd0600fd1bd140379b51761874f5ed2a?from=%2Fproduct-workflow%2Fsampling
+12-14 10:55:56 [业务1] 打开 /product-workflow/sampling/cd0600fd1bd140379b51761874f5ed2a?act=notice&from=%2Fproduct-workflow%2Fsampling%2Fcd0600fd1bd140379b51761874f5ed2a%3Ffrom%3D%252Fproduct-workflow%252Fsampling
+12-14 10:56:06 [业务1] 上传 artwork 帆布袋设计稿.pdf（单 cd0600）
+12-14 10:56:06 [业务1] 办理 notice（单 cd0600）
+12-14 10:56:06 [业务1] 打开 /product-workflow/sampling/cd0600fd1bd140379b51761874f5ed2a?from=%2Fproduct-workflow%2Fsampling
+12-14 10:56:09 [业务1] 打开 /product-workflow/sampling/cd0600fd1bd140379b51761874f5ed2a?act=buyer&from=%2Fproduct-workflow%2Fsampling%2Fcd0600fd1bd140379b51761874f5ed2a%3Ffrom%3D%252Fproduct-workflow%252Fsampling
+12-14 10:56:31 [业务1] 打开 /product-workflow/sampling/cd0600fd1bd140379b51761874f5ed2a?act=buyer&from=%2Fproduct-workflow%2Fsampling%2Fcd0600fd1bd140379b51761874f5ed2a%3Ffrom%3D%252Fproduct-workflow%252Fsampling
+12-14 10:56:33 [业务1] 打开 /product-workflow/sampling/cd0600fd1bd140379b51761874f5ed2a?from=%2Fproduct-workflow%2Fsampling
+12-14 10:56:38 [QA1] 打开 /product-workflow/sampling?view=todo
+12-14 10:56:43 [QA1] 打开 /product-workflow/sampling/cd0600fd1bd140379b51761874f5ed2a?from=%2Fproduct-workflow%2Fsampling%3Fview%3Dtodo
+12-14 10:56:46 [QA1] 打开 /product-workflow/sampling/cd0600fd1bd140379b51761874f5ed2a?act=checklist&from=%2Fproduct-workflow%2Fsampling%2Fcd0600fd1bd140379b51761874f5ed2a%3Ffrom%3D%252Fproduct-workflow%252Fsampling%253Fview%253Dtodo
+12-14 10:58:36 [业务1] 打开 /product-workflow/sampling/cd0600fd1bd140379b51761874f5ed2a?act=buyer&from=%2Fproduct-workflow%2Fsampling%2Fcd0600fd1bd140379b51761874f5ed2a%3Ffrom%3D%252Fproduct-workflow%252Fsampling
+12-14 10:58:44 [业务1] 上传 buyer_check 参考图.png（单 cd0600）
+12-14 10:58:49 [业务1] 上传 buyer_check 样品侧面.jpg（单 cd0600）
+12-14 10:58:58 [业务1] 上传 buyer_check 样品正面.png（单 cd0600）
+12-14 10:59:16 [业务1] 办理 buyer（单 cd0600） → 400 请填写有效的买手确认记录（最多 500 字）。
+12-14 10:59:26 [业务1] 办理 buyer（单 cd0600） → 400 请填写有效的买手确认记录（最多 500 字）。
+12-14 10:59:35 [业务1] 打开 /product-workflow/sampling/cd0600fd1bd140379b51761874f5ed2a?act=buyer&from=%2Fproduct-workflow%2Fsampling%2Fcd0600fd1bd140379b51761874f5ed2a%3Ffrom%3D%252Fproduct-workflow%252Fsampling
+12-14 10:59:40 [业务1] 办理 buyer（单 cd0600） → 400 请填写有效的买手确认记录（最多 500 字）。
+12-14 10:59:51 [业务1] 打开 /product-workflow/sampling/cd0600fd1bd140379b51761874f5ed2a?from=%2Fproduct-workflow%2Fsampling
+12-14 11:00:03 [业务1] 打开 /product-workflow/sampling/cd0600fd1bd140379b51761874f5ed2a?act=buyer&from=%2Fproduct-workflow%2Fsampling%2Fcd0600fd1bd140379b51761874f5ed2a%3Ffrom%3D%252Fproduct-workflow%252Fsampling
+12-14 11:00:28 [业务1] 上传 buyer_check 样品侧面.jpg（单 cd0600）
+12-14 11:00:35 [业务1] 上传 buyer_check 样品正面.png（单 cd0600）
+12-14 11:01:14 [业务1] 打开 /product-workflow/sampling/cd0600fd1bd140379b51761874f5ed2a?act=buyer&from=%2Fproduct-workflow%2Fsampling%2Fcd0600fd1bd140379b51761874f5ed2a%3Ffrom%3D%252Fproduct-workflow%252Fsampling
+12-14 11:02:06 [业务1] 上传 buyer_check 参考图.png（单 cd0600）
+12-14 11:02:10 [业务1] 上传 buyer_check 样品侧面.jpg（单 cd0600）
+12-14 11:02:14 [业务1] 打开 /product-workflow/sampling/cd0600fd1bd140379b51761874f5ed2a?from=%2Fproduct-workflow%2Fsampling
+12-14 11:04:00 [业务1] 打开 /product-workflow/sampling/cd0600fd1bd140379b51761874f5ed2a?act=buyer&from=%2Fproduct-workflow%2Fsampling%2Fcd0600fd1bd140379b51761874f5ed2a%3Ffrom%3D%252Fproduct-workflow%252Fsampling%26tab%3Dflow
+12-14 11:04:06 [业务1] 上传 buyer_check 参考图.png（单 cd0600）
+12-14 11:04:10 [业务1] 上传 buyer_check 样品侧面.jpg（单 cd0600）
+12-14 11:06:19 [业务1] 打开 /product-workflow/sampling/cd0600fd1bd140379b51761874f5ed2a?act=buyer&from=%2Fproduct-workflow%2Fsampling%2Fcd0600fd1bd140379b51761874f5ed2a%3Ffrom%3D%252Fproduct-workflow%252Fsampling%26tab%3Dflow
+12-14 11:06:29 重新开始一轮：原记录已移到 20261214-110629
+12-14 11:06:31 演练单已备好 12 张（1.6 秒）
+12-14 11:07:06 [业务1] 打开 /product-workflow/sampling/cd0600fd1bd140379b51761874f5ed2a?act=buyer&from=%2Fproduct-workflow%2Fsampling%2Fcd0600fd1bd140379b51761874f5ed2a%3Ffrom%3D%252Fproduct-workflow%252Fsampling%26tab%3Dflow → 404
+12-14 11:07:08 [业务1] 打开 /product-workflow/sampling
+12-14 11:07:10 [业务1] 打开 /product-workflow/sampling/2023fa7458b94191a36028bea9d6990d?from=%2Fproduct-workflow%2Fsampling
+12-14 11:07:12 [业务1] 打开 /product-workflow/sampling/2023fa7458b94191a36028bea9d6990d?act=notice&from=%2Fproduct-workflow%2Fsampling%2F2023fa7458b94191a36028bea9d6990d%3Ffrom%3D%252Fproduct-workflow%252Fsampling
+12-14 11:07:22 [业务1] 上传 artwork 帆布袋设计稿.pdf（单 2023fa）
+12-14 11:07:22 [业务1] 办理 notice（单 2023fa）
+12-14 11:07:22 [业务1] 打开 /product-workflow/sampling/2023fa7458b94191a36028bea9d6990d?from=%2Fproduct-workflow%2Fsampling
+12-14 11:07:24 [业务1] 打开 /product-workflow/sampling/2023fa7458b94191a36028bea9d6990d?act=buyer&from=%2Fproduct-workflow%2Fsampling%2F2023fa7458b94191a36028bea9d6990d%3Ffrom%3D%252Fproduct-workflow%252Fsampling
+12-14 11:07:30 [业务1] 办理 buyer（单 2023fa）
+12-14 11:07:30 [业务1] 打开 /product-workflow/sampling/2023fa7458b94191a36028bea9d6990d?from=%2Fproduct-workflow%2Fsampling
+12-14 11:07:41 重新开始一轮：原记录已移到 20261214-110741
+12-14 11:07:43 演练单已备好 12 张（1.6 秒）
+12-14 11:07:48 [业务1] 打开 /product-workflow/sampling?view=todo
+12-14 11:07:51 [业务1] 打开 /product-workflow/sampling/bd011d49207a45a88b60c6cebd0ed80f?from=%2Fproduct-workflow%2Fsampling%3Fview%3Dtodo
+12-14 11:07:53 [业务1] 打开 /product-workflow/sampling/bd011d49207a45a88b60c6cebd0ed80f?act=notice&from=%2Fproduct-workflow%2Fsampling%2Fbd011d49207a45a88b60c6cebd0ed80f%3Ffrom%3D%252Fproduct-workflow%252Fsampling%253Fview%253Dtodo
+12-14 11:08:05 [业务1] 上传 artwork 帆布袋设计稿.pdf（单 bd011d）
+12-14 11:08:05 [业务1] 办理 notice（单 bd011d）
+12-14 11:08:05 [业务1] 打开 /product-workflow/sampling/bd011d49207a45a88b60c6cebd0ed80f?from=%2Fproduct-workflow%2Fsampling%3Fview%3Dtodo
+12-14 11:08:07 [业务1] 打开 /product-workflow/sampling/bd011d49207a45a88b60c6cebd0ed80f?act=buyer&from=%2Fproduct-workflow%2Fsampling%2Fbd011d49207a45a88b60c6cebd0ed80f%3Ffrom%3D%252Fproduct-workflow%252Fsampling%253Fview%253Dtodo
+12-14 11:08:12 [业务1] 上传 buyer_check 参考图.png（单 bd011d）
+12-14 11:08:16 [业务1] 办理 buyer（单 bd011d） → 400 请填写有效的买手确认记录（最多 500 字）。
+12-14 11:08:24 [业务1] 上传 buyer_check 帆布袋 Checklist.xlsx（单 bd011d）
+12-14 11:08:26 [业务1] 办理 buyer（单 bd011d） → 400 请填写有效的买手确认记录（最多 500 字）。
+12-14 11:08:48 [业务1] 打开 /product-workflow/sampling?view=todo
+12-14 11:08:50 [业务1] 打开 /product-workflow/sampling/bd011d49207a45a88b60c6cebd0ed80f?from=%2Fproduct-workflow%2Fsampling%3Fview%3Dtodo
+12-14 11:08:52 [业务1] 打开 /product-workflow/sampling/bd011d49207a45a88b60c6cebd0ed80f?act=buyer&from=%2Fproduct-workflow%2Fsampling%2Fbd011d49207a45a88b60c6cebd0ed80f%3Ffrom%3D%252Fproduct-workflow%252Fsampling%253Fview%253Dtodo
+12-14 11:09:02 [业务1] 上传 buyer_check 参考图.png（单 bd011d）
+12-14 11:09:03 [业务1] 办理 buyer（单 bd011d） → 400 请填写有效的买手确认记录（最多 500 字）。
+12-14 11:09:24 重新开始一轮：原记录已移到 20261214-110924
+12-14 11:09:25 演练单已备好 12 张（0.9 秒）
+12-14 11:09:27 [业务1] 打开 /product-workflow/sampling?view=todo
+12-14 11:09:29 [业务1] 打开 /product-workflow/sampling/faaada73752c488c8cd5effb3e2ef06a?from=%2Fproduct-workflow%2Fsampling%3Fview%3Dtodo
+12-14 11:09:31 [业务1] 打开 /product-workflow/sampling/faaada73752c488c8cd5effb3e2ef06a?act=notice&from=%2Fproduct-workflow%2Fsampling%2Ffaaada73752c488c8cd5effb3e2ef06a%3Ffrom%3D%252Fproduct-workflow%252Fsampling%253Fview%253Dtodo
+12-14 11:09:41 [业务1] 上传 artwork 帆布袋设计稿.pdf（单 faaada）
+12-14 11:09:41 [业务1] 办理 notice（单 faaada）
+12-14 11:09:41 [业务1] 打开 /product-workflow/sampling/faaada73752c488c8cd5effb3e2ef06a?from=%2Fproduct-workflow%2Fsampling%3Fview%3Dtodo
+12-14 11:09:44 [业务1] 打开 /product-workflow/sampling/faaada73752c488c8cd5effb3e2ef06a?act=buyer&from=%2Fproduct-workflow%2Fsampling%2Ffaaada73752c488c8cd5effb3e2ef06a%3Ffrom%3D%252Fproduct-workflow%252Fsampling%253Fview%253Dtodo
+12-14 11:09:54 [业务1] 上传 buyer_check 参考图.png（单 faaada）
+12-14 11:09:56 [业务1] 办理 buyer（单 faaada） → 400 请填写有效的买手确认记录（最多 500 字）。
+12-14 11:10:02 [业务1] 上传 buyer_check 样品侧面.jpg（单 faaada）
+12-14 11:10:58 [业务1] 打开 /product-workflow/sampling/faaada73752c488c8cd5effb3e2ef06a?act=buyer&from=%2Fproduct-workflow%2Fsampling%2Ffaaada73752c488c8cd5effb3e2ef06a%3Ffrom%3D%252Fproduct-workflow%252Fsampling%253Fview%253Dtodo
+12-14 11:11:07 [业务1] 上传 buyer_check 样品侧面.jpg（单 faaada）
+12-14 11:11:11 [业务1] 办理 buyer（单 faaada） → 400 请填写有效的买手确认记录（最多 500 字）。
+12-14 11:13:02 测试版已停止。
+12-14 11:13:38 测试版已打开：http://127.0.0.1:19859/
+12-14 11:13:38 接着用上次的办理记录
+12-14 11:13:45 [业务1] 打开 /product-workflow/sampling?view=todo
+12-14 11:13:52 [业务1] 打开 /product-workflow/sampling/faaada73752c488c8cd5effb3e2ef06a?act=buyer&from=%2Fproduct-workflow%2Fsampling%3Fview%3Dtodo
+12-14 11:13:58 [业务1] 上传 buyer_check 参考图.png（单 faaada）
+12-14 11:14:01 [业务1] 办理 buyer（单 faaada）
+12-14 11:14:01 [业务1] 打开 /product-workflow/sampling/faaada73752c488c8cd5effb3e2ef06a?from=%2Fproduct-workflow%2Fsampling%3Fview%3Dtodo
+12-14 11:14:04 [业务1] 打开 /product-workflow/sampling?view=todo
+12-14 11:14:19 重新开始一轮：原记录已移到 20261214-111419
+12-14 11:14:20 演练数据准备失败：
+Traceback (most recent call last):
+  File "C:\Users\QCAdmin\Desktop\润植东来\流程图\测试版\打样确认测试版\app\server\kit_server.py", line 269, in prepare
+    seed()
+  File "C:\Users\QCAdmin\Desktop\润植东来\流程图\测试版\打样确认测试版\app\server\kit_server.py", line 292, in seed
+    record = ensure_examples(DATA, WORKFLOW, FILES)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\QCAdmin\Desktop\润植东来\流程图\测试版\打样确认测试版\app\server\seed_cases.py", line 210, in ensure_examples
+    record = {"seeded_on": today.isoformat(), "cases": build(store, role_pools(USERS), today)}
+                                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\QCAdmin\Desktop\润植东来\流程图\测试版\打样确认测试版\app\server\seed_cases.py", line 110, in build
+    tested(d, today - timedelta(days=6))
+  File "C:\Users\QCAdmin\Desktop\润植东来\流程图\测试版\打样确认测试版\app\server\seed_cases.py", line 71, in tested
+    case.act("business", "lab", lab="演练检测中心", test_date=test_day.isoformat(), test_record="颜色牢度、拉力、尺寸三项")
+  File "C:\Users\QCAdmin\Desktop\润植东来\流程图\测试版\打样确认测试版\app\server\seed_cases.py", line 42, in act
+    case = self.store.apply(self.id, ACTORS[who], self.revision, action, payload)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\QCAdmin\Desktop\润植东来\流程图\测试版\打样确认测试版\app\source\portal_tools\product_workflow\sampling_store.py", line 375, in apply
+    return self._update(case_id, actor, revision, action, payload, change)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\QCAdmin\Desktop\润植东来\流程图\测试版\打样确认测试版\app\source\portal_tools\product_workflow\sampling_store.py", line 294, in _update
+    _save_card(db, case_id, case)
+  File "C:\Users\QCAdmin\Desktop\润植东来\流程图\测试版\打样确认测试版\app\source\portal_tools\product_workflow\sampling_store.py", line 83, in _save_card
+    card["actions_by_user"] = {} if case.get("deleted") else {
+                                                             ^
+  File "C:\Users\QCAdmin\Desktop\润植东来\流程图\测试版\打样确认测试版\app\source\portal_tools\product_workflow\sampling_store.py", line 85, in <dictcomp>
+    for action in flow.available_actions(case, user_id)]
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\QCAdmin\Desktop\润植东来\流程图\测试版\打样确认测试版\app\source\portal_tools\product_workflow\sampling_flow_v3.py", line 182, in available_actions
+    actions.append(_ready_form(case, key))
+                   ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\QCAdmin\Desktop\润植东来\流程图\测试版\打样确认测试版\app\source\portal_tools\product_workflow\sampling_flow_v3.py", line 143, in _ready_form
+    return v2._ready_form(case, key)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\QCAdmin\Desktop\润植东来\流程图\测试版\打样确认测试版\app\source\portal_tools\product_workflow\sampling_flow_v2.py", line 82, in _ready_form
+    name = next(a["name"] for a in case["attachments"] if a["id"] == ident and a["kind"] == "checklist")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+StopIteration
+
+12-14 11:14:27 [业务1] 打开 /product-workflow/sampling?view=todo
+12-14 11:14:32 [业务1] 打开 /product-workflow/sampling/3c5e6504961d4eae9655044aa7d8d907?act=notice&from=%2Fproduct-workflow%2Fsampling%3Fview%3Dtodo
+12-14 11:14:38 [管理员1] 打开 /
+12-14 11:14:38 [业务1] 打开 /
+12-14 11:14:38 [QA1] 打开 /
+12-14 11:14:52 [业务1] 上传 artwork 帆布袋设计稿.pdf（单 3c5e65）
+12-14 11:14:52 [业务1] 办理 notice（单 3c5e65）
+12-14 11:14:52 [业务1] 打开 /product-workflow/sampling/3c5e6504961d4eae9655044aa7d8d907?from=%2Fproduct-workflow%2Fsampling%3Fview%3Dtodo
+12-14 11:14:55 [业务1] 打开 /product-workflow/sampling/3c5e6504961d4eae9655044aa7d8d907?act=buyer&from=%2Fproduct-workflow%2Fsampling%2F3c5e6504961d4eae9655044aa7d8d907%3Ffrom%3D%252Fproduct-workflow%252Fsampling%253Fview%253Dtodo
+12-14 11:15:00 [业务1] 上传 buyer_check 参考图.png（单 3c5e65）
+12-14 11:15:11 [业务1] 上传 buyer_check 样品侧面.jpg（单 3c5e65）
+12-14 11:16:56 测试版已打开：http://127.0.0.1:19859/
+12-14 11:16:57 演练数据准备失败：
+Traceback (most recent call last):
+  File "C:\Users\QCAdmin\Desktop\润植东来\流程图\测试版\打样确认测试版\app\server\kit_server.py", line 269, in prepare
+    seed()
+  File "C:\Users\QCAdmin\Desktop\润植东来\流程图\测试版\打样确认测试版\app\server\kit_server.py", line 292, in seed
+    record = ensure_examples(DATA, WORKFLOW, FILES)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\QCAdmin\Desktop\润植东来\流程图\测试版\打样确认测试版\app\server\seed_cases.py", line 210, in ensure_examples
+    record = {"seeded_on": today.isoformat(), "cases": build(store, role_pools(USERS), today)}
+                                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\QCAdmin\Desktop\润植东来\流程图\测试版\打样确认测试版\app\server\seed_cases.py", line 110, in build
+    tested(d, today - timedelta(days=6))
+  File "C:\Users\QCAdmin\Desktop\润植东来\流程图\测试版\打样确认测试版\app\server\seed_cases.py", line 71, in tested
+    case.act("business", "lab", lab="演练检测中心", test_date=test_day.isoformat(), test_record="颜色牢度、拉力、尺寸三项")
+  File "C:\Users\QCAdmin\Desktop\润植东来\流程图\测试版\打样确认测试版\app\server\seed_cases.py", line 42, in act
+    case = self.store.apply(self.id, ACTORS[who], self.revision, action, payload)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\QCAdmin\Desktop\润植东来\流程图\测试版\打样确认测试版\app\source\portal_tools\product_workflow\sampling_store.py", line 375, in apply
+    return self._update(case_id, actor, revision, action, payload, change)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\QCAdmin\Desktop\润植东来\流程图\测试版\打样确认测试版\app\source\portal_tools\product_workflow\sampling_store.py", line 294, in _update
+    _save_card(db, case_id, case)
+  File "C:\Users\QCAdmin\Desktop\润植东来\流程图\测试版\打样确认测试版\app\source\portal_tools\product_workflow\sampling_store.py", line 83, in _save_card
+    card["actions_by_user"] = {} if case.get("deleted") else {
+                                                             ^
+  File "C:\Users\QCAdmin\Desktop\润植东来\流程图\测试版\打样确认测试版\app\source\portal_tools\product_workflow\sampling_store.py", line 85, in <dictcomp>
+    for action in flow.available_actions(case, user_id)]
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\QCAdmin\Desktop\润植东来\流程图\测试版\打样确认测试版\app\source\portal_tools\product_workflow\sampling_flow_v3.py", line 182, in available_actions
+    actions.append(_ready_form(case, key))
+                   ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\QCAdmin\Desktop\润植东来\流程图\测试版\打样确认测试版\app\source\portal_tools\product_workflow\sampling_flow_v3.py", line 143, in _ready_form
+    return v2._ready_form(case, key)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\QCAdmin\Desktop\润植东来\流程图\测试版\打样确认测试版\app\source\portal_tools\product_workflow\sampling_flow_v2.py", line 82, in _ready_form
+    name = next(a["name"] for a in case["attachments"] if a["id"] == ident and a["kind"] == "checklist")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+StopIteration
+
+12-14 11:17:00 [业务1] 打开 /product-workflow/sampling?view=todo
+12-14 11:17:03 [业务1] 打开 /product-workflow/sampling/9e1d2954f3834509842b967b277baebb?act=notice&from=%2Fproduct-workflow%2Fsampling%3Fview%3Dtodo
+12-14 11:17:12 [业务1] 上传 artwork 帆布袋设计稿.pdf（单 9e1d29）
+12-14 11:17:12 [业务1] 办理 notice（单 9e1d29）
+12-14 11:17:12 [业务1] 打开 /product-workflow/sampling/9e1d2954f3834509842b967b277baebb?from=%2Fproduct-workflow%2Fsampling%3Fview%3Dtodo
+12-14 11:17:14 [业务1] 打开 /product-workflow/sampling/9e1d2954f3834509842b967b277baebb?act=buyer&from=%2Fproduct-workflow%2Fsampling%2F9e1d2954f3834509842b967b277baebb%3Ffrom%3D%252Fproduct-workflow%252Fsampling%253Fview%253Dtodo
+12-14 11:17:23 [业务1] 上传 buyer_check 参考图.png（单 9e1d29）
+12-14 11:17:27 [业务1] 上传 buyer_check 样品侧面.jpg（单 9e1d29）
+12-14 11:17:29 [业务1] 办理 buyer（单 9e1d29）
+12-14 11:17:29 [业务1] 打开 /product-workflow/sampling/9e1d2954f3834509842b967b277baebb?from=%2Fproduct-workflow%2Fsampling%3Fview%3Dtodo
+12-14 11:17:45 [QA1] 打开 /product-workflow/sampling?view=todo
+12-14 11:17:47 [QA1] 打开 /product-workflow/sampling/9e1d2954f3834509842b967b277baebb?from=%2Fproduct-workflow%2Fsampling%3Fview%3Dtodo
+12-14 11:17:49 [QA1] 打开 /product-workflow/sampling/9e1d2954f3834509842b967b277baebb?act=checklist&from=%2Fproduct-workflow%2Fsampling%2F9e1d2954f3834509842b967b277baebb%3Ffrom%3D%252Fproduct-workflow%252Fsampling%253Fview%253Dtodo
+12-14 11:17:55 [QA1] 上传 checklist 帆布袋 Checklist.xlsx（单 9e1d29）
+12-14 11:17:56 [QA1] 办理 checklist（单 9e1d29）
+12-14 11:17:56 [QA1] 打开 /product-workflow/sampling/9e1d2954f3834509842b967b277baebb?from=%2Fproduct-workflow%2Fsampling%3Fview%3Dtodo
+12-14 11:18:41 重新开始一轮：原记录已移到 20261214-111841
+12-14 11:18:41 演练数据准备失败：
+Traceback (most recent call last):
+  File "C:\Users\QCAdmin\Desktop\润植东来\流程图\测试版\打样确认测试版\app\server\kit_server.py", line 269, in prepare
+    seed()
+  File "C:\Users\QCAdmin\Desktop\润植东来\流程图\测试版\打样确认测试版\app\server\kit_server.py", line 292, in seed
+    record = ensure_examples(DATA, WORKFLOW, FILES)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\QCAdmin\Desktop\润植东来\流程图\测试版\打样确认测试版\app\server\seed_cases.py", line 210, in ensure_examples
+    record = {"seeded_on": today.isoformat(), "cases": build(store, role_pools(USERS), today)}
+                                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\QCAdmin\Desktop\润植东来\流程图\测试版\打样确认测试版\app\server\seed_cases.py", line 110, in build
+    tested(d, today - timedelta(days=6))
+  File "C:\Users\QCAdmin\Desktop\润植东来\流程图\测试版\打样确认测试版\app\server\seed_cases.py", line 71, in tested
+    case.act("business", "lab", lab="演练检测中心", test_date=test_day.isoformat(), test_record="颜色牢度、拉力、尺寸三项")
+  File "C:\Users\QCAdmin\Desktop\润植东来\流程图\测试版\打样确认测试版\app\server\seed_cases.py", line 42, in act
+    case = self.store.apply(self.id, ACTORS[who], self.revision, action, payload)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\QCAdmin\Desktop\润植东来\流程图\测试版\打样确认测试版\app\source\portal_tools\product_workflow\sampling_store.py", line 375, in apply
+    return self._update(case_id, actor, revision, action, payload, change)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\QCAdmin\Desktop\润植东来\流程图\测试版\打样确认测试版\app\source\portal_tools\product_workflow\sampling_store.py", line 294, in _update
+    _save_card(db, case_id, case)
+  File "C:\Users\QCAdmin\Desktop\润植东来\流程图\测试版\打样确认测试版\app\source\portal_tools\product_workflow\sampling_store.py", line 83, in _save_card
+    card["actions_by_user"] = {} if case.get("deleted") else {
+                                                             ^
+  File "C:\Users\QCAdmin\Desktop\润植东来\流程图\测试版\打样确认测试版\app\source\portal_tools\product_workflow\sampling_store.py", line 85, in <dictcomp>
+    for action in flow.available_actions(case, user_id)]
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\QCAdmin\Desktop\润植东来\流程图\测试版\打样确认测试版\app\source\portal_tools\product_workflow\sampling_flow_v3.py", line 182, in available_actions
+    actions.append(_ready_form(case, key))
+                   ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\QCAdmin\Desktop\润植东来\流程图\测试版\打样确认测试版\app\source\portal_tools\product_workflow\sampling_flow_v3.py", line 143, in _ready_form
+    return v2._ready_form(case, key)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\QCAdmin\Desktop\润植东来\流程图\测试版\打样确认测试版\app\source\portal_tools\product_workflow\sampling_flow_v2.py", line 82, in _ready_form
+    name = next(a["name"] for a in case["attachments"] if a["id"] == ident and a["kind"] == "checklist")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+StopIteration
+
+12-14 11:18:46 [业务1] 打开 /product-workflow/sampling?view=todo
+12-14 11:18:48 [业务1] 打开 /product-workflow/sampling/050fee8aec47416cae6d0925e2e05dda?from=%2Fproduct-workflow%2Fsampling%3Fview%3Dtodo
+12-14 11:18:53 [业务1] 打开 /product-workflow/sampling/050fee8aec47416cae6d0925e2e05dda?act=notice&from=%2Fproduct-workflow%2Fsampling%2F050fee8aec47416cae6d0925e2e05dda%3Ffrom%3D%252Fproduct-workflow%252Fsampling%253Fview%253Dtodo
+12-14 11:19:02 [业务1] 上传 artwork 帆布袋设计稿.pdf（单 050fee）
+12-14 11:19:02 [业务1] 办理 notice（单 050fee）
+12-14 11:19:02 [业务1] 打开 /product-workflow/sampling/050fee8aec47416cae6d0925e2e05dda?from=%2Fproduct-workflow%2Fsampling%3Fview%3Dtodo
+12-14 11:19:04 [业务1] 打开 /product-workflow/sampling/050fee8aec47416cae6d0925e2e05dda?act=buyer&from=%2Fproduct-workflow%2Fsampling%2F050fee8aec47416cae6d0925e2e05dda%3Ffrom%3D%252Fproduct-workflow%252Fsampling%253Fview%253Dtodo
+12-14 11:20:05 [业务1] 打开 /product-workflow/sampling/050fee8aec47416cae6d0925e2e05dda?from=%2Fproduct-workflow%2Fsampling%3Fview%3Dtodo
+12-14 11:20:42 [业务1] 打开 /product-workflow/sampling/050fee8aec47416cae6d0925e2e05dda?act=buyer&from=%2Fproduct-workflow%2Fsampling%2F050fee8aec47416cae6d0925e2e05dda%3Ffrom%3D%252Fproduct-workflow%252Fsampling%253Fview%253Dtodo
+12-14 11:20:46 [业务1] 上传 buyer_check 参考图.png（单 050fee）
+12-14 11:22:51 [业务1] 打开 /product-workflow/sampling/050fee8aec47416cae6d0925e2e05dda?act=buyer&from=%2Fproduct-workflow%2Fsampling%2F050fee8aec47416cae6d0925e2e05dda%3Ffrom%3D%252Fproduct-workflow%252Fsampling%253Fview%253Dtodo
+12-14 11:22:58 [业务1] 上传 buyer_check 参考图.png（单 050fee）
+12-14 11:23:09 [业务1] 上传 buyer_check 样品侧面.jpg（单 050fee）
+12-14 11:23:11 [业务1] 办理 buyer（单 050fee）
+12-14 11:23:11 [业务1] 打开 /product-workflow/sampling/050fee8aec47416cae6d0925e2e05dda?from=%2Fproduct-workflow%2Fsampling%3Fview%3Dtodo
+12-14 11:23:15 [业务1] 打开 /product-workflow/sampling?view=todo
+12-14 11:23:24 [QA1] 打开 /product-workflow/sampling?view=todo
+12-14 11:23:26 [业务1] 打开 /product-workflow/sampling
+12-14 11:23:28 [业务1] 打开 /product-workflow/sampling/050fee8aec47416cae6d0925e2e05dda?from=%2Fproduct-workflow%2Fsampling
+12-14 11:23:35 [业务1] 打开 /product-workflow/sampling
+12-14 11:23:38 [业务1] 打开 /product-workflow/sampling
+12-14 11:23:50 重新开始一轮：原记录已移到 20261214-112350
+12-14 11:23:51 演练数据准备失败：
+Traceback (most recent call last):
+  File "C:\Users\QCAdmin\Desktop\润植东来\流程图\测试版\打样确认测试版\app\server\kit_server.py", line 269, in prepare
+    seed()
+  File "C:\Users\QCAdmin\Desktop\润植东来\流程图\测试版\打样确认测试版\app\server\kit_server.py", line 292, in seed
+    record = ensure_examples(DATA, WORKFLOW, FILES)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\QCAdmin\Desktop\润植东来\流程图\测试版\打样确认测试版\app\server\seed_cases.py", line 210, in ensure_examples
+    record = {"seeded_on": today.isoformat(), "cases": build(store, role_pools(USERS), today)}
+                                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\QCAdmin\Desktop\润植东来\流程图\测试版\打样确认测试版\app\server\seed_cases.py", line 110, in build
+    tested(d, today - timedelta(days=6))
+  File "C:\Users\QCAdmin\Desktop\润植东来\流程图\测试版\打样确认测试版\app\server\seed_cases.py", line 71, in tested
+    case.act("business", "lab", lab="演练检测中心", test_date=test_day.isoformat(), test_record="颜色牢度、拉力、尺寸三项")
+  File "C:\Users\QCAdmin\Desktop\润植东来\流程图\测试版\打样确认测试版\app\server\seed_cases.py", line 42, in act
+    case = self.store.apply(self.id, ACTORS[who], self.revision, action, payload)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\QCAdmin\Desktop\润植东来\流程图\测试版\打样确认测试版\app\source\portal_tools\product_workflow\sampling_store.py", line 375, in apply
+    return self._update(case_id, actor, revision, action, payload, change)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\QCAdmin\Desktop\润植东来\流程图\测试版\打样确认测试版\app\source\portal_tools\product_workflow\sampling_store.py", line 294, in _update
+    _save_card(db, case_id, case)
+  File "C:\Users\QCAdmin\Desktop\润植东来\流程图\测试版\打样确认测试版\app\source\portal_tools\product_workflow\sampling_store.py", line 83, in _save_card
+    card["actions_by_user"] = {} if case.get("deleted") else {
+                                                             ^
+  File "C:\Users\QCAdmin\Desktop\润植东来\流程图\测试版\打样确认测试版\app\source\portal_tools\product_workflow\sampling_store.py", line 85, in <dictcomp>
+    for action in flow.available_actions(case, user_id)]
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\QCAdmin\Desktop\润植东来\流程图\测试版\打样确认测试版\app\source\portal_tools\product_workflow\sampling_flow_v3.py", line 182, in available_actions
+    actions.append(_ready_form(case, key))
+                   ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\QCAdmin\Desktop\润植东来\流程图\测试版\打样确认测试版\app\source\portal_tools\product_workflow\sampling_flow_v3.py", line 143, in _ready_form
+    return v2._ready_form(case, key)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\QCAdmin\Desktop\润植东来\流程图\测试版\打样确认测试版\app\source\portal_tools\product_workflow\sampling_flow_v2.py", line 82, in _ready_form
+    name = next(a["name"] for a in case["attachments"] if a["id"] == ident and a["kind"] == "checklist")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+StopIteration
+
+12-14 11:23:58 [QA1] 打开 /product-workflow/sampling?view=todo
+12-14 11:23:59 [QA1] 打开 /product-workflow/sampling
+12-14 11:24:06 [业务1] 打开 /product-workflow/sampling
+12-14 11:25:46 测试版已停止。
+12-14 11:25:50 测试版已打开：http://127.0.0.1:19859/
+12-14 11:25:50 演练数据准备失败：
+Traceback (most recent call last):
+  File "C:\Users\QCAdmin\Desktop\润植东来\流程图\测试版\打样确认测试版\app\server\kit_server.py", line 269, in prepare
+    seed()
+  File "C:\Users\QCAdmin\Desktop\润植东来\流程图\测试版\打样确认测试版\app\server\kit_server.py", line 292, in seed
+    record = ensure_examples(DATA, WORKFLOW, FILES)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\QCAdmin\Desktop\润植东来\流程图\测试版\打样确认测试版\app\server\seed_cases.py", line 210, in ensure_examples
+    record = {"seeded_on": today.isoformat(), "cases": build(store, role_pools(USERS), today)}
+                                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\QCAdmin\Desktop\润植东来\流程图\测试版\打样确认测试版\app\server\seed_cases.py", line 110, in build
+    tested(d, today - timedelta(days=6))
+  File "C:\Users\QCAdmin\Desktop\润植东来\流程图\测试版\打样确认测试版\app\server\seed_cases.py", line 71, in tested
+    case.act("business", "lab", lab="演练检测中心", test_date=test_day.isoformat(), test_record="颜色牢度、拉力、尺寸三项")
+  File "C:\Users\QCAdmin\Desktop\润植东来\流程图\测试版\打样确认测试版\app\server\seed_cases.py", line 42, in act
+    case = self.store.apply(self.id, ACTORS[who], self.revision, action, payload)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\QCAdmin\Desktop\润植东来\流程图\测试版\打样确认测试版\app\source\portal_tools\product_workflow\sampling_store.py", line 375, in apply
+    return self._update(case_id, actor, revision, action, payload, change)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\QCAdmin\Desktop\润植东来\流程图\测试版\打样确认测试版\app\source\portal_tools\product_workflow\sampling_store.py", line 294, in _update
+    _save_card(db, case_id, case)
+  File "C:\Users\QCAdmin\Desktop\润植东来\流程图\测试版\打样确认测试版\app\source\portal_tools\product_workflow\sampling_store.py", line 83, in _save_card
+    card["actions_by_user"] = {} if case.get("deleted") else {
+                                                             ^
+  File "C:\Users\QCAdmin\Desktop\润植东来\流程图\测试版\打样确认测试版\app\source\portal_tools\product_workflow\sampling_store.py", line 85, in <dictcomp>
+    for action in flow.available_actions(case, user_id)]
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\QCAdmin\Desktop\润植东来\流程图\测试版\打样确认测试版\app\source\portal_tools\product_workflow\sampling_flow_v3.py", line 182, in available_actions
+    actions.append(_ready_form(case, key))
+                   ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\QCAdmin\Desktop\润植东来\流程图\测试版\打样确认测试版\app\source\portal_tools\product_workflow\sampling_flow_v3.py", line 143, in _ready_form
+    return v2._ready_form(case, key)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\QCAdmin\Desktop\润植东来\流程图\测试版\打样确认测试版\app\source\portal_tools\product_workflow\sampling_flow_v2.py", line 82, in _ready_form
+    name = next(a["name"] for a in case["attachments"] if a["id"] == ident and a["kind"] == "checklist")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+StopIteration
+
+12-14 11:25:53 [业务1] 打开 /product-workflow/sampling?view=todo
+12-14 11:25:56 [业务1] 打开 /product-workflow/sampling
+12-14 11:26:47 [管理员1] 打开 /product-workflow/sampling
+12-14 11:30:32 测试版已停止。
+12-14 11:30:49 测试版已打开：http://127.0.0.1:19859/
+12-14 11:30:53 演练单已备好 12 张（3.8 秒）
+12-14 11:30:57 [QA1] 打开 /product-workflow/sampling?view=todo
+12-14 11:31:02 [QA1] 打开 /product-workflow/sampling
+12-14 11:31:13 [业务1] 打开 /product-workflow/sampling/06a0e17e144644bca64ac249f79320c6?from=%2Fproduct-workflow%2Fsampling → 404
+12-14 11:31:15 [业务1] 打开 /product-workflow/sampling
+12-14 11:31:19 [业务1] 打开 /product-workflow/sampling/cb6139efd0b947a9bdfa789166d43aa0?from=%2Fproduct-workflow%2Fsampling
+12-14 11:31:21 [业务1] 打开 /product-workflow/sampling/cb6139efd0b947a9bdfa789166d43aa0?act=notice&from=%2Fproduct-workflow%2Fsampling%2Fcb6139efd0b947a9bdfa789166d43aa0%3Ffrom%3D%252Fproduct-workflow%252Fsampling
+12-14 11:31:29 [业务1] 上传 artwork 帆布袋设计稿.pdf（单 cb6139）
+12-14 11:31:29 [业务1] 办理 notice（单 cb6139）
+12-14 11:31:29 [业务1] 打开 /product-workflow/sampling/cb6139efd0b947a9bdfa789166d43aa0?from=%2Fproduct-workflow%2Fsampling
+12-14 11:31:31 [业务1] 打开 /product-workflow/sampling/cb6139efd0b947a9bdfa789166d43aa0?act=buyer&from=%2Fproduct-workflow%2Fsampling%2Fcb6139efd0b947a9bdfa789166d43aa0%3Ffrom%3D%252Fproduct-workflow%252Fsampling
+12-14 11:31:39 [业务1] 上传 buyer_check 参考图.png（单 cb6139）
+12-14 11:31:43 [业务1] 上传 buyer_check 样品侧面.jpg（单 cb6139）
+12-14 11:31:45 [业务1] 办理 buyer（单 cb6139）
+12-14 11:31:45 [业务1] 打开 /product-workflow/sampling/cb6139efd0b947a9bdfa789166d43aa0?from=%2Fproduct-workflow%2Fsampling
+12-14 11:34:19 测试版已打开：http://127.0.0.1:19859/
+12-14 11:34:19 接着用上次的办理记录

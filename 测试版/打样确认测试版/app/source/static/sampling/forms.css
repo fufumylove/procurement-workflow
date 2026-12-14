@@ -262,3 +262,9 @@ a.fm-itemname:hover { color:var(--blue); text-decoration:underline }
   .fm-stockstrip > div + div { padding-left:12px }
   .fm-page .actions .spacer { flex:0 0 auto }
 }
+
+/* 买手确认记录：多文件逐条列出 */
+.fm-multifile-list { border:1px solid #d9e3f5; border-radius:6px; background:#f8faff; padding:6px 11px; display:flex; flex-direction:column; gap:7px; font-size:15px; line-height:1.5 }
+.fm-multifile-row { display:flex; align-items:center; gap:9px; flex-wrap:wrap; min-width:0 }
+.fm-multifile-row .fm-filemeta { margin-left:auto; font-size:12px; color:#6b7a8d }
+.field.invalid .fm-multifile-list { border-color:#d77a6f; background:#fff8f7 }

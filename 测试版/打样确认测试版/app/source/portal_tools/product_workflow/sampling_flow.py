@@ -222,7 +222,9 @@ def _read_fields(case, form, payload):
         raw = payload.get(key)
         if form["key"] == "archive" and key not in payload:
             raw = f.get("default")
-        if kind == "attachments":
+        if kind == "attachments" or (kind == "attachment" and key == "buyer_check"):
+            # 多文件字段，以及买手确认记录（需多文件归档）：接受 id 数组
+            # 其它 attachment 字段（checklist/spec/report 等）保持字符串单文件逻辑
             files = _read_files(case, f, raw)
             if files or f["required"]:
                 values[key] = files

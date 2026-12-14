@@ -2,62 +2,62 @@
  "seeded_on": "2026-12-14",
  "cases": [
   {
-   "id": "9e329d1d4b534d5281e23d1d465be1e4",
+   "id": "cb6139efd0b947a9bdfa789166d43aa0",
    "key": "A",
    "summary": "刚建好，等业务1 登记打样通知。适合从头走一遍，附件用「测试用文件」里的文件。"
   },
   {
-   "id": "9ba349cc15bf403c93afe7c0fd24165e",
+   "id": "13bc314d871247aca2dd813194e3cc8b",
    "key": "B",
    "summary": "通知、买手样、Spec、Checklist 都已完成，等 QA1 寄 QA 样（可填单号）。"
   },
   {
-   "id": "26ebf5aa27ec40c1bc36e55d63ad670d",
+   "id": "a26c86f2e0d4447baa1568daaea85458",
    "key": "C",
    "summary": "QA 样第一轮被客户退回、第二轮通过，测试样已交业务，等业务1 登记实验室测试。"
   },
   {
-   "id": "2dc50bbe154f4f1f9e25d5787184ec66",
+   "id": "f6673f01aae442d78aea5f3b444342ce",
    "key": "D",
    "summary": "签样已寄出，等 QA1 一页登记客户判定、寄回并收件；DSS 归档核对也可以同时办。"
   },
   {
-   "id": "ecbeaf589308433fb785de7b8461e3b0",
+   "id": "e2b329074cbe46c88cba90ef2971511a",
    "key": "E",
    "summary": "全流程已走完并归档，签样在签样库里。QC1 有一件未归还，可以办归还或再领用；QA1 有一条签样到期提醒。"
   },
   {
-   "id": "9a6e4b87092142fa800884ef1651e283",
+   "id": "d8a5b34606c046a78f34c694a45715f0",
    "key": "F",
    "summary": "QA1 提报测试样 3 件后直接交采购，等采购1 交付（勾「已提交」才能登记）。"
   },
   {
-   "id": "a3eb7cf233cd4ac9a94d8ffffdccba4a",
+   "id": "9164667534734e9f90cd309d55d0ae95",
    "key": "G",
    "summary": "实验室判定不合格（缝线强度），等采购1 重新交付测试样。"
   },
   {
-   "id": "3586dc76d5984a07aef847126fabbde0",
+   "id": "7648eb9feb064589968b1319296ea7f1",
    "key": "H",
    "summary": "第 1 轮签样被客户退回，等采购1 重新采购签样（一次采购）。"
   },
   {
-   "id": "d2ee5348ac9d4877b4e5ef8d86a5b5e4",
+   "id": "fa6d33f19b5c49979be0ed1fd096f03e",
    "key": "I",
    "summary": "第 1 轮退回、第 2 轮通过并签回，等 QA1 登记有效期（可填自定义到期日）。"
   },
   {
-   "id": "4e5b52b538a94548a9c6367bf898b420",
+   "id": "b5a8bc3cb1f746d3acaa8ecdd16bac52",
    "key": "J",
    "summary": "签样已收到、还没寄给客户：QA1 可以登记「寄出签样」（选已寄出才能提交），也可以先做 DSS 归档核对。"
   },
   {
-   "id": "6c34fb5f6de24c79a1ac637858a54e6d",
+   "id": "470c0407c83b4cebadecc4ce2f18d923",
    "key": "K",
    "summary": "QA 样已寄出，等 QA1 登记判定（可以试退回：修改意见必填，客户测试要求可不填）。"
   },
   {
-   "id": "9892e1d1e9bb4f09a502e50146dc3cfd",
+   "id": "7f5e6e86e17e46049562b0d77b899c27",
    "key": "L",
    "summary": "签样数量已定 5 件，等采购1 一次采购（一组批号和数量，勾「已提交」）。"
   }

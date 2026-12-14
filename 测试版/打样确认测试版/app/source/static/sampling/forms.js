@@ -425,7 +425,9 @@
       ctl.invalidTargets = [box];
     } else if (kind === "attachment") {
       label = h("label", { class: "flabel", for: id, id: id + "-label" }, labelText, optMark);
-      attachmentControl(F, f, opts, ctl, { id, described, changed, label });
+      // 买手确认记录：多文件逐条列出（其它 attachment 字段保持单文件控件不变）
+      if ((f.kind || f.key) === "buyer_check") attachmentMultiControl(F, f, opts, ctl, { id, described, changed, label });
+      else attachmentControl(F, f, opts, ctl, { id, described, changed, label });
       body = ctl.body;
       focusEl = ctl.focusEl;
     } else if (kind === "attachments") {
@@ -638,6 +640,78 @@
     fill();
   }
 
+  /**
+   * 多文件附件控件（用于“买手确认记录”）：
+   * 上传的文件逐条列在内容框内，可逐条移除；值为 id 数组，兼容旧单的单个 id。
+   * 移除只从本字段列表删掉 id，不删案件附件本身（系统无单文件删除接口）。
+   */
+  function attachmentMultiControl(F, f, opts, ctl, { id, described, changed, label }) {
+    const kind = f.kind || f.key;
+    const canUpload = () => !!(F.state.c.upload_kinds && F.state.c.upload_kinds[kind]);
+    const asIds = v => {
+      if (Array.isArray(v)) return v.map(str).filter(Boolean);
+      const s = str(v);
+      return s ? [s] : [];
+    };
+    let value = asIds(initialValue(F, f, opts));
+    let busy = false, locked = false;
+    const labelId = id + "-label";
+    const list = h("div", { class: "fm-multifile-list" });
+    const picker = h("input", { type: "file", class: "visually-hidden", tabindex: "-1", "aria-hidden": "true", accept: SP.uploadAccept() });
+    const upBtn = SP.button(opts.uploadLabel || "上传新文件", { variant: "ghost", icon: "upload", small: true, onClick: () => picker.click() });
+    upBtn.id = id + "-up";
+    upBtn.setAttribute("aria-describedby", described);
+    const status = h("p", { class: "fm-upstatus", role: "status" });
+    const chosenFiles = () => value.map(v => SP.attachment(F.state.c, v)).filter(file => file && file.kind === kind);
+    const what = () => val(opts.label) || cleanLabel(f.label);
+    const emptyText = () => {
+      if (!F.isRequired(f)) return "还没有选择文件，可以空着提交。";
+      return canUpload() ? joinText("本单还没有", what(), "，请上传文件。") : joinText("本单还没有", what(), "。");
+    };
+    /** 只重绘列表与按钮，不调用 ctl.sync（onSync 指向它，避免 sync→paint→sync 递归） */
+    function paintBox() {
+      const files = chosenFiles();
+      if (!files.length) {
+        put(list, h("span", { class: "muted" }, emptyText()));
+      } else {
+        put(list, files.map(file => h("div", { class: "fm-multifile-row" },
+          h("span", { class: ["format", SP.fileExt(file.name)] }, SP.fileExt(file.name).slice(0, 4)),
+          h("a", { class: "fm-filename", href: SP.url.file(F.state.c.id, file.id), title: "下载 " + file.name }, file.name),
+          h("span", { class: "fm-filemeta" }, [versionOf(F.state.c, file.id), SP.person(file.uploader_id), SP.fmtDateTime(file.created)].filter(Boolean).join(" · ")))));
+      }
+      upBtn.hidden = !canUpload();
+      upBtn.className = "ghost small fm-act" + (busy ? " busy" : "");
+      label.htmlFor = upBtn.id;
+    }
+    function paint() {
+      paintBox();
+      if (ctl.sync) ctl.sync();
+    }
+    picker.addEventListener("change", () => {
+      const file = picker.files && picker.files[0];
+      picker.value = "";
+      if (file) F.upload(ctl, kind, file);
+    });
+    ctl.body = h("div", { class: "fm-file", role: "group", "aria-labelledby": labelId }, list, upBtn, picker, status);
+    ctl.focusEl = upBtn;
+    ctl.focus = () => upBtn.focus();
+    ctl.invalidTargets = [list];
+    ctl.get = () => value.slice();
+    ctl.set = v => { value = asIds(v); paint(); };
+    ctl.refresh = paint;
+    ctl.choose = fileId => { const s = str(fileId); if (s && !value.includes(s)) value.push(s); paint(); };
+    ctl.keep = () => ({ on: value.slice(), for: value.join(",") });
+    ctl.onSync = paintBox;
+    ctl.extraHint = () => (canUpload() && !opts.compact && !value.length && ctl.errorKind === "upload" ? SP.uploadHint() : "");
+    ctl.canUpload = canUpload;
+    ctl.setStatus = (text, tone) => { status.textContent = text || ""; status.className = "fm-upstatus" + (tone ? " " + tone : ""); };
+    ctl.setBusy = on => { busy = !!on; upBtn.disabled = busy || locked; upBtn.classList.toggle("busy", busy); };
+    ctl.lockUpload = on => { locked = !!on; upBtn.disabled = busy || locked; };
+    ctl.isFile = true;
+    ctl.kind = kind;
+    paint();
+  }
+  
   /**
    * 多份附件（type "attachments"，打样设计稿）：
    * - 「选择文件」一次可选多份。选中的文件先暂存在本页、不立即上传；每份写明大小和版本说明（本单已有同名文件时，
