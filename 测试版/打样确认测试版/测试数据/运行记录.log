@@ -651,3 +651,22 @@ StopIteration
 12-14 11:31:45 [业务1] 打开 /product-workflow/sampling/cb6139efd0b947a9bdfa789166d43aa0?from=%2Fproduct-workflow%2Fsampling
 12-14 11:34:19 测试版已打开：http://127.0.0.1:19859/
 12-14 11:34:19 接着用上次的办理记录
+12-14 13:52:56 [业务1] 打开 /product-workflow/sampling/cb6139efd0b947a9bdfa789166d43aa0?from=%2Fproduct-workflow%2Fsampling
+12-14 13:53:08 重新开始一轮：原记录已移到 20261214-135308
+12-14 13:53:09 演练单已备好 12 张（1.0 秒）
+12-14 13:53:14 [业务1] 打开 /product-workflow/sampling/cb6139efd0b947a9bdfa789166d43aa0?from=%2Fproduct-workflow%2Fsampling → 404
+12-14 13:53:15 [业务1] 打开 /product-workflow/sampling/cb6139efd0b947a9bdfa789166d43aa0?from=%2Fproduct-workflow%2Fsampling → 404
+12-14 13:53:16 [业务1] 打开 /product-workflow/sampling
+12-14 13:53:17 [业务1] 打开 /product-workflow/sampling/4837898b9eda407983c937403ca74404?from=%2Fproduct-workflow%2Fsampling
+12-14 13:53:19 [业务1] 打开 /product-workflow/sampling/4837898b9eda407983c937403ca74404?from=%2Fproduct-workflow%2Fsampling
+12-14 13:53:20 [业务1] 打开 /product-workflow/sampling?view=todo
+12-14 13:53:21 [业务1] 打开 /product-workflow/sampling/037fc4893c9a45daa9831f4c737f3fa1?from=%2Fproduct-workflow%2Fsampling%3Fview%3Dtodo
+12-14 13:53:23 [业务1] 打开 /product-workflow/sampling/037fc4893c9a45daa9831f4c737f3fa1?act=notice&from=%2Fproduct-workflow%2Fsampling%2F037fc4893c9a45daa9831f4c737f3fa1%3Ffrom%3D%252Fproduct-workflow%252Fsampling%253Fview%253Dtodo
+12-14 13:53:33 [业务1] 上传 artwork 帆布袋设计稿.pdf（单 037fc4）
+12-14 13:53:33 [业务1] 办理 notice（单 037fc4）
+12-14 13:53:33 [业务1] 打开 /product-workflow/sampling/037fc4893c9a45daa9831f4c737f3fa1?from=%2Fproduct-workflow%2Fsampling%3Fview%3Dtodo
+12-14 13:53:36 [业务1] 打开 /product-workflow/sampling/037fc4893c9a45daa9831f4c737f3fa1?act=buyer&from=%2Fproduct-workflow%2Fsampling%2F037fc4893c9a45daa9831f4c737f3fa1%3Ffrom%3D%252Fproduct-workflow%252Fsampling%253Fview%253Dtodo
+12-14 13:53:46 [业务1] 上传 buyer_check 参考图.png（单 037fc4）
+12-14 13:53:50 [业务1] 上传 buyer_check 样品侧面.jpg（单 037fc4）
+12-14 13:53:52 [业务1] 办理 buyer（单 037fc4）
+12-14 13:53:52 [业务1] 打开 /product-workflow/sampling/037fc4893c9a45daa9831f4c737f3fa1?from=%2Fproduct-workflow%2Fsampling%3Fview%3Dtodo
