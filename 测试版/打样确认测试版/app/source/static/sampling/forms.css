@@ -1,0 +1,264 @@
+/* 打样确认 · 办理表单（草图 11–45）。只给 .fm-* 写规则；原型的 sx-* 只在 .fm-page 内生效。 */
+.fm-page { display:grid; gap:20px; min-width:0 }
+.fm-page .cols { align-items:start }
+.fm-page .fm-form > .panelbody > .fields:first-of-type { margin-top:18px }
+.fm-msgs:empty { display:none }
+.fm-msgs .formerror, .fm-msgs .formwarn { margin-top:16px; outline:none }
+.fm-msgs .formerror p, .fm-msgs .formwarn p { margin:0 }
+.fm-msgs .formerror > div, .fm-msgs .formwarn > div { display:grid; gap:8px; justify-items:start }
+.fm-msgs svg.ico { margin-top:2px }
+.fm-page form > .banner { margin:16px 0 0 }
+.fm-page .fhint[hidden], .fm-page .ferror[hidden] { display:none !important }
+.fm-lead { margin-top:16px; font-size:14px; color:#4a5f75 }
+
+/* 右侧：紧凑案件卡、流程提示 */
+.fm-caseref { padding:13px 15px }
+.fm-caseref .casetop { margin-bottom:0 }
+.fm-aside { gap:14px }
+.fm-page .note p + p { margin-top:6px }
+.fm-page .note .fm-serverhint { color:#28528c }
+.fm-inlink { color:var(--blue); font-weight:600; text-decoration:underline; text-underline-offset:2px }
+
+/* 只读框里的文件卡、批次提示 */
+.fm-page .box.read .tbadge { margin-left:6px }
+.fm-newver { font-size:12px; padding:0 6px }
+.fm-bound { display:flex; align-items:center; gap:10px }
+.fm-bound .box.file { flex:1; min-width:0 }
+.fm-calc b { font-weight:600; font-variant-numeric:tabular-nums }
+
+/* 附件字段：已选文件是一张文件卡（右侧「更换文件」「上传新文件」）；没选文件时是虚线框 + 说明 + 上传按钮，
+   本单有同类文件时下面再给下拉框 */
+.fm-file { display:grid; grid-template-columns:minmax(0,1fr); gap:8px }
+.fm-filebox { min-height:43px; border:1px solid #d9e3f5; border-radius:6px; background:#f8faff; padding:7px 11px; display:flex; align-items:center; gap:6px 18px; flex-wrap:wrap; font-size:15px; line-height:1.4 }
+.fm-filebox.fm-empty { border-style:dashed; border-color:#c3d2e6; background:#fbfcfe; font-size:13px }
+.fm-fileinfo { display:flex; align-items:center; gap:4px 9px; flex:1 1 240px; min-width:0; flex-wrap:wrap }
+.fm-filename { color:var(--ink); font-weight:550; overflow-wrap:anywhere; min-width:0 }
+.fm-filename:hover { color:var(--blue); text-decoration:underline }
+.fm-filemeta { margin-left:auto; font-size:12px; color:#6a7d91; white-space:nowrap }
+.fm-fileacts { display:flex; align-items:center; gap:4px 16px; flex-wrap:wrap; margin-left:auto }
+.fm-fileacts .linkbtn { padding:3px 0; font-size:13px; gap:5px }
+.fm-filepick select { width:100% }
+.fm-upstatus { font-size:12px; color:#2c5a99; margin:0 }
+.fm-upstatus:empty { display:none }
+.fm-upstatus.ok { color:var(--green) }
+.fm-page .field.invalid .fm-filebox { border-color:#d77a6f; background:#fff8f7 }
+
+/* 多份附件（打样设计稿）：本单已上传（勾选「使用」）+ 待上传（提交时按顺序上传），底部是份数和「选择文件」；
+   一份也没有时整块是虚线框 */
+.fm-files { display:grid; grid-template-columns:minmax(0,1fr); gap:8px }
+.fm-multi { border:1px solid #d9e3f5; border-radius:6px; background:#f8faff; overflow:hidden }
+.fm-multi.fm-empty { border-style:dashed; border-color:#c3d2e6; background:#fbfcfe }
+.fm-group { padding:8px 0 2px }
+.fm-group + .fm-group { border-top:1px solid #e1e8f3 }
+.fm-grouph { padding:0 12px 3px; font-size:12px; font-weight:650; color:#415973 }
+.fm-grouph small { font-size:12px; font-weight:400; color:#6a7d91 }
+.fm-items { list-style:none; margin:0; padding:0 }
+.fm-item { display:grid; grid-template-columns:auto minmax(0,1fr) auto; align-items:center; gap:4px 12px; padding:7px 12px; font-size:14px; line-height:1.45 }
+.fm-item + .fm-item { border-top:1px solid #e9eef6 }
+.fm-itemmain { min-width:0; display:flex; align-items:baseline; flex-wrap:wrap; gap:1px 10px }
+.fm-itemname { font-weight:550; color:var(--ink); overflow-wrap:anywhere; min-width:0 }
+a.fm-itemname:hover { color:var(--blue); text-decoration:underline }
+.fm-itemmeta { font-size:12px; color:#6a7d91 }
+.fm-item.is-uncertain .fm-itemmeta { color:#8c4a12 }
+.fm-fresh { font-size:11px; padding:0 6px; align-self:center }
+.fm-itemacts { display:flex; align-items:center; justify-content:flex-end; gap:4px 14px; flex-wrap:wrap }
+.fm-itemacts .linkbtn { padding:3px 0; font-size:13px }
+.fm-itemacts .fm-del { color:var(--red) }
+.fm-nopreview { font-size:12px; color:#7a8b9c; white-space:nowrap }
+.fm-use { display:inline-flex; align-items:center; gap:6px; font-size:13px; font-weight:600; color:#2a4a70; cursor:pointer; white-space:nowrap }
+.fm-use input { margin:0; width:16px; height:16px; accent-color:var(--blue); cursor:pointer }
+.fm-use:has(input:disabled), .fm-use input:disabled { cursor:not-allowed }
+.fm-preview { grid-column:1/-1; padding:3px 0 2px }
+.fm-preview a { display:inline-block; max-width:100% }
+.fm-preview img { display:block; max-width:min(100%,320px); max-height:220px; object-fit:contain; border:1px solid #d9e3f5; border-radius:5px; background:#fff }
+.fm-multibar { display:flex; align-items:center; justify-content:space-between; gap:6px 14px; flex-wrap:wrap; padding:7px 12px; border-top:1px solid #e1e8f3; background:#fff }
+.fm-multi.fm-empty .fm-multibar { border-top:0; background:none; min-height:41px; padding:5px 11px }
+.fm-multicount { font-size:13px; color:#4b6280 }
+.fm-multi.fm-empty .fm-multicount { color:#7a8b9c }
+.fm-page .field.invalid .fm-multi { border-color:#d77a6f }
+.fm-page .field.invalid .fm-multi.fm-empty { background:#fff8f7 }
+
+/* 判定：通过 / 退回 */
+.fm-conclusion { margin-top:20px; padding:11px 13px; background:#f6f9fd; border:1px solid #dfe8f3; border-radius:7px }
+.fm-conclusion.warn { background:#fff6eb; border-color:#f1d8b7 }
+.fm-conclusion .fm-radiogroup { display:flex; align-items:center; gap:8px 14px; flex-wrap:wrap }
+.fm-conclusion .flabel { margin:0 }
+.fm-conclusion.warn .flabel { color:#87512b }
+.fm-conclusion .radio { padding:5px 13px; background:#fff }
+.fm-conclusion .radio.warn:has(input:checked) { background:#a8521e; color:#fff; border-color:#a8521e }
+.fm-conclusion .radio.warn:has(input:checked) input { accent-color:#fff }
+.fm-conclusion .fhint, .fm-conclusion .ferror { margin-top:6px }
+.fm-conclusion .field.invalid .radio { border-color:#d77a6f }
+.fm-page .field.fm-feedback { border-left:3px solid #c47b36; background:#fff9f2; padding:10px 13px 12px; border-radius:0 6px 6px 0 }
+.fm-page .field.fm-feedback .flabel { color:#885126 }
+.fm-page .field.fm-feedback textarea { border-color:#e4c8a9 }
+
+/* 状态确认：勾选框（「已提交」「已核对」）和单选（「已收到 / 未收到」），默认是未完成状态 */
+.fm-check { display:inline-flex; align-items:center; gap:9px; min-height:39px; padding:7px 14px 7px 12px; border:1px solid #cfdae6; border-radius:6px; background:#fff; font-size:14px; font-weight:600; color:#2a4a70; cursor:pointer; max-width:100% }
+.fm-check input { margin:0; width:18px; height:18px; flex:none; accent-color:var(--blue); cursor:pointer }
+.fm-check:has(input:checked) { border-color:#97b4f2; background:#f0f5ff; color:var(--blue) }
+.fm-check:focus-within { outline:3px solid var(--focus); outline-offset:1px }
+.fm-page .field.invalid .fm-check { border-color:#d77a6f; background:#fff8f7 }
+.fm-checkfield .fhint, .fm-checkfield .ferror { margin-top:5px }
+.fm-choicefield .choice { gap:8px }
+.fm-choicefield .radio { padding:6px 14px }
+.fm-choicefield .radio.neg:has(input:checked) { color:#55677a; border-color:#c3cfdb; background:#f3f6f9 }
+.fm-page .field.invalid .fm-choice .radio { border-color:#d77a6f }
+/* 提交按钮旁的原因：还没勾选、还没选到「已收到」时按钮是灰色 */
+.fm-gate { font-size:13px; line-height:1.5; color:#8c4a12; text-align:right; max-width:420px }
+/* 客户判定还没选时的提示 */
+.fm-pick { display:flex; align-items:flex-start; gap:7px; margin-top:16px; font-size:13px; line-height:1.55; color:#4a6480 }
+.fm-pick svg.ico { margin-top:1px; color:#6b88a8 }
+
+/* 上一轮的退回意见 */
+.fm-history { margin-top:18px; background:#fff7ee; border-left:3px solid #c77b35; border-radius:0 6px 6px 0; padding:9px 13px; color:#6e4318; font-size:14px; line-height:1.55 }
+.fm-history dl { display:grid; grid-template-columns:max-content minmax(0,1fr); gap:4px 14px; margin:0 }
+.fm-history dt { font-weight:650; color:#884911; font-size:13px; padding-top:1px }
+.fm-history dd { margin:0; overflow-wrap:anywhere }
+
+/* 两批签样 */
+.fm-pair { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:12px; margin-top:20px }
+.fm-batch { border:1px solid #cedcee; border-radius:7px; overflow:hidden; background:#f9fbff; min-width:0 }
+.fm-batch h3 { font-size:14px; color:#244873; background:#edf3fd; padding:8px 13px; border-bottom:1px solid #dbe4ef }
+.fm-page .fm-batch .fields { grid-template-columns:minmax(0,1.4fr) minmax(0,1fr); padding:11px; margin:0; gap:10px 12px }
+.fm-total { display:flex; align-items:baseline; justify-content:flex-end; gap:6px 12px; flex-wrap:wrap; color:#43586d; font-size:13px; margin:10px 0 0 }
+.fm-total strong { font-size:22px; line-height:1.2; color:#2459aa; font-variant-numeric:tabular-nums }
+.fm-total small { font-size:13px; font-weight:500 }
+.fm-total .fm-ok { color:var(--green); display:inline-flex; align-items:center; gap:4px }
+.fm-total .fm-bad { color:var(--red); font-weight:600 }
+
+/* DSS 归档：三份资料逐项 */
+.fm-docs { list-style:none; margin:16px 0 0; padding:0; border:1px solid #d8e2ec; border-radius:7px; overflow:hidden }
+.fm-doc { display:grid; grid-template-columns:41px minmax(0,1fr) 22px; gap:14px; align-items:start; padding:12px 14px }
+.fm-doc + .fm-doc { border-top:1px solid #e3e9ef }
+.fm-fileicon { display:grid; place-items:center; width:36px; height:42px; margin-top:2px; border-radius:3px; font:700 10px/1 Arial,sans-serif; clip-path:polygon(0 0,72% 0,100% 23%,100% 100%,0 100%); color:#395ba2; background:#e7edfc }
+.fm-fileicon.pdf { color:#9e4a3f; background:#f8e8e4 }
+.fm-fileicon.xlsx, .fm-fileicon.xls, .fm-fileicon.csv { color:#236c4b; background:#ddf1e6 }
+.fm-docmain { min-width:0 }
+.fm-doc .flabel { font-size:12px; color:#586d83; font-weight:500; margin-bottom:2px }
+.fm-doc .fm-file { gap:6px }
+.fm-doc .fm-filebox { border:0; background:none; padding:0; min-height:0 }
+.fm-doc .fm-filebox .format { display:none }
+.fm-doc .fm-filebox.fm-empty { border:1px dashed #c3d2e6; padding:6px 9px }
+.fm-doc .fm-filename { font-size:15px; font-weight:600 }
+.fm-doc .fm-filepick select { height:34px; min-height:34px; padding:5px 9px; font-size:13px }
+.fm-docshint { margin-top:8px }
+
+/* DSS 归档核对：每份文件下面是页面内预览（PDF 内嵌、图片、表格）和「已核对」勾选 */
+.fm-dss .fm-doc { grid-template-columns:41px minmax(0,1fr) }
+.fm-pvslot { margin-top:10px }
+.fm-pv { display:grid; gap:6px; min-width:0 }
+.fm-pvframe { display:block; width:100%; height:420px; border:1px solid #d9e3f5; border-radius:6px; background:#f4f6f9 }
+.fm-pvimg { display:inline-block; max-width:100%; justify-self:start }
+.fm-pvimg img { display:block; max-width:min(100%,520px); max-height:420px; object-fit:contain; border:1px solid #d9e3f5; border-radius:6px; background:#fff }
+.fm-pvtools { display:flex; flex-wrap:wrap; gap:4px 16px }
+.fm-pvtools .linkbtn { padding:2px 0; font-size:13px }
+.fm-pvnote { font-size:13px; color:#5d7186; line-height:1.55 }
+.fm-pvtable .loadingline { padding:10px 2px }
+.fm-pvsheet + .fm-pvsheet { margin-top:12px }
+.fm-pvsheet h4 { font-size:13px; font-weight:650; color:#415973; margin:0 0 5px }
+.fm-pvsheet .fm-pvnote { margin-top:5px }
+.fm-sheetwrap { max-height:420px; overflow:auto; border:1px solid #d9e3f5; border-radius:6px; background:#fff }
+.fm-sheet { border-collapse:collapse; font-size:12.5px; line-height:1.45; color:#22394f; min-width:100% }
+.fm-sheet th, .fm-sheet td { border:1px solid #e3e9f1; padding:4px 8px; text-align:left; vertical-align:top; white-space:pre-wrap; overflow-wrap:anywhere; max-width:320px }
+.fm-sheet thead th { position:sticky; top:0; z-index:1; background:#eff3f8; color:#5a6f86; font-weight:600; text-align:center; white-space:nowrap }
+.fm-sheet th.fm-rowno { background:#f5f7fa; color:#7b8ea2; font-weight:500; text-align:right; white-space:nowrap; width:1%; position:sticky; left:0 }
+.fm-sheet thead th.fm-rowno { z-index:2; background:#eff3f8 }
+.fm-docck { display:flex; align-items:center; flex-wrap:wrap; gap:4px 14px; margin-top:10px }
+.fm-docck .field { margin:0 }
+.fm-docck .fhint, .fm-docck .ferror { margin-top:4px }
+.fm-recheck { font-size:12.5px; color:#8c4a12 }
+.fm-recheck:empty { display:none }
+
+/* QC 借还：库存条 + 凭单 */
+.fm-voucher { border:1px solid #cbdedb; border-radius:7px; overflow:hidden; margin-top:20px }
+.fm-stockstrip { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); padding:12px 15px; background:#eef6f4 }
+.fm-stockstrip > div { min-width:0 }
+.fm-stockstrip > div + div { border-left:1px solid #c7ded8; padding-left:19px }
+.fm-stockstrip span { display:block; font-size:13px; color:#536379; font-weight:550 }
+.fm-stockstrip b { display:block; font-size:19px; font-weight:650; color:#215b56; overflow-wrap:anywhere }
+.fm-loanref { padding:2px 15px 13px; background:#eef6f4 }
+.fm-page .fm-loanref .fields { margin-top:10px }
+.fm-loaninfo { display:grid; grid-template-columns:repeat(4,minmax(0,auto)); gap:2px 18px; margin:10px 0 0; font-size:13px; color:#3f5870 }
+.fm-loaninfo dt { color:#62798d; font-size:12px; grid-row:1 }
+.fm-loaninfo dd { margin:0; font-weight:600; grid-row:2; overflow-wrap:anywhere }
+.fm-voucherbody { padding:2px 16px 16px; border-top:1px dashed #a9c7c3 }
+.fm-page .fm-voucherbody .fields { margin-top:12px }
+
+/* 不可办理时的提示（空状态里的按钮图标保持按钮大小，不跟着空状态的大图标放大） */
+.fm-page .empty :is(.primary, .ghost) svg.ico { width:16px; height:16px; color:inherit }
+.fm-others { border-top:1px solid var(--line); padding-top:14px; margin-top:6px }
+.fm-others h3 { font-size:14px; color:#415973; margin-bottom:6px }
+.fm-others ul { list-style:none; margin:0; padding:0; display:grid; gap:4px }
+.fm-others a { display:inline-flex; align-items:center; gap:6px; color:var(--blue); font-weight:600; padding:4px 0 }
+.fm-others a:hover { text-decoration:underline }
+
+/* ---------- 原型 sx-* 上下文面板（只在表单页） ---------- */
+.fm-page .sx-panel { margin:0; padding:15px 16px 14px; color:#173654; background:#fff; border:1px solid var(--line); border-radius:10px; font-variant-numeric:tabular-nums; line-height:1.4 }
+.fm-page .sx-title { margin:0 0 12px; font-size:15px; font-weight:700; color:#233b55; letter-spacing:-.01em }
+.fm-page .sx-foot { font-size:12px; line-height:1.55; color:#5a6e82; border-top:1px solid #e4ebf2; padding-top:8px; margin:10px 0 0 }
+.fm-page .sx-rows > div { display:flex; align-items:baseline; gap:10px; justify-content:space-between; font-size:12px; line-height:1.5; padding:6px 0; border-bottom:1px solid #e7edf4 }
+.fm-page .sx-rows > div:last-child { border-bottom:0 }
+.fm-page .sx-rows span { color:#62798d; flex:none }
+.fm-page .sx-rows b { font-weight:600; color:#254461; text-align:right; min-width:0; overflow-wrap:anywhere }
+.fm-page .sx-parallel { list-style:none; margin:0 0 0 4px; padding:0 0 0 10px; border-left:1px solid #bbccdd }
+.fm-page .sx-parallel li { position:relative; display:flex; align-items:center; gap:7px; font-size:12px; line-height:1.4; padding:7px 0; border-bottom:1px solid #e7edf4 }
+.fm-page .sx-parallel li:last-child { border-bottom:0 }
+.fm-page .sx-parallel li::before { content:""; position:absolute; left:-10px; top:50%; width:7px; height:1px; background:#bbccdd }
+.fm-page .sx-parallel i { width:7px; height:7px; border-radius:50%; background:#cbd8e6; flex:none }
+.fm-page .sx-parallel b { font-weight:600; color:#254461; margin-right:auto }
+.fm-page .sx-parallel span { color:#62798d; white-space:nowrap }
+.fm-page .sx-parallel em { font-style:normal; font-size:11px; color:#7b8ea2; min-width:3em; text-align:right }
+.fm-page .sx-parallel .on i { background:#2163d0 }
+.fm-page .sx-parallel .on b, .fm-page .sx-parallel .on em { color:#175bc8 }
+.fm-page .sx-parallel .done i { background:#6fae90 }
+.fm-page .sx-parallel .done em { color:var(--green) }
+.fm-page .sx-path { display:flex; justify-content:space-between; list-style:none; margin:4px 0 10px; padding:0; position:relative }
+.fm-page .sx-path::before { content:""; position:absolute; height:1px; top:5px; left:16%; right:16%; background:#c6d5e4 }
+.fm-page .sx-path li { flex:1; display:flex; flex-direction:column; align-items:center; text-align:center; font-size:11px; line-height:1.4; color:#667b92; z-index:1 }
+.fm-page .sx-path li i { width:11px; height:11px; border-radius:50%; border:2px solid #bccbd9; background:#fff; margin-bottom:6px }
+.fm-page .sx-path li.done i { border-color:#8fbca5; background:#dfeee6 }
+.fm-page .sx-path li.here { color:#1d5fbd; font-weight:650 }
+.fm-page .sx-path li.here i { border-color:#2b68cb; background:#2b68cb }
+.fm-page .sx-dual { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:7px }
+.fm-page .sx-dual > div { padding:8px 9px; background:#f0f5fc; border-radius:5px; min-width:0 }
+.fm-page .sx-dual > div.same { background:#eaf5ef }
+.fm-page .sx-dual span { display:block; font-size:11px; color:#54728f; white-space:nowrap; overflow:hidden; text-overflow:ellipsis }
+.fm-page .sx-dual strong { display:block; font-size:23px; line-height:1.35; color:#184b89; font-weight:650 }
+.fm-page .sx-dual .same strong { color:var(--green) }
+.fm-page .sx-dual small { font-size:11px; color:#607a94; font-weight:500 }
+.fm-page .sx-dual.one { grid-template-columns:minmax(0,1fr) }
+.fm-page .sx-bars { display:grid; gap:10px; margin:6px 0 2px }
+.fm-page .sx-lane { display:grid; grid-template-columns:minmax(32px,72px) minmax(0,1fr) auto; align-items:center; gap:8px }
+.fm-page .sx-lane b, .fm-page .sx-lane em { font-size:11px; font-weight:600; color:#3f5870; font-style:normal; white-space:nowrap; overflow:hidden; text-overflow:ellipsis }
+.fm-page .sx-lane > i { height:6px; background:#e7edf5; border-radius:4px; overflow:hidden }
+.fm-page .sx-lane u { display:block; height:100%; background:#3376cf; border-radius:4px; transition:width .2s }
+.fm-page .sx-lane + .sx-lane u { background:#7295c1 }
+
+/* ---------- 窄屏 ---------- */
+@media (max-width:1100px) {
+  .fm-doc { grid-template-columns:36px minmax(0,1fr) 20px; gap:10px }
+  .fm-dss .fm-doc { grid-template-columns:36px minmax(0,1fr) }
+}
+@media (max-width:760px) {
+  .fm-page { gap:16px }
+  .fm-pair { grid-template-columns:1fr }
+  .fm-history dl { grid-template-columns:1fr; gap:0 }
+  .fm-history dd + dt { margin-top:6px }
+  .fm-doc { grid-template-columns:32px minmax(0,1fr); padding:11px 12px }
+  .fm-dss .fm-doc { grid-template-columns:32px minmax(0,1fr) }
+  .fm-pvframe { height:360px }
+  .fm-gate { text-align:left; max-width:none }
+  .fm-gate:not(:empty) { flex:1 1 100% }
+  .fm-fileicon { width:30px; height:36px }
+  .fm-filemeta { margin-left:0; white-space:normal }
+  .fm-fileacts { margin-left:0 }
+  .fm-item { grid-template-columns:auto minmax(0,1fr); padding:8px 10px }
+  .fm-itemacts { grid-column:2; justify-content:flex-start }
+  .fm-multibar { padding:7px 10px }
+  .fm-grouph { padding:0 10px 3px }
+  .fm-loaninfo { grid-template-columns:repeat(2,minmax(0,1fr)) }
+  .fm-loaninfo dt, .fm-loaninfo dd { grid-row:auto }
+  .fm-stockstrip > div + div { padding-left:12px }
+  .fm-page .actions .spacer { flex:0 0 auto }
+}

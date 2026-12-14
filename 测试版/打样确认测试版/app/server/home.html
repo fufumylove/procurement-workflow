@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>打样确认 · 测试版</title>
+<link rel="icon" href="/favicon.ico">
+<style>
+:root{--ink:#1b2b45;--muted:#5b6b85;--line:#dbe4f2;--blue:#2456d6;--bluebg:#eef3fd;--bg:#f4f7fb;--card:#fff;--amber:#8a5a00;--amberbg:#fff6e5;--red:#b3261e}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.65 system-ui,"Microsoft YaHei","PingFang SC",sans-serif}
+a{color:var(--blue)}h1,h2,h3,p{margin:0}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+.top{background:linear-gradient(135deg,#1c45b4,#2f6bea);color:#fff}
+.top .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;padding-top:26px;padding-bottom:26px}
+.top h1{font-size:26px;font-weight:700;letter-spacing:.01em}.top p{color:#dce7ff;margin-top:4px;font-size:14px}
+.flag{display:inline-block;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:3px 12px;font-size:13px}
+main.wrap{padding-top:26px;padding-bottom:40px}section{margin-bottom:28px}
+h2{font-size:17px;font-weight:650;margin-bottom:4px}.hint{color:var(--muted);font-size:14px;margin-bottom:12px}
+.people{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.person{display:flex;flex-direction:column;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px}
+.person b{font-size:17px}.person span{color:var(--muted);font-size:13.5px;flex:1}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:38px;padding:8px 16px;border-radius:9px;border:1px solid var(--line);background:#fff;color:var(--ink);font:inherit;font-size:14px;text-decoration:none;cursor:pointer}
+.btn.primary{background:var(--blue);border-color:var(--blue);color:#fff;font-weight:600}.btn.primary:hover{background:#1d49bb}
+.btn:hover{border-color:#b9cbea}.btn:disabled{opacity:.55;cursor:default}
+.btn:focus-visible,a:focus-visible{outline:3px solid #f3b23c;outline-offset:2px}
+.cases{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.case{padding:14px 18px}.case+.case{border-top:1px solid var(--line)}
+.case h3{font-size:15.5px;font-weight:650}.case p{color:var(--muted);font-size:13.5px;margin:2px 0 8px}
+.steps{display:flex;flex-wrap:wrap;gap:8px}.steps a{background:var(--bluebg);border:1px solid #cddaf1;border-radius:8px;padding:5px 11px;font-size:13.5px;text-decoration:none;color:var(--blue)}
+.steps a:hover{background:#e0e9fb}.tag{display:inline-block;margin-left:8px;font-size:12.5px;font-weight:500;border-radius:6px;padding:1px 8px;vertical-align:2px}
+.tag.green{color:#17663a;background:#e6f5ec}.tag.gray{color:#5b6b85;background:#edf1f7}
+.box{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+.box ol{margin:8px 0 0;padding-left:20px}.box li{margin:4px 0}
+.manage{display:flex;flex-wrap:wrap;gap:10px;align-items:center}.manage .note{color:var(--muted);font-size:13.5px;flex-basis:100%}
+.banner{background:var(--amberbg);border:1px solid #f1d7a5;color:var(--amber);border-radius:10px;padding:12px 16px;margin-bottom:20px}
+.wait{display:flex;align-items:center;gap:14px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px}
+.spin{width:26px;height:26px;border:3px solid #cfdcf2;border-top-color:var(--blue);border-radius:50%;animation:s 1s linear infinite;flex:none}
+@keyframes s{to{transform:rotate(360deg)}}@media(prefers-reduced-motion:reduce){.spin{animation:none}}
+footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);padding-top:14px}footer code{font-size:12.5px;word-break:break-all}
+#status{color:var(--muted);font-size:13.5px;flex-basis:100%}#status:empty{display:none}#status.err{color:var(--red)}
+@media(max-width:600px){.wrap{padding:0 14px}.top h1{font-size:22px}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <div><h1>打样确认 · 测试版</h1><p>点一个人的名字，就以他的身份办理。可以同时打开几个人的页面，互不影响，不用登录。</p></div>
+  <span class="flag">只在这台电脑上运行 · 数据都是虚构的</span>
+</div></header>
+<main class="wrap">
+{% if problem %}<div class="banner" role="alert">{{ problem }}</div>{% endif %}
+{% if not ready %}
+<div class="wait" role="status"><span class="spin" aria-hidden="true"></span><div><b>正在准备演练数据…</b><div class="hint" style="margin:0">第一次打开需要十几秒，好了会自动显示，不用刷新。</div></div></div>
+{% else %}
+<section aria-labelledby="h-people"><h2 id="h-people">选一个人进入</h2><p class="hint">每个人会在新标签页打开，标签上写着是谁。页面右下角的「测试版 · 换个角色」可以回到这里。</p>
+  <div class="people">{% for p in people %}<div class="person"><b>{{ p.name }}</b><span>{{ p.duty }}</span><a class="btn primary" href="{{ p.url }}" target="_blank" rel="noopener">{{ p.label }}</a></div>{% endfor %}</div></section>
+<section class="box" aria-labelledby="h-start"><h2 id="h-start">第一次用，可以这样走一张单</h2>
+  <ol>
+    <li>以业务1 打开，在「我的待办」里点「演练 A · 帆布袋」的「登记打样通知」。附件用文件夹里「测试用文件」的文件（可以一次选几份）。</li>
+    <li>切到业务1、采购1、QA1，各办一项：核对买手样、提供 Spec、编制 Checklist，三项可以同时办。</li>
+    <li>接着由 QA1 寄送 QA 样、登记判定……每一步办完，下一个人的待办里就会出现。想看整条流程，点页面右上角「查看完整流程」。</li>
+  </ol></section>
+<section aria-labelledby="h-cases"><h2 id="h-cases">现在轮到谁</h2><p class="hint">12 张演练单各停在不同环节，点一个环节就以对应的人打开。</p>
+  <div class="cases">{% for r in rows %}<div class="case"><h3>{{ r.title }}{% if r.deleted %}<span class="tag gray">已删除</span>{% elif r.archived %}<span class="tag green">已归档</span>{% endif %}</h3>
+    <p>{{ r.note }}</p><div class="steps">{% for s in r.steps %}<a href="{{ s.url }}" target="_blank" rel="noopener">{{ s.label }} → {{ s.who }}</a>{% else %}<span class="hint">没有待办环节</span>{% endfor %}</div></div>
+  {% else %}<div class="case"><p>还没有打样单。</p></div>{% endfor %}</div></section>
+{% endif %}
+<section class="box" aria-labelledby="h-manage"><h2 id="h-manage">停止和重新开始</h2>
+  <div class="manage">
+    <button class="btn" type="button" id="restart"{% if not ready %} disabled{% endif %}>重新开始一轮</button>
+    <button class="btn" type="button" id="stop">停止测试版</button>
+    <span class="note">「重新开始一轮」会把现在的记录移到「测试数据」里的「归档」，再生成 12 张新的演练单。「停止」后关掉网页就行，下次双击「打开打样测试版」接着用。</span>
+    <span id="status" role="status"></span>
+  </div></section>
+<footer>
+  <p>遇到问题：记下是哪个人、哪张单、点了什么、看到什么，连同「测试数据」文件夹里的「运行记录.log」一起发给把测试版给你的人。</p>
+  <p>附件用的文件：<code>{{ files }}</code></p><p>数据位置：<code>{{ data }}</code></p>{% if version %}<p>版本：{{ version }}</p>{% endif %}
+</footer>
+</main>
+<script>
+const token = {{ token|tojson }}, ready = {{ ready|tojson }}, status = document.getElementById("status");
+const say = (text, err) => { status.textContent = text; status.className = err ? "err" : ""; };
+const post = path => fetch(path, { method: "POST", headers: { "X-Kit-Token": token, "Content-Type": "application/json" }, body: "{}" })
+  .then(async r => { const d = await r.json().catch(() => ({})); if (!r.ok) throw new Error(d.error || "操作没有成功，请稍后再试。"); return d; });
+async function poll(until) {
+  for (;;) {
+    await new Promise(r => setTimeout(r, 1000));
+    try { const s = await (await fetch("/kit/health", { cache: "no-store" })).json(); if (until(s)) return location.reload(); }
+    catch (_) { /* 正在重启或已停止 */ }
+  }
+}
+if (!ready) poll(s => s.ready);
+document.getElementById("restart").addEventListener("click", async ev => {
+  if (!confirm("重新开始一轮？\n\n现在的办理记录会移到「测试数据」的「归档」里，再生成 12 张新的演练单。请先关掉其他打样页面。")) return;
+  ev.target.disabled = true; say("正在重新生成演练单，十几秒后自动刷新…");
+  try { await post("/kit/restart"); await new Promise(r => setTimeout(r, 500)); poll(s => s.ready); }
+  catch (e) { say(e.message, true); ev.target.disabled = false; }
+});
+document.getElementById("stop").addEventListener("click", async () => {
+  if (!confirm("停止打样测试版？\n\n办理记录会保留，下次打开接着用。")) return;
+  try { await post("/kit/stop"); document.querySelector("main").replaceChildren(); const b = document.createElement("div"); b.className = "banner"; b.textContent = "已停止。可以关掉所有打样页面；下次双击「打开打样测试版」接着用。"; document.querySelector("main").append(b); }
+  catch (e) { say(e.message, true); }
+});
+</script>
+</body></html>

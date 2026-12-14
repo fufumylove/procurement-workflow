@@ -1,0 +1,261 @@
+12-14 09:27:06 测试版已打开：http://127.0.0.1:19859/
+12-14 09:27:07 演练单已备好 12 张（0.9 秒）
+12-14 09:27:17 [业务1] 打开 /product-workflow/sampling?view=todo
+12-14 09:27:31 [业务1] 打开 /product-workflow/sampling/d8eae072ad0849edae9dba217060d142?from=%2Fproduct-workflow%2Fsampling%3Fview%3Dtodo
+12-14 09:29:03 [业务1] 打开 /product-workflow/sampling?view=todo
+12-14 09:29:05 [业务1] 打开 /product-workflow/sampling
+12-14 09:29:06 [业务1] 打开 /product-workflow/sampling?view=stock
+12-14 09:32:22 [QA1] 打开 /product-workflow/sampling?view=todo
+12-14 09:32:49 [业务1] 打开 /product-workflow/sampling?view=todo
+12-14 09:33:01 [业务1] 打开 /product-workflow/sampling
+12-14 09:34:38 [业务1] 打开 /product-workflow/sampling?view=todo
+12-14 09:34:40 [业务1] 打开 /product-workflow/sampling
+12-14 09:34:42 [业务1] 打开 /product-workflow/sampling/7b8957d4560e46dcb3b4f7c869f49b30?from=%2Fproduct-workflow%2Fsampling
+12-14 09:35:04 [业务1] 打开 /product-workflow/sampling
+12-14 09:35:15 [业务1] 打开 /product-workflow/sampling?view=todo
+12-14 09:35:18 [业务1] 打开 /product-workflow/sampling
+12-14 09:35:22 [业务1] 打开 /product-workflow/sampling/ce490335334c4bbe8936c93669c32f6b?from=%2Fproduct-workflow%2Fsampling
+12-14 09:35:32 [业务2] 打开 /product-workflow/sampling
+12-14 09:35:36 [管理员1] 打开 /product-workflow/sampling
+12-14 09:35:42 [采购2] 打开 /product-workflow/sampling
+12-14 09:35:46 [采购2] 打开 /product-workflow/sampling
+12-14 09:35:48 [采购2] 打开 /product-workflow/sampling?view=todo
+12-14 09:38:38 [业务1] 打开 /product-workflow/sampling?view=todo
+12-14 09:39:02 [业务1] 打开 /product-workflow/sampling
+12-14 09:39:10 [业务1] 打开 /product-workflow/sampling
+12-14 09:39:13 [业务1] 打开 /product-workflow/sampling?view=todo
+12-14 09:39:14 [业务1] 打开 /product-workflow/sampling
+12-14 09:39:29 [业务1] 打开 /product-workflow/sampling/303ff87c32d64701afdb1a29707ac142?from=%2Fproduct-workflow%2Fsampling
+12-14 09:39:47 [QC1] 打开 /product-workflow/sampling?view=stock
+12-14 09:39:57 [QC1] 打开 /product-workflow/sampling
+12-14 09:40:08 [QC1] 打开 /product-workflow/sampling?view=stock&case=303ff87c32d64701afdb1a29707ac142&act=return&from=%2Fproduct-workflow%2Fsampling%3Fview%3Dstock
+12-14 09:40:20 [QC1] 办理 return（单 303ff8）
+12-14 09:40:20 [QC1] 打开 /product-workflow/sampling?view=stock
+12-14 09:40:27 [QC1] 打开 /product-workflow/sampling
+12-14 09:40:41 [QA1] 打开 /product-workflow/sampling?view=todo
+12-14 09:40:49 [采购1] 打开 /product-workflow/sampling?view=todo
+12-14 09:42:14 [业务1] 打开 /product-workflow/sampling
+12-14 09:42:56 [管理员1] 打开 /product-workflow/sampling/7b8957d4560e46dcb3b4f7c869f49b30?from=%2Fproduct-workflow%2Fsampling
+12-14 09:43:27 [业务1] 打开 /product-workflow/sampling/77b4dc2deac54d4f941ac79e42ab8c21?from=%2Fproduct-workflow%2Fsampling
+12-14 09:43:32 [业务1] 打开 /product-workflow/sampling/77b4dc2deac54d4f941ac79e42ab8c21?act=notice&from=%2Fproduct-workflow%2Fsampling%2F77b4dc2deac54d4f941ac79e42ab8c21%3Ffrom%3D%252Fproduct-workflow%252Fsampling
+12-14 09:45:54 [业务1] 打开 /product-workflow/sampling/77b4dc2deac54d4f941ac79e42ab8c21?from=%2Fproduct-workflow%2Fsampling
+12-14 09:45:56 [业务1] 打开 /product-workflow/sampling
+12-14 09:46:14 [业务1] 打开 /product-workflow/sampling/45d6e5f299a24181b49fad44e5c18f55?from=%2Fproduct-workflow%2Fsampling
+12-14 09:46:19 [业务1] 打开 /product-workflow/sampling
+12-14 09:46:23 [业务1] 打开 /product-workflow/sampling/77b4dc2deac54d4f941ac79e42ab8c21?from=%2Fproduct-workflow%2Fsampling
+12-14 09:46:26 [业务1] 打开 /product-workflow/sampling
+12-14 09:46:30 [业务1] 打开 /product-workflow/sampling/f17f4fe02fbe4cf3a4ffdfaddc3d61e4?from=%2Fproduct-workflow%2Fsampling
+12-14 09:46:40 [QA1] 打开 /product-workflow/sampling/f17f4fe02fbe4cf3a4ffdfaddc3d61e4?from=%2Fproduct-workflow%2Fsampling%3Fview%3Dtodo
+12-14 09:46:44 [QA1] 打开 /product-workflow/sampling/f17f4fe02fbe4cf3a4ffdfaddc3d61e4?act=validity&from=%2Fproduct-workflow%2Fsampling%2Ff17f4fe02fbe4cf3a4ffdfaddc3d61e4%3Ffrom%3D%252Fproduct-workflow%252Fsampling%253Fview%253Dtodo
+12-14 09:47:00 [QA1] 打开 /product-workflow/sampling/f17f4fe02fbe4cf3a4ffdfaddc3d61e4?from=%2Fproduct-workflow%2Fsampling%3Fview%3Dtodo
+12-14 09:47:18 [QA1] 打开 /product-workflow/sampling/f17f4fe02fbe4cf3a4ffdfaddc3d61e4?act=validity&from=%2Fproduct-workflow%2Fsampling%2Ff17f4fe02fbe4cf3a4ffdfaddc3d61e4%3Ffrom%3D%252Fproduct-workflow%252Fsampling%253Fview%253Dtodo
+12-14 09:47:30 [业务1] 打开 /product-workflow/sampling
+12-14 09:47:40 [QA1] 办理 validity（单 f17f4f）
+12-14 09:47:40 [QA1] 打开 /product-workflow/sampling/f17f4fe02fbe4cf3a4ffdfaddc3d61e4?from=%2Fproduct-workflow%2Fsampling%3Fview%3Dtodo
+12-14 09:48:33 [QA1] 打开 /product-workflow/sampling?view=todo
+12-14 09:48:59 [QA1] 打开 /product-workflow/sampling
+12-14 09:49:07 [QA1] 打开 /product-workflow/sampling/77b4dc2deac54d4f941ac79e42ab8c21?from=%2Fproduct-workflow%2Fsampling
+12-14 09:49:12 [业务1] 打开 /product-workflow/sampling/77b4dc2deac54d4f941ac79e42ab8c21?from=%2Fproduct-workflow%2Fsampling
+12-14 09:49:16 [业务1] 打开 /product-workflow/sampling/77b4dc2deac54d4f941ac79e42ab8c21?act=notice&from=%2Fproduct-workflow%2Fsampling%2F77b4dc2deac54d4f941ac79e42ab8c21%3Ffrom%3D%252Fproduct-workflow%252Fsampling
+12-14 09:49:30 [业务1] 上传 artwork 帆布袋设计稿.pdf（单 77b4dc）
+12-14 09:49:30 [业务1] 办理 notice（单 77b4dc）
+12-14 09:49:30 [业务1] 打开 /product-workflow/sampling/77b4dc2deac54d4f941ac79e42ab8c21?from=%2Fproduct-workflow%2Fsampling
+12-14 09:49:36 [业务1] 打开 /product-workflow/sampling/77b4dc2deac54d4f941ac79e42ab8c21?act=buyer&from=%2Fproduct-workflow%2Fsampling%2F77b4dc2deac54d4f941ac79e42ab8c21%3Ffrom%3D%252Fproduct-workflow%252Fsampling
+12-14 09:49:59 [业务1] 上传 buyer_check 参考图.png（单 77b4dc）
+12-14 09:50:04 [业务1] 上传 buyer_check 样品侧面.jpg（单 77b4dc）
+12-14 09:50:08 [业务1] 上传 buyer_check 样品正面.png（单 77b4dc）
+12-14 09:50:23 [业务1] 上传 buyer_check 参考图.png（单 77b4dc）
+12-14 09:51:25 [QA1] 打开 /product-workflow/sampling?view=todo
+12-14 09:51:31 [QA1] 打开 /product-workflow/sampling/77b4dc2deac54d4f941ac79e42ab8c21?from=%2Fproduct-workflow%2Fsampling%3Fview%3Dtodo
+12-14 09:51:39 [QA1] 打开 /product-workflow/sampling/77b4dc2deac54d4f941ac79e42ab8c21?act=checklist&from=%2Fproduct-workflow%2Fsampling%2F77b4dc2deac54d4f941ac79e42ab8c21%3Ffrom%3D%252Fproduct-workflow%252Fsampling%253Fview%253Dtodo
+12-14 09:51:49 [业务1] 打开 /product-workflow/sampling/77b4dc2deac54d4f941ac79e42ab8c21?from=%2Fproduct-workflow%2Fsampling
+12-14 09:51:56 [业务1] 打开 /product-workflow/sampling
+12-14 09:51:59 [业务1] 打开 /product-workflow/sampling/77b4dc2deac54d4f941ac79e42ab8c21?from=%2Fproduct-workflow%2Fsampling
+12-14 09:52:27 [业务1] 打开 /product-workflow/sampling/77b4dc2deac54d4f941ac79e42ab8c21?act=buyer&from=%2Fproduct-workflow%2Fsampling%2F77b4dc2deac54d4f941ac79e42ab8c21%3Ffrom%3D%252Fproduct-workflow%252Fsampling
+12-14 09:54:07 [QA1] 上传 checklist 帆布袋 Checklist.xlsx（单 77b4dc）
+12-14 09:54:09 [QA1] 办理 checklist（单 77b4dc）
+12-14 09:54:09 [QA1] 打开 /product-workflow/sampling/77b4dc2deac54d4f941ac79e42ab8c21?from=%2Fproduct-workflow%2Fsampling%3Fview%3Dtodo
+12-14 09:54:15 [采购1] 打开 /product-workflow/sampling/c7d0fd3b76f84478b4aefa6a2882a484?from=%2Fproduct-workflow%2Fsampling%3Fview%3Dtodo
+12-14 09:54:17 [采购1] 打开 /product-workflow/sampling?view=todo
+12-14 09:54:21 [采购1] 打开 /product-workflow/sampling/77b4dc2deac54d4f941ac79e42ab8c21?from=%2Fproduct-workflow%2Fsampling%3Fview%3Dtodo
+12-14 09:54:24 [采购1] 打开 /product-workflow/sampling/77b4dc2deac54d4f941ac79e42ab8c21?act=spec&from=%2Fproduct-workflow%2Fsampling%2F77b4dc2deac54d4f941ac79e42ab8c21%3Ffrom%3D%252Fproduct-workflow%252Fsampling%253Fview%253Dtodo
+12-14 09:54:29 [采购1] 上传 spec 帆布袋 Spec.pdf（单 77b4dc）
+12-14 09:54:30 [采购1] 办理 spec（单 77b4dc）
+12-14 09:54:30 [采购1] 打开 /product-workflow/sampling/77b4dc2deac54d4f941ac79e42ab8c21?from=%2Fproduct-workflow%2Fsampling%3Fview%3Dtodo
+12-14 09:54:35 [业务1] 打开 /product-workflow/sampling/77b4dc2deac54d4f941ac79e42ab8c21?act=buyer&from=%2Fproduct-workflow%2Fsampling%2F77b4dc2deac54d4f941ac79e42ab8c21%3Ffrom%3D%252Fproduct-workflow%252Fsampling
+12-14 09:55:11 [业务1] 办理 buyer（单 77b4dc）
+12-14 09:55:11 [业务1] 打开 /product-workflow/sampling/77b4dc2deac54d4f941ac79e42ab8c21?from=%2Fproduct-workflow%2Fsampling
+12-14 09:55:17 [QA1] 打开 /product-workflow/sampling/77b4dc2deac54d4f941ac79e42ab8c21?from=%2Fproduct-workflow%2Fsampling%3Fview%3Dtodo
+12-14 09:55:20 [QA1] 打开 /product-workflow/sampling/77b4dc2deac54d4f941ac79e42ab8c21?act=qa_sample&from=%2Fproduct-workflow%2Fsampling%2F77b4dc2deac54d4f941ac79e42ab8c21%3Ffrom%3D%252Fproduct-workflow%252Fsampling%253Fview%253Dtodo
+12-14 09:56:46 [QA1] 打开 /product-workflow/sampling/77b4dc2deac54d4f941ac79e42ab8c21?act=revise_checklist&from=%2Fproduct-workflow%2Fsampling%2F77b4dc2deac54d4f941ac79e42ab8c21%3Ffrom%3D%252Fproduct-workflow%252Fsampling%253Fview%253Dtodo
+12-14 09:56:53 [QA1] 打开 /product-workflow/sampling/77b4dc2deac54d4f941ac79e42ab8c21?act=qa_sample&from=%2Fproduct-workflow%2Fsampling%2F77b4dc2deac54d4f941ac79e42ab8c21%3Ffrom%3D%252Fproduct-workflow%252Fsampling%253Fview%253Dtodo
+12-14 09:59:59 [QA1] 办理 qa_sample（单 77b4dc）
+12-14 09:59:59 [QA1] 打开 /product-workflow/sampling/77b4dc2deac54d4f941ac79e42ab8c21?from=%2Fproduct-workflow%2Fsampling%3Fview%3Dtodo
+12-14 10:00:02 [QA1] 打开 /product-workflow/sampling/77b4dc2deac54d4f941ac79e42ab8c21?act=judge&from=%2Fproduct-workflow%2Fsampling%2F77b4dc2deac54d4f941ac79e42ab8c21%3Ffrom%3D%252Fproduct-workflow%252Fsampling%253Fview%253Dtodo
+12-14 10:00:31 [QA1] 办理 judge（单 77b4dc）
+12-14 10:00:32 [QA1] 打开 /product-workflow/sampling/77b4dc2deac54d4f941ac79e42ab8c21?from=%2Fproduct-workflow%2Fsampling%3Fview%3Dtodo
+12-14 10:00:36 [QA1] 打开 /product-workflow/sampling/77b4dc2deac54d4f941ac79e42ab8c21?act=our_test_qty&from=%2Fproduct-workflow%2Fsampling%2F77b4dc2deac54d4f941ac79e42ab8c21%3Ffrom%3D%252Fproduct-workflow%252Fsampling%253Fview%253Dtodo
+12-14 10:00:59 [QA1] 办理 our_test_qty（单 77b4dc）
+12-14 10:00:59 [QA1] 打开 /product-workflow/sampling/77b4dc2deac54d4f941ac79e42ab8c21?from=%2Fproduct-workflow%2Fsampling%3Fview%3Dtodo
+12-14 10:01:07 [采购1] 打开 /product-workflow/sampling/77b4dc2deac54d4f941ac79e42ab8c21?from=%2Fproduct-workflow%2Fsampling%3Fview%3Dtodo
+12-14 10:01:11 [采购1] 打开 /product-workflow/sampling/77b4dc2deac54d4f941ac79e42ab8c21?act=buy_test&from=%2Fproduct-workflow%2Fsampling%2F77b4dc2deac54d4f941ac79e42ab8c21%3Ffrom%3D%252Fproduct-workflow%252Fsampling%253Fview%253Dtodo
+12-14 10:01:27 [采购1] 办理 buy_test（单 77b4dc）
+12-14 10:01:27 [采购1] 打开 /product-workflow/sampling/77b4dc2deac54d4f941ac79e42ab8c21?from=%2Fproduct-workflow%2Fsampling%3Fview%3Dtodo
+12-14 10:02:21 [业务1] 打开 /product-workflow/sampling/77b4dc2deac54d4f941ac79e42ab8c21?from=%2Fproduct-workflow%2Fsampling
+12-14 10:02:25 [业务1] 打开 /product-workflow/sampling/77b4dc2deac54d4f941ac79e42ab8c21?act=lab&from=%2Fproduct-workflow%2Fsampling%2F77b4dc2deac54d4f941ac79e42ab8c21%3Ffrom%3D%252Fproduct-workflow%252Fsampling
+12-14 10:02:28 [业务1] 打开 /product-workflow/sampling
+12-14 10:02:35 [业务1] 打开 /product-workflow/sampling?view=todo
+12-14 10:02:37 [业务1] 打开 /product-workflow/sampling/77b4dc2deac54d4f941ac79e42ab8c21?from=%2Fproduct-workflow%2Fsampling%3Fview%3Dtodo
+12-14 10:02:39 [业务1] 打开 /product-workflow/sampling/77b4dc2deac54d4f941ac79e42ab8c21?act=lab&from=%2Fproduct-workflow%2Fsampling%2F77b4dc2deac54d4f941ac79e42ab8c21%3Ffrom%3D%252Fproduct-workflow%252Fsampling%253Fview%253Dtodo
+12-14 10:03:00 [业务1] 办理 lab（单 77b4dc）
+12-14 10:03:00 [业务1] 打开 /product-workflow/sampling/77b4dc2deac54d4f941ac79e42ab8c21?from=%2Fproduct-workflow%2Fsampling%3Fview%3Dtodo
+12-14 10:03:06 [业务1] 打开 /product-workflow/sampling/77b4dc2deac54d4f941ac79e42ab8c21?act=test_decision&from=%2Fproduct-workflow%2Fsampling%2F77b4dc2deac54d4f941ac79e42ab8c21%3Ffrom%3D%252Fproduct-workflow%252Fsampling%253Fview%253Dtodo
+12-14 10:03:18 [业务1] 办理 test_decision（单 77b4dc）
+12-14 10:03:18 [业务1] 打开 /product-workflow/sampling/77b4dc2deac54d4f941ac79e42ab8c21?from=%2Fproduct-workflow%2Fsampling%3Fview%3Dtodo
+12-14 10:03:25 [QA1] 打开 /product-workflow/sampling/77b4dc2deac54d4f941ac79e42ab8c21?from=%2Fproduct-workflow%2Fsampling%3Fview%3Dtodo
+12-14 10:03:27 [QA1] 打开 /product-workflow/sampling/77b4dc2deac54d4f941ac79e42ab8c21?act=report&from=%2Fproduct-workflow%2Fsampling%2F77b4dc2deac54d4f941ac79e42ab8c21%3Ffrom%3D%252Fproduct-workflow%252Fsampling%253Fview%253Dtodo
+12-14 10:03:33 [QA1] 上传 report 帆布袋实验室测试报告.pdf（单 77b4dc）
+12-14 10:03:34 [QA1] 办理 report（单 77b4dc）
+12-14 10:03:34 [QA1] 打开 /product-workflow/sampling/77b4dc2deac54d4f941ac79e42ab8c21?from=%2Fproduct-workflow%2Fsampling%3Fview%3Dtodo
+12-14 10:03:36 [QA1] 打开 /product-workflow/sampling/77b4dc2deac54d4f941ac79e42ab8c21?act=our_sign_qty&from=%2Fproduct-workflow%2Fsampling%2F77b4dc2deac54d4f941ac79e42ab8c21%3Ffrom%3D%252Fproduct-workflow%252Fsampling%253Fview%253Dtodo
+12-14 10:03:48 [QA1] 办理 our_sign_qty（单 77b4dc）
+12-14 10:03:48 [QA1] 打开 /product-workflow/sampling/77b4dc2deac54d4f941ac79e42ab8c21?from=%2Fproduct-workflow%2Fsampling%3Fview%3Dtodo
+12-14 10:03:52 [采购1] 打开 /product-workflow/sampling/77b4dc2deac54d4f941ac79e42ab8c21?from=%2Fproduct-workflow%2Fsampling%3Fview%3Dtodo
+12-14 10:04:04 [采购1] 打开 /product-workflow/sampling/77b4dc2deac54d4f941ac79e42ab8c21?act=buy_signed&from=%2Fproduct-workflow%2Fsampling%2F77b4dc2deac54d4f941ac79e42ab8c21%3Ffrom%3D%252Fproduct-workflow%252Fsampling%253Fview%253Dtodo
+12-14 10:04:24 [采购1] 办理 buy_signed（单 77b4dc）
+12-14 10:04:24 [采购1] 打开 /product-workflow/sampling/77b4dc2deac54d4f941ac79e42ab8c21?from=%2Fproduct-workflow%2Fsampling%3Fview%3Dtodo
+12-14 10:04:30 [QA1] 打开 /product-workflow/sampling/77b4dc2deac54d4f941ac79e42ab8c21?from=%2Fproduct-workflow%2Fsampling%3Fview%3Dtodo
+12-14 10:04:33 [QA1] 打开 /product-workflow/sampling/77b4dc2deac54d4f941ac79e42ab8c21?act=sign_receive&from=%2Fproduct-workflow%2Fsampling%2F77b4dc2deac54d4f941ac79e42ab8c21%3Ffrom%3D%252Fproduct-workflow%252Fsampling%253Fview%253Dtodo
+12-14 10:04:44 [QA1] 办理 sign_receive（单 77b4dc）
+12-14 10:04:44 [QA1] 打开 /product-workflow/sampling/77b4dc2deac54d4f941ac79e42ab8c21?from=%2Fproduct-workflow%2Fsampling%3Fview%3Dtodo
+12-14 10:04:49 [QA1] 打开 /product-workflow/sampling/77b4dc2deac54d4f941ac79e42ab8c21?act=archive&from=%2Fproduct-workflow%2Fsampling%2F77b4dc2deac54d4f941ac79e42ab8c21%3Ffrom%3D%252Fproduct-workflow%252Fsampling%253Fview%253Dtodo
+12-14 10:04:53 [QA1] 打开 /product-workflow/sampling/77b4dc2deac54d4f941ac79e42ab8c21?from=%2Fproduct-workflow%2Fsampling%3Fview%3Dtodo
+12-14 10:05:00 [QA1] 打开 /product-workflow/sampling/77b4dc2deac54d4f941ac79e42ab8c21?act=client_result&from=%2Fproduct-workflow%2Fsampling%2F77b4dc2deac54d4f941ac79e42ab8c21%3Ffrom%3D%252Fproduct-workflow%252Fsampling%253Fview%253Dtodo
+12-14 10:05:18 [QA1] 办理 client_result（单 77b4dc）
+12-14 10:05:18 [QA1] 打开 /product-workflow/sampling/77b4dc2deac54d4f941ac79e42ab8c21?from=%2Fproduct-workflow%2Fsampling%3Fview%3Dtodo
+12-14 10:05:22 [QA1] 打开 /product-workflow/sampling/77b4dc2deac54d4f941ac79e42ab8c21?act=archive&from=%2Fproduct-workflow%2Fsampling%2F77b4dc2deac54d4f941ac79e42ab8c21%3Ffrom%3D%252Fproduct-workflow%252Fsampling%253Fview%253Dtodo
+12-14 10:05:47 [QA1] 办理 archive（单 77b4dc）
+12-14 10:05:47 [QA1] 打开 /product-workflow/sampling/77b4dc2deac54d4f941ac79e42ab8c21?from=%2Fproduct-workflow%2Fsampling%3Fview%3Dtodo
+12-14 10:05:50 [QA1] 打开 /product-workflow/sampling/77b4dc2deac54d4f941ac79e42ab8c21?act=validity&from=%2Fproduct-workflow%2Fsampling%2F77b4dc2deac54d4f941ac79e42ab8c21%3Ffrom%3D%252Fproduct-workflow%252Fsampling%253Fview%253Dtodo
+12-14 10:05:53 [QA1] 办理 validity（单 77b4dc）
+12-14 10:05:53 [QA1] 打开 /product-workflow/sampling/77b4dc2deac54d4f941ac79e42ab8c21?from=%2Fproduct-workflow%2Fsampling%3Fview%3Dtodo
+12-14 10:05:59 [QA1] 打开 /product-workflow/sampling?view=reminders
+12-14 10:06:01 [QA1] 打开 /product-workflow/sampling?view=reminders
+12-14 10:06:02 [QA1] 打开 /product-workflow/sampling?view=todo
+12-14 10:06:06 [QA1] 打开 /product-workflow/sampling
+12-14 10:06:11 [QA1] 打开 /product-workflow/sampling/77b4dc2deac54d4f941ac79e42ab8c21?from=%2Fproduct-workflow%2Fsampling
+12-14 10:06:15 [业务1] 打开 /product-workflow/sampling/77b4dc2deac54d4f941ac79e42ab8c21?from=%2Fproduct-workflow%2Fsampling%3Fview%3Dtodo
+12-14 10:06:17 [业务1] 打开 /product-workflow/sampling/77b4dc2deac54d4f941ac79e42ab8c21?act=stock&from=%2Fproduct-workflow%2Fsampling%2F77b4dc2deac54d4f941ac79e42ab8c21%3Ffrom%3D%252Fproduct-workflow%252Fsampling%253Fview%253Dtodo
+12-14 10:06:52 [业务1] 打开 /product-workflow/sampling/77b4dc2deac54d4f941ac79e42ab8c21?from=%2Fproduct-workflow%2Fsampling%3Fview%3Dtodo
+12-14 10:06:54 [业务1] 打开 /product-workflow/sampling/77b4dc2deac54d4f941ac79e42ab8c21?act=stock&from=%2Fproduct-workflow%2Fsampling%2F77b4dc2deac54d4f941ac79e42ab8c21%3Ffrom%3D%252Fproduct-workflow%252Fsampling%253Fview%253Dtodo
+12-14 10:07:10 [业务1] 办理 stock（单 77b4dc）
+12-14 10:07:10 [业务1] 打开 /product-workflow/sampling/77b4dc2deac54d4f941ac79e42ab8c21?from=%2Fproduct-workflow%2Fsampling%3Fview%3Dtodo
+12-14 10:07:15 [采购1] 打开 /product-workflow/sampling/77b4dc2deac54d4f941ac79e42ab8c21?from=%2Fproduct-workflow%2Fsampling%3Fview%3Dtodo
+12-14 10:07:25 [采购1] 打开 /product-workflow/sampling
+12-14 10:07:28 [采购1] 打开 /product-workflow/sampling?view=todo
+12-14 10:07:33 [QC1] 打开 /product-workflow/sampling?view=stock
+12-14 10:07:50 [QC1] 打开 /product-workflow/sampling?view=stock&case=77b4dc2deac54d4f941ac79e42ab8c21&act=borrow&from=%2Fproduct-workflow%2Fsampling%3Fview%3Dstock
+12-14 10:08:03 [QC1] 打开 /product-workflow/sampling?view=stock
+12-14 10:08:14 [业务1] 打开 /product-workflow/sampling
+12-14 10:08:33 [业务1] 打开 /product-workflow/sampling/88ba705dd1044700a3909b14caa049a0?from=%2Fproduct-workflow%2Fsampling
+12-14 10:09:09 [管理员1] 打开 /product-workflow/sampling
+12-14 10:09:11 [管理员1] 打开 /product-workflow/sampling/88ba705dd1044700a3909b14caa049a0?from=%2Fproduct-workflow%2Fsampling
+12-14 10:09:23 [业务1] 更换经办人 purchase → 206（单 88ba70）
+12-14 10:09:31 [采购2] 打开 /product-workflow/sampling
+12-14 10:09:35 [采购2] 打开 /product-workflow/sampling?view=todo
+12-14 10:09:36 [采购2] 打开 /product-workflow/sampling
+12-14 10:09:39 [采购2] 打开 /product-workflow/sampling/88ba705dd1044700a3909b14caa049a0?from=%2Fproduct-workflow%2Fsampling
+12-14 10:09:42 [采购2] 打开 /product-workflow/sampling
+12-14 10:10:37 [采购2] 打开 /product-workflow/sampling
+12-14 10:11:05 [采购2] 打开 /product-workflow/sampling?view=create&from=%2Fproduct-workflow%2Fsampling
+12-14 10:11:08 [采购2] 打开 /product-workflow/sampling
+12-14 10:11:30 [采购2] 打开 /product-workflow/sampling?view=stock
+12-14 10:11:35 [采购2] 打开 /product-workflow/sampling
+12-14 10:11:37 [采购2] 打开 /product-workflow/sampling/88ba705dd1044700a3909b14caa049a0?from=%2Fproduct-workflow%2Fsampling
+12-14 10:11:41 [采购2] 打开 /product-workflow/sampling
+12-14 10:11:46 [采购1] 打开 /product-workflow/sampling
+12-14 10:11:52 [QA1] 打开 /product-workflow/sampling
+12-14 10:12:24 [采购2] 打开 /product-workflow/sampling?view=create&from=%2Fproduct-workflow%2Fsampling
+12-14 10:12:32 [采购2] 打开 /product-workflow/sampling
+12-14 10:12:47 [管理员1] 更换经办人 purchase → 206（单 88ba70） → 409 打样单已更新，请刷新后重试。
+12-14 10:12:51 [管理员1] 打开 /product-workflow/sampling/88ba705dd1044700a3909b14caa049a0?from=%2Fproduct-workflow%2Fsampling&tab=team
+12-14 10:12:55 [采购2] 打开 /product-workflow/sampling?view=todo
+12-14 10:13:08 [采购1] 打开 /product-workflow/sampling
+12-14 10:13:27 [采购2] 打开 /product-workflow/sampling?view=todo
+12-14 10:13:31 [采购2] 打开 /product-workflow/sampling/88ba705dd1044700a3909b14caa049a0?from=%2Fproduct-workflow%2Fsampling%3Fview%3Dtodo
+12-14 10:13:40 [采购2] 打开 /product-workflow/sampling
+12-14 10:13:55 [管理员1] 更换经办人 business → 205（单 88ba70）
+12-14 10:14:02 [业务1] 打开 /product-workflow/sampling
+12-14 10:14:05 [业务1] 打开 /product-workflow/sampling
+12-14 10:14:12 [业务2] 打开 /product-workflow/sampling
+12-14 10:14:15 [业务2] 打开 /product-workflow/sampling?view=todo
+12-14 10:14:17 [业务2] 打开 /product-workflow/sampling
+12-14 10:14:27 [管理员1] 更换经办人 business → 201（单 88ba70）
+12-14 10:14:30 [业务1] 打开 /product-workflow/sampling
+12-14 10:14:34 [业务1] 打开 /product-workflow/sampling/88ba705dd1044700a3909b14caa049a0?from=%2Fproduct-workflow%2Fsampling
+12-14 10:15:05 [业务2] 打开 /product-workflow/sampling
+12-14 10:15:20 [管理员1] 更换经办人 business → 205（单 88ba70）
+12-14 10:15:22 [业务2] 打开 /product-workflow/sampling
+12-14 10:15:24 [业务2] 打开 /product-workflow/sampling/88ba705dd1044700a3909b14caa049a0?from=%2Fproduct-workflow%2Fsampling
+12-14 10:15:33 [管理员1] 更换经办人 business → 201（单 88ba70）
+12-14 10:15:37 [业务1] 打开 /product-workflow/sampling/88ba705dd1044700a3909b14caa049a0?from=%2Fproduct-workflow%2Fsampling
+12-14 10:15:48 [业务1] 打开 /product-workflow/sampling
+12-14 10:16:01 重新开始一轮：原记录已移到 20261214-101601
+12-14 10:16:02 演练单已备好 12 张（0.9 秒）
+12-14 10:16:07 [采购2] 打开 /product-workflow/sampling
+12-14 10:16:11 [业务1] 打开 /product-workflow/sampling
+12-14 10:16:25 [业务1] 打开 /product-workflow/sampling/6499c438699742d38e36ef02a8e3a8bf?from=%2Fproduct-workflow%2Fsampling
+12-14 10:16:27 [业务1] 打开 /product-workflow/sampling/6499c438699742d38e36ef02a8e3a8bf?act=notice&from=%2Fproduct-workflow%2Fsampling%2F6499c438699742d38e36ef02a8e3a8bf%3Ffrom%3D%252Fproduct-workflow%252Fsampling
+12-14 10:18:22 [业务1] 上传 artwork 帆布袋设计稿.pdf（单 6499c4）
+12-14 10:18:22 [业务1] 办理 notice（单 6499c4）
+12-14 10:18:22 [业务1] 打开 /product-workflow/sampling/6499c438699742d38e36ef02a8e3a8bf?from=%2Fproduct-workflow%2Fsampling
+12-14 10:18:25 [业务1] 打开 /product-workflow/sampling/6499c438699742d38e36ef02a8e3a8bf?act=buyer&from=%2Fproduct-workflow%2Fsampling%2F6499c438699742d38e36ef02a8e3a8bf%3Ffrom%3D%252Fproduct-workflow%252Fsampling
+12-14 10:18:37 [业务1] 上传 buyer_check 样品正面.png（单 6499c4）
+12-14 10:18:55 [业务1] 上传 buyer_check 参考图.png（单 6499c4）
+12-14 10:19:01 [业务1] 办理 buyer（单 6499c4）
+12-14 10:19:01 [业务1] 打开 /product-workflow/sampling/6499c438699742d38e36ef02a8e3a8bf?from=%2Fproduct-workflow%2Fsampling
+12-14 10:25:09 [QA1] 打开 /product-workflow/sampling?view=reminders
+12-14 10:25:11 [QA1] 打开 /product-workflow/sampling/52aea3775f424265947cf75e8113366d?view=expiry&kind=sample&from=%2Fproduct-workflow%2Fsampling%3Fview%3Dreminders
+12-14 10:25:17 [QA1] 打开 /product-workflow/sampling
+12-14 10:26:17 [QA1] 打开 /product-workflow/sampling
+12-14 10:26:21 [QA1] 打开 /product-workflow/sampling/6499c438699742d38e36ef02a8e3a8bf?from=%2Fproduct-workflow%2Fsampling
+12-14 10:26:30 [QA1] 打开 /product-workflow/sampling/6499c438699742d38e36ef02a8e3a8bf?act=checklist&from=%2Fproduct-workflow%2Fsampling%2F6499c438699742d38e36ef02a8e3a8bf%3Ffrom%3D%252Fproduct-workflow%252Fsampling%26tab%3Dflow
+12-14 10:26:33 [QA1] 打开 /product-workflow/sampling
+12-14 10:26:36 [QA1] 打开 /product-workflow/sampling?view=todo
+12-14 10:26:38 [QA1] 打开 /product-workflow/sampling/6499c438699742d38e36ef02a8e3a8bf?from=%2Fproduct-workflow%2Fsampling%3Fview%3Dtodo
+12-14 10:26:58 [QA1] 打开 /product-workflow/sampling/6499c438699742d38e36ef02a8e3a8bf?act=checklist&from=%2Fproduct-workflow%2Fsampling%2F6499c438699742d38e36ef02a8e3a8bf%3Ffrom%3D%252Fproduct-workflow%252Fsampling%253Fview%253Dtodo
+12-14 10:28:29 重新开始一轮：原记录已移到 20261214-102829
+12-14 10:28:30 演练单已备好 12 张（0.8 秒）
+12-14 10:28:33 [业务1] 打开 /product-workflow/sampling/6499c438699742d38e36ef02a8e3a8bf?from=%2Fproduct-workflow%2Fsampling&tab=flow → 404
+12-14 10:28:35 [业务1] 打开 /product-workflow/sampling
+12-14 10:28:37 [业务1] 打开 /product-workflow/sampling/2d275b60b8c54ffeb45fd15c8ee55b2c?from=%2Fproduct-workflow%2Fsampling
+12-14 10:28:39 [业务1] 打开 /product-workflow/sampling/2d275b60b8c54ffeb45fd15c8ee55b2c?act=notice&from=%2Fproduct-workflow%2Fsampling%2F2d275b60b8c54ffeb45fd15c8ee55b2c%3Ffrom%3D%252Fproduct-workflow%252Fsampling
+12-14 10:28:49 [业务1] 上传 artwork 帆布袋设计稿.pdf（单 2d275b）
+12-14 10:28:49 [业务1] 办理 notice（单 2d275b）
+12-14 10:28:49 [业务1] 打开 /product-workflow/sampling/2d275b60b8c54ffeb45fd15c8ee55b2c?from=%2Fproduct-workflow%2Fsampling
+12-14 10:28:53 [业务1] 打开 /product-workflow/sampling/2d275b60b8c54ffeb45fd15c8ee55b2c?act=buyer&from=%2Fproduct-workflow%2Fsampling%2F2d275b60b8c54ffeb45fd15c8ee55b2c%3Ffrom%3D%252Fproduct-workflow%252Fsampling
+12-14 10:29:03 [业务1] 上传 buyer_check 参考图.png（单 2d275b）
+12-14 10:29:09 [业务1] 上传 buyer_check 样品侧面.jpg（单 2d275b）
+12-14 10:29:19 [业务1] 上传 buyer_check 样品正面.png（单 2d275b）
+12-14 10:32:32 [业务1] 打开 /product-workflow/sampling
+12-14 10:32:36 [业务1] 打开 /product-workflow/sampling/2d275b60b8c54ffeb45fd15c8ee55b2c?from=%2Fproduct-workflow%2Fsampling
+12-14 10:32:46 [业务1] 打开 /product-workflow/sampling/2d275b60b8c54ffeb45fd15c8ee55b2c?act=buyer&from=%2Fproduct-workflow%2Fsampling%2F2d275b60b8c54ffeb45fd15c8ee55b2c%3Ffrom%3D%252Fproduct-workflow%252Fsampling%26tab%3Dflow
+12-14 10:32:55 [业务1] 办理 buyer（单 2d275b）
+12-14 10:32:55 [业务1] 打开 /product-workflow/sampling/2d275b60b8c54ffeb45fd15c8ee55b2c?from=%2Fproduct-workflow%2Fsampling&tab=flow
+12-14 10:34:04 重新开始一轮：原记录已移到 20261214-103404
+12-14 10:34:05 演练单已备好 12 张（0.9 秒）
+12-14 10:34:08 [业务1] 打开 /product-workflow/sampling/2d275b60b8c54ffeb45fd15c8ee55b2c?from=%2Fproduct-workflow%2Fsampling&tab=flow → 404
+12-14 10:34:10 [业务1] 打开 /product-workflow/sampling
+12-14 10:34:13 [业务1] 打开 /product-workflow/sampling/9e329d1d4b534d5281e23d1d465be1e4?from=%2Fproduct-workflow%2Fsampling
+12-14 10:34:15 [业务1] 打开 /product-workflow/sampling/9e329d1d4b534d5281e23d1d465be1e4?act=notice&from=%2Fproduct-workflow%2Fsampling%2F9e329d1d4b534d5281e23d1d465be1e4%3Ffrom%3D%252Fproduct-workflow%252Fsampling
+12-14 10:34:24 [业务1] 上传 artwork 帆布袋设计稿.pdf（单 9e329d）
+12-14 10:34:24 [业务1] 办理 notice（单 9e329d）
+12-14 10:34:24 [业务1] 打开 /product-workflow/sampling/9e329d1d4b534d5281e23d1d465be1e4?from=%2Fproduct-workflow%2Fsampling
+12-14 10:34:25 [业务1] 打开 /product-workflow/sampling/9e329d1d4b534d5281e23d1d465be1e4?act=buyer&from=%2Fproduct-workflow%2Fsampling%2F9e329d1d4b534d5281e23d1d465be1e4%3Ffrom%3D%252Fproduct-workflow%252Fsampling
+12-14 10:34:30 [业务1] 上传 buyer_check 参考图.png（单 9e329d）
+12-14 10:34:36 [业务1] 上传 buyer_check 样品侧面.jpg（单 9e329d）
+12-14 10:37:38 [业务1] 打开 /product-workflow/sampling/9e329d1d4b534d5281e23d1d465be1e4?act=buyer&from=%2Fproduct-workflow%2Fsampling%2F9e329d1d4b534d5281e23d1d465be1e4%3Ffrom%3D%252Fproduct-workflow%252Fsampling
+12-14 10:37:41 [业务1] 打开 /product-workflow/sampling/9e329d1d4b534d5281e23d1d465be1e4?act=buyer&from=%2Fproduct-workflow%2Fsampling%2F9e329d1d4b534d5281e23d1d465be1e4%3Ffrom%3D%252Fproduct-workflow%252Fsampling
+12-14 10:45:49 [业务1] 打开 /product-workflow/sampling/9e329d1d4b534d5281e23d1d465be1e4?act=buyer&from=%2Fproduct-workflow%2Fsampling%2F9e329d1d4b534d5281e23d1d465be1e4%3Ffrom%3D%252Fproduct-workflow%252Fsampling
+12-14 10:49:52 [业务1] 打开 /product-workflow/sampling/9e329d1d4b534d5281e23d1d465be1e4?act=buyer&from=%2Fproduct-workflow%2Fsampling%2F9e329d1d4b534d5281e23d1d465be1e4%3Ffrom%3D%252Fproduct-workflow%252Fsampling
+12-14 10:50:01 [业务1] 上传 buyer_check 参考图.png（单 9e329d）

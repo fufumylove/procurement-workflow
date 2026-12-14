@@ -1,0 +1,262 @@
+/* 打样确认 · 列表模块（案件台账、我的待办、到期提醒、新建打样、签样台账）。只写 .ls- 前缀，或把核心类限定在 .ls- 容器里。 */
+
+/* ---------- 面板与筛选 ---------- */
+.ls-panel .ls-filters { margin:14px 0 0 }
+.ls-panel .ls-counts { margin:16px 0 0 }
+.ls-panel .ls-counts .box.read { font-variant-numeric:tabular-nums }
+.ls-status { border:0; padding:0; margin:0; min-width:0 }
+.ls-status legend { padding:0; float:left; width:100% }
+.ls-status legend + * { clear:both }
+.ls-statusrow { display:flex; align-items:center; justify-content:space-between; gap:8px 16px; flex-wrap:wrap }
+.ls-count { font-size:13px; color:#5e7590; font-variant-numeric:tabular-nums }
+.ls-panel input.ls-search { -webkit-appearance:none; appearance:none }
+.ls-panel input.ls-search::-webkit-search-cancel-button { cursor:pointer }
+.ls-results { min-width:0; outline:none; border-radius:var(--radius) }
+.ls-results:focus-visible { outline:3px solid var(--focus); outline-offset:3px }
+.ls-results .empty { border:1px dashed var(--line); border-radius:var(--radius); margin-top:16px; background:#fbfcfe }
+.ls-panel > .panelbody > .empty { margin-top:6px }
+
+/* ---------- 表格 ---------- */
+.ls-table .twrap td { vertical-align:top }
+.ls-table .twrap a.rowlink { font-weight:600 }
+.ls-sub { margin-top:3px; font-size:12px; line-height:1.5; font-weight:400; color:#6d7d8d; overflow-wrap:anywhere }
+.ls-people, .ls-roles { display:flex; flex-wrap:wrap; gap:5px }
+.ls-people .tbadge.ls-me { color:var(--blue); background:#e3ecff; font-weight:600 }
+.ls-people .tbadge.ls-shared { color:#5d6d7e; background:#eef1f4 }
+.ls-acts a { color:var(--blue); font-weight:500 }
+.ls-acts a:hover { text-decoration:underline }
+.ls-actitem { display:inline-block }
+.ls-sep { color:#7a8b9c }
+.ls-stock { color:#246951 }
+.ls-nowrap { white-space:nowrap }
+.ls-op { padding:0; white-space:nowrap }
+.ls-table td.ls-c-style, .ls-table td.ls-c-date, .ls-table td.ls-c-kind, .ls-table td.ls-c-state { white-space:nowrap; overflow-wrap:normal }
+.ls-ledger th.ls-c-title { width:34% }
+.ls-ledger th.ls-c-style { width:16% }
+.ls-ledger th.ls-c-step { width:30% }
+/* 管理员台账多一列状态（07） */
+.ls-ledger.ls-admin th.ls-c-title { width:30% }
+.ls-ledger.ls-admin th.ls-c-style { width:14% }
+.ls-ledger.ls-admin th.ls-c-state { width:10% }
+.ls-ledger.ls-admin th.ls-c-step { width:28% }
+.ls-todo th.ls-c-title { width:31% }
+.ls-todo th.ls-c-style { width:14% }
+.ls-todo th.ls-c-acts { width:35% }
+.ls-remind th.ls-c-title { width:36% }
+.ls-remind th.ls-c-kind { width:12% }
+.ls-remind th.ls-c-date { width:16% }
+.ls-remind th.ls-c-days { width:16% }
+.ls-remind td.ls-c-date { font-variant-numeric:tabular-nums }
+
+/* ---------- 案件台账：勾选列、批量操作、已删除 ---------- */
+.ls-ledger .twrap th.ls-c-pick, .ls-ledger .twrap td.ls-c-pick { width:44px; padding:0 }
+.ls-pickcell { display:flex; justify-content:center; padding:16px 8px 12px 12px; cursor:pointer }
+.ls-ledger thead .ls-pickcell { padding:12px 8px 12px 12px }
+.ls-pickcell.off { cursor:not-allowed }
+.ls-pickcell input { width:16px; height:16px; margin:0; accent-color:var(--blue); cursor:inherit }
+.ls-ledger .twrap tbody tr.ls-picked, .ls-ledger .twrap tbody tr.ls-picked:hover { background:#f1f6ff }
+.ls-ledger tr.ls-deleted td.ls-c-style, .ls-ledger tr.ls-deleted td.ls-c-step { color:#6d7d8d }
+.ls-ledger tr.ls-deleted .ls-people .tbadge { color:#5d6d7e; background:#eef1f4; font-weight:400 }
+.ls-delnote { display:flex; flex-wrap:wrap; align-items:center; gap:3px 6px; margin-top:4px }
+.ls-delnote .tbadge { font-size:12px; padding:0 6px }
+.ls-ledger td.ls-c-op { white-space:nowrap; width:1% }
+/* 「已删除」里多一列恢复 */
+.ls-ledger.ls-restoring th.ls-c-title { width:30% }
+.ls-ledger.ls-restoring th.ls-c-step { width:24% }
+.ls-ledger.ls-admin.ls-restoring th.ls-c-title { width:26% }
+.ls-ledger.ls-admin.ls-restoring th.ls-c-style { width:12% }
+.ls-ledger.ls-admin.ls-restoring th.ls-c-step { width:22% }
+.ls-batchbar { display:flex; align-items:center; flex-wrap:wrap; gap:8px 12px; margin-top:16px; padding:8px 10px 8px 14px; border:1px solid #c6d6f2; border-radius:var(--radius); background:var(--pale) }
+.ls-batchcount { font-size:14px; font-weight:650; color:#1c3f75; font-variant-numeric:tabular-nums }
+.ls-batchacts { display:flex; flex-wrap:wrap; gap:8px }
+.ls-batchbar .ls-batchclear { margin-left:auto }
+.ls-batchbar + .ls-results > .ls-table > .twrap { margin-top:10px }
+/* 删除确认框里列出要删除的单 */
+.ls-namelist { margin:10px 0 0; padding-left:20px; color:#304761 }
+.ls-namelist li + li { margin-top:2px }
+.ls-namelist .ls-namemore { list-style:none; margin-left:-20px; color:#6d7d8d }
+
+/* ---------- 底部说明 ---------- */
+.ls-notes p + p { margin-top:4px }
+
+/* ---------- 分页 ---------- */
+.ls-pager { display:flex; align-items:center; justify-content:space-between; gap:10px 16px; flex-wrap:wrap; margin-top:14px }
+.ls-pginfo { font-size:13px; color:#5e7590; font-variant-numeric:tabular-nums }
+.ls-pglist { display:flex; align-items:center; gap:6px; flex-wrap:wrap }
+.ls-pg { min-width:34px; height:34px; padding:0 10px; display:inline-flex; align-items:center; justify-content:center; gap:4px; border:1px solid #ccd9ed; border-radius:6px; background:#fff; color:var(--blue); font-size:13px; font-weight:600; font-variant-numeric:tabular-nums; white-space:nowrap }
+a.ls-pg:hover { background:var(--pale); border-color:#97b4f2 }
+.ls-pg[aria-current=page] { background:var(--blue); border-color:var(--blue); color:#fff }
+.ls-pg[aria-disabled=true] { color:#9aabbd; border-color:#e3e9ef; background:#f7f9fb; cursor:default }
+.ls-pgdots { color:#7a8b9c; padding:0 2px }
+
+/* ---------- 新建打样 ---------- */
+.ls-create > .formerror { margin:16px 0 0 }
+.ls-create > .fields { margin-top:16px }
+.ls-rolehead { border-top:1px solid var(--line); padding-top:15px; margin-top:4px }
+.ls-rolehead .smallh { margin-bottom:2px }
+.ls-rolehead .fhint { margin-top:0 }
+.ls-create .ferror .ico, .ls-rolehead .ferror .ico { flex:none }
+.ls-create select:disabled { background:#f2f5f8; color:#6d7d8d; cursor:not-allowed }
+.ls-qcnote { display:flex; gap:7px; align-items:flex-start; margin:2px 0 0; font-size:13px; line-height:1.6; color:#4f6680 }
+.ls-qcnote .ico { margin-top:3px; color:#5f82b8 }
+.ls-upprogress { margin-top:10px; font-size:13px; color:var(--blue); font-weight:550 }
+.ls-upprogress:empty { margin:0 } /* 读屏提示区保持渲染（空时不占位），第一次出现的进度也会被读出 */
+/* 样品图片（选填）：缩略图网格 */
+.ls-imgbar { display:flex; align-items:center; flex-wrap:wrap; gap:8px 14px }
+.ls-imgcount { font-size:13px; color:#5e7590; font-variant-numeric:tabular-nums }
+.ls-imgnote { display:flex; gap:7px; align-items:flex-start; margin-top:7px; font-size:12px; line-height:1.6; color:var(--red) }
+.ls-imgnote:empty { margin:0 }
+.ls-imgnote .ico { flex:none; margin-top:2px }
+.ls-imgnote ul { margin:2px 0 0; padding-left:16px }
+.ls-thumbs { list-style:none; margin:12px 0 0; padding:0; display:grid; grid-template-columns:repeat(auto-fill, minmax(150px, 1fr)); gap:12px }
+.ls-thumb { min-width:0; display:flex; flex-direction:column; border:1px solid var(--line); border-radius:var(--radius); background:#fff; overflow:hidden }
+.ls-thumbimg { display:block; width:100%; aspect-ratio:4/3; padding:0; border:0; border-bottom:1px solid var(--line); background:#f2f5f8; cursor:zoom-in; overflow:hidden }
+.ls-thumbimg img { display:block; width:100%; height:100%; object-fit:cover }
+.ls-thumbimg:hover img { opacity:.92 }
+.ls-thumbimg:focus-visible { outline-offset:-3px }
+.ls-thumbimg.broken img { display:none }
+.ls-thumbimg.broken::after { content:"无法预览"; display:grid; place-items:center; height:100%; font-size:12px; color:#7a8b9c }
+.ls-thumbmeta { display:grid; gap:1px; padding:7px 10px 0; min-width:0 }
+.ls-thumbname { font-size:13px; font-weight:550; color:#243d5b; overflow:hidden; text-overflow:ellipsis; white-space:nowrap }
+.ls-thumbsize { font-size:12px; color:#6d7d8d; font-variant-numeric:tabular-nums }
+.ls-thumb .ls-thumbdel { align-self:flex-start; margin:2px 6px 6px; padding:4px 4px; gap:4px; font-size:13px; color:var(--red) }
+.ls-thumb .ls-thumbdel:disabled { color:#9aabbd; text-decoration:none }
+/* 大图覆盖层 */
+dialog.ls-lightbox { border:0; padding:0; border-radius:12px; background:#fff; color:var(--ink); max-width:min(94vw, 1100px); box-shadow:0 22px 88px #16273e45 }
+dialog.ls-lightbox::backdrop { background:#0f1b2fb3 }
+.ls-lbbody { display:grid; gap:10px; padding:14px 16px 16px }
+.ls-lbhead { display:flex; align-items:center; justify-content:space-between; gap:12px }
+.ls-lbhead b { font-size:15px; font-weight:600; overflow-wrap:anywhere }
+.ls-lbbody img { display:block; max-width:100%; max-height:78vh; margin:0 auto; object-fit:contain; border-radius:6px; background:#f2f5f8 }
+
+/* ---------- 签样库 ---------- */
+/* 视图切换（签样 / 全部借还流水）沿用核心的页签样式 */
+.ls-stocknav { margin-top:12px }
+.ls-stocknav a { display:inline-flex; align-items:center; gap:6px }
+.ls-tabn { min-width:20px; padding:0 6px; border-radius:999px; background:#eef1f4; color:#5d6d7e; font-size:12px; font-weight:600; line-height:1.6; text-align:center; font-variant-numeric:tabular-nums }
+.ls-stocknav a[aria-current=page] .ls-tabn { background:#e3ecff; color:var(--blue) }
+/* 筛选：状态单选 + 「即将到期」勾选，中间一条竖线 */
+.ls-filterset { display:flex; flex-wrap:wrap; align-items:center; gap:9px }
+.ls-choicesep { width:1px; height:24px; background:var(--line); margin:0 3px }
+.ls-soonpick input { accent-color:var(--amber) }
+/* 签样表格：九列（有「操作」时）放不下就横向滚动，不挤坏批号和有效期 */
+.ls-stocktable > .twrap > table { min-width:860px }
+.ls-stocktable.ls-acting > .twrap > table { min-width:940px }
+.ls-stocktable th.ls-c-title { width:22% }
+.ls-stocktable th.ls-c-style { width:12% }
+.ls-stocktable th.ls-c-cust { width:10% }
+.ls-stocktable th.ls-c-round { width:8% }
+.ls-stocktable th.ls-c-batch { width:11% }
+.ls-stocktable th.ls-c-qty { width:10% }
+.ls-stocktable th.ls-c-exp { width:15% }
+.ls-stocktable th.ls-c-state { width:12% }
+.ls-stocktable.ls-acting th.ls-c-title { width:18% }
+.ls-stocktable.ls-acting th.ls-c-style { width:11% }
+.ls-stocktable.ls-acting th.ls-c-cust { width:8% }
+.ls-stocktable.ls-acting th.ls-c-round { width:7% }
+.ls-stocktable.ls-acting th.ls-c-batch { width:10% }
+.ls-stocktable.ls-acting th.ls-c-qty { width:9% }
+.ls-stocktable.ls-acting th.ls-c-exp { width:14% }
+.ls-stocktable.ls-acting th.ls-c-state { width:11% }
+.ls-stocktable td.ls-c-round, .ls-stocktable td.ls-c-qty { white-space:nowrap; overflow-wrap:normal; font-variant-numeric:tabular-nums }
+.ls-stocktable > .twrap > table > tbody + tbody { border-top:1px solid var(--line) }
+.ls-stocktable > .twrap > table > tbody > tr.ls-loanrow { border-top:0 }
+.ls-stockname { color:#1c3f75; font-weight:600 }
+.ls-batches { display:grid; gap:2px; font-variant-numeric:tabular-nums }
+.ls-qty { white-space:nowrap }
+.ls-avail { font-weight:650; color:#243d5b }
+.ls-avail.none { color:var(--red) }
+/* 有效期：签样、测试各一行；提醒期内、已过期的日期标色，下面写剩余天数 */
+.ls-exps { display:grid; gap:5px }
+.ls-exp { display:grid; grid-template-columns:auto minmax(0,1fr); align-items:baseline; column-gap:7px; font-variant-numeric:tabular-nums }
+.ls-exp > * { justify-self:start }
+.ls-explabel { font-size:12px; color:#6d7d8d; white-space:nowrap }
+.ls-expdate { white-space:nowrap }
+.ls-exp .tbadge { padding:0 6px }
+.ls-expnote { grid-column:2; font-size:12px; line-height:1.45; white-space:nowrap }
+.ls-exp.is-amber .ls-expnote { color:var(--amber) }
+.ls-exp.is-red .ls-expnote { color:var(--red) }
+.ls-loantoggle { margin-top:5px; padding:2px 0; gap:3px; font-size:13px }
+.ls-loantoggle .ico { transition:transform .15s }
+.ls-loantoggle[aria-expanded=true] .ico { transform:rotate(180deg) }
+.ls-stockops { display:flex; flex-direction:column; align-items:flex-start; gap:6px }
+/* 借还记录所在的格子是本行第一格：不要沿用核心给首列的加粗 */
+.ls-stocktable > .twrap > table > tbody > tr > td.ls-loancell { padding:0 13px 14px; font-weight:400; color:var(--ink) }
+.ls-loanwrap { border:1px solid var(--line); border-radius:var(--radius); background:#fbfcfe; overflow:auto }
+.ls-stocktable table.ls-loans { width:100%; font-size:13px }
+.ls-stocktable table.ls-loans thead { background:#f1f4f8 }
+.ls-stocktable table.ls-loans th, .ls-stocktable table.ls-loans td { padding:8px 11px; vertical-align:top }
+.ls-stocktable table.ls-loans tbody td:first-child { font-weight:550; color:#243d5b }
+/* 全部借还流水 */
+.ls-flow th.ls-c-when { width:15% }
+.ls-flow th.ls-c-kind { width:8% }
+.ls-flow th.ls-c-title { width:24% }
+.ls-flow th.ls-c-batch { width:10% }
+.ls-flow th.ls-c-who { width:11% }
+.ls-flow th.ls-c-qty { width:8% }
+.ls-flow td.ls-c-when, .ls-flow td.ls-c-qty { white-space:nowrap; overflow-wrap:normal; font-variant-numeric:tabular-nums }
+
+/* ---------- 窄屏 ---------- */
+@media (max-width:760px) {
+  /* 台账：表格横向滚动，勾选列和案件名称列固定在左侧 */
+  .ls-ledger .twrap table { min-width:600px }
+  .ls-ledger.ls-admin .twrap table { min-width:700px }
+  .ls-ledger.ls-pickable .twrap table { min-width:640px }
+  .ls-ledger.ls-admin.ls-pickable .twrap table { min-width:740px }
+  .ls-ledger.ls-restoring .twrap table { min-width:740px }
+  .ls-ledger.ls-admin.ls-restoring .twrap table { min-width:840px }
+  .ls-ledger .twrap tbody td.ls-c-title, .ls-ledger .twrap thead th.ls-c-title {
+    position:sticky; left:0; z-index:1; background:#fff; box-shadow:1px 0 0 var(--line); width:150px; min-width:150px }
+  .ls-ledger .twrap thead th.ls-c-title { background:#eff3f8 }
+  .ls-ledger.ls-pickable .twrap tbody td.ls-c-pick, .ls-ledger.ls-pickable .twrap thead th.ls-c-pick {
+    position:sticky; left:0; z-index:1; background:#fff; width:40px; min-width:40px }
+  .ls-ledger.ls-pickable .twrap thead th.ls-c-pick { background:#eff3f8 }
+  .ls-ledger.ls-pickable .twrap tbody td.ls-c-title, .ls-ledger.ls-pickable .twrap thead th.ls-c-title { left:40px }
+  .ls-pickcell { padding:11px 6px 9px 10px }
+  .ls-ledger thead .ls-pickcell { padding:9px 6px 9px 10px }
+  .ls-ledger .twrap tbody tr.clickable:hover td.ls-c-title, .ls-ledger .twrap tbody tr.clickable:hover td.ls-c-pick { background:#f6f9ff }
+  .ls-ledger .twrap tbody tr.ls-picked td.ls-c-title, .ls-ledger .twrap tbody tr.ls-picked td.ls-c-pick { background:#f1f6ff }
+  .ls-batchbar { padding:8px 10px }
+  /* 待办、到期提醒：一行排成一张卡片，办理链接不用横向滚动 */
+  .ls-cards .twrap { border:0; border-radius:0; background:none; overflow:visible }
+  .ls-cards .twrap table, .ls-cards .twrap tbody, .ls-cards .twrap tr, .ls-cards .twrap td { display:block; width:auto }
+  .ls-cards .twrap thead { display:none }
+  .ls-cards .twrap tbody tr { border:1px solid var(--line); border-radius:var(--radius); padding:11px 13px; background:#fff }
+  .ls-cards .twrap tbody tr + tr { margin-top:10px; border-top:1px solid var(--line) }
+  .ls-cards .twrap td { padding:3px 0; font-size:14px }
+  .ls-cards .twrap td:first-child { padding-bottom:7px; font-size:15px }
+  .ls-cards .twrap td[data-label] { display:flex; gap:10px; align-items:baseline }
+  .ls-cards .twrap td[data-label]::before { content:attr(data-label); flex:none; width:5.4em; font-size:12px; font-weight:500; color:#6a7d91 }
+  .ls-cards .twrap td[data-label] > * { min-width:0 }
+  .ls-cards .twrap td.ls-c-op { padding-top:7px }
+  /* 签样库：每份签样一张卡片，借还记录展开在卡片里，每笔排成一小块；借还流水按待办的卡片排 */
+  .ls-stocktable > .twrap { border:0; border-radius:0; background:none; overflow:visible }
+  .ls-stocktable > .twrap > table, .ls-stocktable > .twrap > table > tbody, .ls-stocktable > .twrap > table > tbody > tr, .ls-stocktable > .twrap > table > tbody > tr > td { display:block; width:auto }
+  .ls-stocktable > .twrap > table, .ls-stocktable.ls-acting > .twrap > table { min-width:0 }
+  .ls-stocktable > .twrap > table > thead { display:none }
+  .ls-stocktable > .twrap > table > tbody { border:1px solid var(--line); border-radius:var(--radius); padding:11px 13px; background:#fff }
+  .ls-stocktable > .twrap > table > tbody + tbody { margin-top:10px; border-top:1px solid var(--line) }
+  .ls-stocktable > .twrap > table > tbody > tr > td { padding:3px 0; font-size:14px }
+  .ls-stocktable > .twrap > table > tbody > tr > td.ls-c-title { padding-bottom:7px; font-size:15px }
+  .ls-stocktable > .twrap > table > tbody > tr > td[data-label] { display:flex; gap:10px; align-items:baseline }
+  .ls-stocktable > .twrap > table > tbody > tr > td[data-label]::before { content:attr(data-label); flex:none; width:5.4em; font-size:12px; font-weight:500; color:#6a7d91 }
+  .ls-stocktable > .twrap > table > tbody > tr > td[data-label] > * { min-width:0 }
+  .ls-stocktable > .twrap > table > tbody > tr > td.ls-c-op { align-items:center; padding-top:7px }
+  .ls-stockops { flex-direction:row; flex-wrap:wrap }
+  .ls-stocktable > .twrap > table > tbody > tr > td.ls-loancell { padding:8px 0 0 }
+  .ls-stocktable .ls-loanwrap { border:0; background:none; overflow:visible }
+  .ls-stocktable table.ls-loans, .ls-stocktable table.ls-loans tbody, .ls-stocktable table.ls-loans tr, .ls-stocktable table.ls-loans td { display:block; width:auto }
+  .ls-stocktable table.ls-loans thead { display:none }
+  .ls-stocktable table.ls-loans tbody tr { border:1px solid var(--line); border-radius:6px; padding:7px 10px; background:#fbfcfe }
+  .ls-stocktable table.ls-loans tbody tr + tr { margin-top:8px; border-top:1px solid var(--line) }
+  .ls-stocktable table.ls-loans td { display:flex; gap:10px; align-items:baseline; padding:2px 0; white-space:normal }
+  .ls-stocktable table.ls-loans td::before { content:attr(data-label); flex:none; width:5em; font-size:12px; font-weight:500; color:#6a7d91 }
+  .ls-stocktable table.ls-loans tbody td:first-child { font-weight:550 }
+  .ls-choicesep { display:none }
+  .ls-pager { justify-content:center }
+  .ls-pginfo { width:100%; text-align:center }
+  .ls-statusrow .ls-count { width:100% }
+  .ls-panel .ls-counts { grid-template-columns:1fr }
+  .ls-create .actions .ghost { flex:1 }
+  .ls-thumbs { grid-template-columns:repeat(2, minmax(0, 1fr)); gap:10px }
+}

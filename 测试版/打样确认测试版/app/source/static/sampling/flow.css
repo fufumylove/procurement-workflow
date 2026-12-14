@@ -1,0 +1,156 @@
+/* 打样确认 · flow 模块：全屏流程图（草图 01，移植原型 route-map）与完整流程抽屉（99）。
+   只给 .fl- 前缀的类写规则；核心类只在 .fl- 容器里微调。 */
+
+/* ======================= 全屏流程图 ======================= */
+.fl-mapwrap { background:#fff; border:1px solid var(--line); border-radius:var(--radius-lg); padding:12px 17px }
+.fl-map { container-type:inline-size; max-width:1070px; margin:0 auto; padding:17px 18px 15px; background:#f5f8fc; border:1px solid #dae5f0; border-radius:13px; color:#152943; line-height:1.45 }
+.fl-line { display:flex; align-items:center; justify-content:space-between; gap:8px 18px; flex-wrap:wrap; margin:0 0 12px }
+.fl-lead { display:flex; align-items:baseline; flex-wrap:wrap; gap:2px 10px; min-width:0 }
+.fl-lead strong { font-size:16px; letter-spacing:.02em; overflow-wrap:anywhere }
+.fl-lead span { font-size:12px; color:#536b84; overflow-wrap:anywhere }
+.fl-legend { display:flex; flex-wrap:wrap; align-items:center; gap:4px 14px; margin:0; padding:0; list-style:none; font-size:12px; color:#536b84 }
+.fl-legend li { display:inline-flex; align-items:center; gap:5px; white-space:nowrap }
+.fl-legend i { width:9px; height:9px; border-radius:50%; background:#c9d5e3; flex:none }
+.fl-legend .k-current { color:var(--blue); font-weight:650 }
+.fl-legend .k-current i { background:var(--blue) }
+.fl-legend .k-done i { background:#2f8a65 }
+.fl-legend .k-wait i { background:#fff; border:1.5px solid #a9b8c9 }
+.fl-legend .k-return i { background:#e08a3c }
+.fl-legend .k-mine svg.ico { width:13px; height:13px; color:var(--blue) }
+.fl-legend svg.ico { width:13px; height:13px }
+p.fl-legend { display:block; line-height:1.6 }
+.fl-grid { display:grid; gap:12px }
+.fl-grid-top { grid-template-columns:.8fr 1.05fr 1.2fr 1.5fr }
+.fl-grid-low { grid-template-columns:2.17fr 1.05fr 1.33fr }
+.fl-map.is-legacy .fl-grid-top { grid-template-columns:repeat(4,minmax(0,1fr)) }
+.fl-map.is-legacy .fl-grid-low { grid-template-columns:repeat(3,minmax(0,1fr)) }
+.fl-card { position:relative; min-width:0; padding:12px 13px; background:#fff; border:1px solid #d5e2ee; border-radius:9px }
+.fl-card.is-now { background:#f2f7ff; border-color:#89afed }
+.fl-chead { display:flex; align-items:center; gap:8px; margin:0 0 10px }
+.fl-chead h3 { margin:0; min-width:0; font-size:15px; font-weight:660; line-height:1.25 }
+.fl-no { display:inline-grid; place-items:center; flex:none; width:24px; height:24px; border-radius:6px; background:#e9eff6; color:#55718b; font:600 11px/1 -apple-system,BlinkMacSystemFont,Arial,sans-serif; font-variant-numeric:tabular-nums }
+.fl-card.is-now .fl-no { background:var(--blue); color:#fff }
+.fl-card.is-done .fl-no { background:#dfeee6; color:var(--green) }
+
+/* 先后：胶囊 + 箭头；并行：左侧分支线 */
+.fl-seq { list-style:none; margin:0; padding:0; display:flex; flex-wrap:wrap; align-items:center; gap:6px 3px; min-width:0 }
+.fl-seq > li { display:inline-flex; align-items:center; gap:3px; min-width:0 }
+.fl-card > .fl-seq + .fl-seq { margin-top:7px }
+.fl-arrow { color:#879bb1; font-size:12px; line-height:1 }
+.fl-pill { display:inline-flex; align-items:center; gap:3px; padding:4px 7px; border:1px solid transparent; border-radius:5px; background:#edf3f9; color:#173c68; font-size:13px; line-height:1.3; white-space:nowrap }
+.fl-pill svg.ico { width:11px; height:11px; stroke-width:2.4 }
+a.fl-pill:hover { text-decoration:underline }
+.fl-pill.is-waiting, .fl-pill.is-idle { background:#f0f3f7; color:#62758b }
+.fl-pill.is-done, .fl-pill.is-set { background:var(--green-bg); color:var(--green); border-color:#d2e7da }
+.fl-pill.is-current, .fl-pill.is-due { background:var(--blue); color:#fff }
+.fl-pill.is-return { background:#fff4e8; color:#a65117; border-color:var(--amber-line) }
+.fl-pill.is-mine { margin:0 3px; font-weight:650; box-shadow:0 0 0 2px #fff, 0 0 0 3px #7da0ea }
+.fl-pill.is-return.is-mine { box-shadow:0 0 0 2px #fff, 0 0 0 3px #e0a46d }
+.fl-lanes { list-style:none; margin:9px 0 0; padding:0 0 0 10px; border-left:2px solid #96acc4; display:grid; gap:6px }
+.fl-lanes > li { position:relative; display:flex; align-items:center; flex-wrap:wrap; gap:4px 7px; min-width:0 }
+.fl-lanes > li::before { content:""; position:absolute; left:-10px; top:13px; width:7px; height:1px; background:#96acc4 }
+.fl-lanes em { min-width:2.4em; font-style:normal; font-weight:600; white-space:nowrap; color:#516d89; font-size:12px }
+.fl-small { margin:8px 0 0; font-size:12px; line-height:1.55; color:#536b84 }
+.fl-who { color:#1f4fae; font-weight:600 }
+.fl-loop { display:inline-flex; align-items:center; gap:3px; color:#945825; text-decoration:underline dotted; text-underline-offset:3px }
+.fl-loop svg.ico { width:12px; height:12px }
+a.fl-loop:hover { color:#74400f }
+.fl-loop.is-live { color:#a65117; font-weight:650; text-decoration-style:solid }
+/* 通用流程图里返工提示只是文字（不带案件，没有可去的页面），去掉像链接的虚下划线 */
+.fl-map.is-generic .fl-loop { text-decoration:none }
+.fl-loopn { margin-left:8px; padding:1px 6px; border-radius:4px; background:#f3ece4; color:#7c5a3a; font-size:11.5px; white-space:nowrap }
+.fl-why { margin:6px 0 0; padding:6px 8px; border-radius:6px; background:#fff4e8; color:#7c4a1c; font-size:12px; line-height:1.55; overflow-wrap:anywhere }
+.fl-join { height:30px; display:flex; align-items:center; gap:8px; color:#3a6690; font-size:12px; font-weight:600 }
+.fl-join::before, .fl-join::after { content:""; flex:1; height:1px; background:#d5e1ed }
+.fl-join.is-done { color:var(--green) }
+.fl-foot { display:flex; flex-wrap:wrap; align-items:center; gap:6px 10px; margin:12px 0 0; padding:9px 11px; border-radius:6px; background:#e9f0f8; color:#3b536c; font-size:13px; line-height:1.5 }
+.fl-foot strong { color:#163957; white-space:nowrap }
+.fl-foot.is-done { background:var(--green-bg); color:var(--green) }
+.fl-foot.is-done strong { color:var(--green) }
+.fl-conds { margin-left:auto; display:flex; flex-wrap:wrap; gap:6px }
+.fl-conds .tbadge { font-size:12px }
+.fl-conds .tbadge.gray { background:#fff; color:#5d6d7e }
+.fl-conds svg.ico { width:13px; height:13px }
+.fl-missing { display:grid; justify-items:start; gap:12px; color:#4a5f75; font-size:14px }
+
+@container (max-width:790px) {
+  .fl-grid-top, .fl-grid-low, .fl-map.is-legacy .fl-grid-top, .fl-map.is-legacy .fl-grid-low { grid-template-columns:repeat(2,minmax(0,1fr)) }
+  .fl-grid-low > .fl-card:first-child { grid-column:span 2 }
+}
+@container (max-width:490px) {
+  .fl-grid-top, .fl-grid-low, .fl-map.is-legacy .fl-grid-top, .fl-map.is-legacy .fl-grid-low { grid-template-columns:minmax(0,1fr) }
+  .fl-grid-low > .fl-card:first-child { grid-column:auto }
+  .fl-conds { margin-left:0 }
+}
+@media (max-width:760px) {
+  .fl-mapwrap { padding:8px }
+  .fl-map { padding:13px 11px 12px }
+}
+
+/* ======================= 完整流程抽屉（#sp-drawer） ======================= */
+html.fl-locked { overflow:hidden }
+.fl-drawer { overscroll-behavior:contain }
+.fl-drawer.is-enter { animation:fl-slide .16s ease-out }
+@keyframes fl-slide { from { transform:translateX(18px) } to { transform:none } }
+@media (prefers-reduced-motion:reduce) { .fl-drawer.is-enter { animation:none } }
+.fl-dhead { display:flex; align-items:flex-start; justify-content:space-between; gap:14px }
+.fl-dtitle { min-width:0 }
+.fl-dhead h2 { font-size:23px; line-height:1.3; letter-spacing:-.02em }
+.fl-dcase { margin-top:6px; font-size:13px; color:#5d728b; overflow-wrap:anywhere }
+.fl-dcase .fl-code { white-space:nowrap }
+.fl-dclose { flex:none }
+.fl-dnote { margin:18px 0 6px; color:#687c93; font-size:13px; line-height:1.6 }
+.fl-dstatus { display:flex; gap:7px; align-items:flex-start; margin:8px 0 0; padding:9px 12px; border-radius:8px; background:var(--soft); color:#28528c; font-size:13px; line-height:1.55 }
+.fl-dstatus.is-ok { background:var(--green-bg); color:var(--green) }
+.fl-dstatus svg.ico { margin-top:1px }
+.fl-return { display:flex; gap:9px; align-items:flex-start; margin:8px 0 0; padding:11px 13px; border:1px solid #f0d2b4; border-radius:8px; background:#fff4e8; color:#7c4a1c; font-size:13px; line-height:1.6 }
+.fl-return svg.ico { margin-top:2px; color:#a65117 }
+.fl-return b { color:#8c511c }
+.fl-return p { overflow-wrap:anywhere }
+.fl-phases { display:grid; gap:8px; margin-top:12px }
+.fl-phase { border:1px solid var(--line); border-radius:8px; background:#fff }
+.fl-phase[open] { background:#f5f9ff; border-color:#b0c9f6 }
+.fl-phase > summary { list-style:none; display:flex; align-items:center; gap:9px; padding:12px 13px; border-radius:8px; cursor:pointer; font-size:15px; font-weight:600 }
+.fl-phase > summary::-webkit-details-marker { display:none }
+.fl-phase > summary:hover { background:#f7faff }
+.fl-phase[open] > summary:hover { background:transparent }
+.fl-pno { display:inline-grid; place-items:center; flex:none; width:24px; height:24px; border-radius:6px; background:#e9eff6; color:#55718b; font:600 11px/1 -apple-system,BlinkMacSystemFont,Arial,sans-serif; font-variant-numeric:tabular-nums }
+.fl-phase.is-current .fl-pno { background:var(--blue); color:#fff }
+.fl-phase.is-done .fl-pno { background:#dfeee6; color:var(--green) }
+.fl-pname { flex:1; min-width:0 }
+.fl-pname small { display:block; margin-top:2px; font-size:12px; font-weight:600; color:var(--blue) }
+.fl-phase > summary .tbadge { font-size:12px; font-weight:500 }
+.fl-chev { color:#7b8fa6; transition:transform .15s }
+.fl-phase[open] > summary .fl-chev { transform:rotate(180deg) }
+.fl-pnote { margin:-3px 13px 2px 46px; font-size:12px; line-height:1.55; color:#5d728b }
+.fl-steps { list-style:none; margin:0; padding:2px 13px 8px }
+.fl-step { display:grid; grid-template-columns:18px minmax(0,1fr); gap:11px; padding:11px 0 }
+.fl-step + .fl-step { border-top:1px dashed #d3deeb }
+.fl-dot { width:18px; height:18px; margin-top:2px; display:grid; place-items:center; border:2px solid #b7c5d6; border-radius:50%; background:#fff; color:#fff }
+.fl-dot svg.ico { width:11px; height:11px; stroke-width:2.8 }
+.fl-step.is-done .fl-dot { background:#2f8a65; border-color:#2f8a65 }
+.fl-step.is-ready .fl-dot, .fl-step.is-active .fl-dot { background:var(--blue); border-color:var(--blue); box-shadow:0 0 0 3px #2459de24 }
+.fl-step.is-return .fl-dot { background:#e08a3c; border-color:#e08a3c; box-shadow:0 0 0 3px #e08a3c2b }
+.fl-step.is-remind .fl-dot { border-color:var(--blue) }
+.fl-sbody { min-width:0 }
+.fl-shead { display:flex; align-items:flex-start; justify-content:space-between; gap:10px }
+.fl-sname { font-size:14px; font-weight:600; line-height:1.45; color:#1e3755; overflow-wrap:anywhere }
+.fl-step.is-waiting .fl-sname, .fl-step.is-skip .fl-sname { color:#4d6279; font-weight:550 }
+.fl-shead .tbadge { flex:none; font-size:12px }
+.fl-swho { margin-top:2px; font-size:13px; color:#5b6f86 }
+.fl-swho.is-me { color:var(--blue); font-weight:600 }
+.fl-snote { display:flex; align-items:flex-start; gap:6px; margin-top:5px; font-size:12.5px; line-height:1.55; color:#5d728b; overflow-wrap:anywhere }
+.fl-snote svg.ico { width:14px; height:14px; margin-top:2px }
+.fl-snote.is-return { color:#8c4a12 }
+.fl-snote .fl-nowrap { white-space:nowrap }
+.fl-smeta { margin-top:4px; font-size:12px; color:#74879a }
+.fl-sgo { display:flex; flex-wrap:wrap; gap:8px; margin-top:9px }
+.fl-here { display:inline-flex; align-items:center; gap:5px; font-size:12.5px; font-weight:600; color:var(--blue) }
+.fl-dbody { margin-top:16px }
+.fl-dfoot { margin-top:16px; padding-bottom:4px }
+@media (max-width:760px) {
+  .fl-dhead h2 { font-size:21px }
+  .fl-pnote { margin-left:13px }
+  .fl-phase > summary { gap:7px; padding:11px 10px }
+  .fl-steps { padding:2px 10px 8px }
+}

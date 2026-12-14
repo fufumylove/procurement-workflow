@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>打样确认 · 工具站</title>
+  {% include '_favicon.html' %}
+  <link rel="stylesheet" href="{{ url_for('static', filename='sampling.css') }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='sampling/flow.css') }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='sampling/list.css') }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='sampling/case.css') }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='sampling/forms.css') }}">
+</head>
+<body class="sp-app">
+<a class="skip" href="#sp-main">跳到工作区</a>
+<div class="sheet">
+  <aside class="side" aria-label="打样确认">
+    <a class="brand" href="{{ workflow_boot.base_url }}"><span class="logo" aria-hidden="true"></span>打样确认</a>
+    <small>工作空间</small>
+    <nav class="sidenav" id="sp-nav" aria-label="打样确认工作空间">
+      <a class="navitem" data-view="cases" href="{{ workflow_boot.base_url }}"><span class="navlabel">案件台账</span></a>
+      <a class="navitem" data-view="todo" href="{{ workflow_boot.base_url }}?view=todo"><span class="navlabel">我的待办</span><span class="navcount" data-count="todo"></span></a>
+      <a class="navitem" data-view="reminders" href="{{ workflow_boot.base_url }}?view=reminders" hidden><span class="navlabel">到期提醒</span><span class="navcount" data-count="reminders"></span></a>
+      <a class="navitem" data-view="stock" href="{{ workflow_boot.base_url }}?view=stock"{% if not workflow_boot.ledger %} hidden{% endif %}><span class="navlabel">签样库</span></a>
+    </nav>
+    <div class="sidelinks">
+      <a href="{{ url_for('product_workflow.home') }}">产品项目工作流</a>
+      <a href="{{ url_for('index') }}">工作台首页</a>
+    </div>
+    <div class="profile">
+      <span class="avatar" aria-hidden="true">{{ (workflow_boot.actor.display_name or workflow_boot.actor.username or '?')[:1] }}</span>
+      <div><b>{{ workflow_boot.actor.display_name or workflow_boot.actor.username }}</b><em id="sp-profile-role">打样确认</em></div>
+    </div>
+  </aside>
+  <div class="main">
+    <header class="top">
+      <nav class="crumb" id="sp-crumb" aria-label="当前位置"><a href="{{ workflow_boot.base_url }}">打样确认</a></nav>
+      <div class="rhead" id="sp-topactions"></div>
+    </header>
+    <main class="viewbody" id="sp-main" tabindex="-1" aria-busy="true">
+      <p class="muted">正在读取打样案件…</p>
+      <noscript><p>请启用 JavaScript 以查看和办理打样案件。</p></noscript>
+    </main>
+  </div>
+</div>
+<div class="drawerlayer" id="sp-drawer" hidden></div>
+<dialog class="spdialog" id="sp-dialog" aria-labelledby="sp-dialog-title"></dialog>
+<div class="toast" id="sp-toast" role="status" aria-live="polite"></div>
+<script id="sampling-boot" type="application/json">{{ workflow_boot|tojson }}</script>
+<script defer src="{{ url_for('static', filename='sampling.js') }}"></script>
+<script defer src="{{ url_for('static', filename='sampling/flow.js') }}"></script>
+<script defer src="{{ url_for('static', filename='sampling/list.js') }}"></script>
+<script defer src="{{ url_for('static', filename='sampling/case.js') }}"></script>
+<script defer src="{{ url_for('static', filename='sampling/forms.js') }}"></script>
+</body>
+</html>
