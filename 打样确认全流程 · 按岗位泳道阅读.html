@@ -133,14 +133,14 @@ details textarea{min-height:150px;font-family:Consolas,Monaco,monospace;font-siz
       <div class="tools">
         <button id="addEdge" title="点起点→终点，再分别点两节点四周圆点定起止边；Esc 取消" class="">＋ 添加连线</button>
         <button id="reset">恢复初始</button>
-        <button id="undoBtn" title="Ctrl+Z 撤销">↶ 撤销</button><button id="redoBtn" title="Ctrl+Y 重做" disabled="">↷ 重做</button>
+        <button id="undoBtn" title="Ctrl+Z 撤销">↶ 撤销</button><button id="redoBtn" title="Ctrl+Y 重做" disabled="">↷ 重做</button><button id="moveUp" title="整图上移 60px（含连线）">↑ 上移</button><button id="moveDown" title="整图下移 60px（含连线）">↓ 下移</button>
         <button id="export">导出配置</button>
         <button id="exportSvg" title="导出可编辑矢量图">导出 SVG</button><button id="exportPng" title="导出高清图片">导出 PNG</button>
         <button id="importBtn">导入配置</button>
         <input type="file" id="importFile" accept="application/json,.json" hidden="">
         <button data-zoom="minus">−</button><span class="zoom-label">100%</span><button data-zoom="plus">＋</button>
         <button data-zoom="reset">适应</button>
-        <label class="lane-h">泳道高度<input id="laneH" type="range" min="500" max="4000" step="20" value="3000"><span id="laneHVal">3000</span></label>
+        <label class="lane-h">泳道高度<input id="laneH" type="range" min="500" max="4000" step="20" value="3600"><span id="laneHVal">3600</span></label>
         <input id="nodeSearch" placeholder="搜索节点…" title="输入名称/副标题/说明，回车定位">
         <div id="searchHits" class="search-hits" hidden=""></div>
         <button id="snapToggle" class="on" title="网格吸附：拖动与微调对齐到 10px 网格">网格吸附</button>
@@ -152,37 +152,37 @@ details textarea{min-height:150px;font-family:Consolas,Monaco,monospace;font-siz
     <marker id="arr" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8" fill="#597b8d"></path></marker>
     <marker id="arrRet" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8" fill="#b76544"></path></marker>
     <marker id="arrAcc" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8" fill="#107c80"></path></marker>
-  </defs><rect x="40" y="10" width="300" height="3000" rx="10" fill="#f0f8f6" stroke="#dce5eb"></rect><rect class="lane-head" data-lane-head="business" x="40" y="10" width="300" height="64" rx="9" fill="#19334a"></rect><text class="lane-name" data-lane="business" x="190" y="42" dominant-baseline="central" text-anchor="middle">业务部门</text><rect x="360" y="10" width="300" height="3000" rx="10" fill="#f5f2fa" stroke="#dce5eb"></rect><rect class="lane-head" data-lane-head="qaOur" x="360" y="10" width="300" height="64" rx="9" fill="#19334a"></rect><text class="lane-name" data-lane="qaOur" x="510" y="42" dominant-baseline="central" text-anchor="middle">我方QA</text><rect x="680" y="10" width="300" height="3000" rx="10" fill="#f2f0fa" stroke="#dce5eb"></rect><rect class="lane-head" data-lane-head="qaClient" x="680" y="10" width="300" height="64" rx="9" fill="#19334a"></rect><text class="lane-name" data-lane="qaClient" x="830" y="42" dominant-baseline="central" text-anchor="middle">对方QA</text><rect x="1000" y="10" width="300" height="3000" rx="10" fill="#fff8ee" stroke="#dce5eb"></rect><rect class="lane-head" data-lane-head="merch" x="1000" y="10" width="300" height="64" rx="9" fill="#19334a"></rect><text class="lane-name" data-lane="merch" x="1150" y="42" dominant-baseline="central" text-anchor="middle">采购跟单员</text><rect x="1320" y="10" width="300" height="3000" rx="10" fill="#f2f6fc" stroke="#dce5eb"></rect><rect class="lane-head" data-lane-head="qc" x="1320" y="10" width="300" height="64" rx="9" fill="#19334a"></rect><text class="lane-name" data-lane="qc" x="1470" y="42" dominant-baseline="central" text-anchor="middle">QC</text><path class="edge " d="M 830 506.48 L 830 551 L 830 551 L 830 595.52"></path><path class="edge-hit" data-ci="0" d="M 830 506.48 L 830 551 L 830 551 L 830 595.52"></path><path class="edge " d="M 630 457.48 L 648 457.48 L 692 457.48 L 710 457.48"></path><path class="edge-hit" data-ci="1" d="M 630 457.48 L 648 457.48 L 692 457.48 L 710 457.48"></path><path class="edge " d="M 510 306.15 L 510 324.15 L 510 381.48 L 510 399.48"></path><path class="edge-hit" data-ci="2" d="M 510 306.15 L 510 324.15 L 510 381.48 L 510 399.48"></path><path class="edge " d="M 390 840 L 372 840 L 328 840 L 310 840"></path><path class="edge-hit" data-ci="3" d="M 390 840 L 372 840 L 328 840 L 310 840"></path><path class="edge " d="M 310 840 L 328 840 L 372 840 L 390 840"></path><path class="edge-hit" data-ci="4" d="M 310 840 L 328 840 L 372 840 L 390 840"></path><path class="edge " d="M 190 1200 L 190 1218 L 190 1242 L 190 1260"></path><path class="edge-hit" data-ci="5" d="M 190 1200 L 190 1218 L 190 1242 L 190 1260"></path><path class="edge " d="M 190 245.62 L 190 263.62 L 190 290.96 L 190 308.96"></path><path class="edge-hit" data-ci="6" d="M 190 245.62 L 190 263.62 L 190 290.96 L 190 308.96"></path><path class="edge return" d="M 310 1310 L 52 1310 L 52 972.14 L 1012 972.14 L 1012 974.14 L 1030 974.14"></path><path class="edge-hit" data-ci="7" d="M 310 1310 L 52 1310 L 52 972.14 L 1012 972.14 L 1012 974.14 L 1030 974.14"></path><text class="edge-label ret" data-ci="7" x="89" y="1098.07" style="font-size:16px" text-anchor="middle">不合格/有Fail点</text><path class="edge " d="M 510 1970 L 510 1988 L 510 2062 L 510 2080"></path><path class="edge-hit" data-ci="8" d="M 510 1970 L 510 1988 L 510 2062 L 510 2080"></path><path class="edge " d="M 510 1510 L 510 1528 L 510 1552 L 510 1570"></path><path class="edge-hit" data-ci="9" d="M 510 1510 L 510 1528 L 510 1552 L 510 1570"></path><path class="edge " d="M 830 2162 L 830 2184 L 830 2252 L 830 2270"></path><path class="edge-hit" data-ci="10" d="M 830 2162 L 830 2184 L 830 2252 L 830 2270"></path><path class="edge return" d="M 950 2320 L 692 2320 L 692 1756 L 1012 1756 L 1030 1756"></path><path class="edge-hit" data-ci="11" d="M 950 2320 L 692 2320 L 692 1756 L 1012 1756 L 1030 1756"></path><text class="edge-label ret" data-ci="11" x="709" y="2250" style="font-size:16px" text-anchor="middle">不合格</text><path class="edge " d="M 510 2526 L 510 2544 L 510 2594 L 510 2598"></path><path class="edge-hit" data-ci="12" d="M 510 2526 L 510 2544 L 510 2594 L 510 2598"></path><path class="edge " d="M 830 2370 L 830 2388 L 830 2428 L 830 2446"></path><path class="edge-hit" data-ci="13" d="M 830 2370 L 830 2388 L 830 2428 L 830 2446"></path><text class="edge-label " data-ci="13" x="811" y="2409" style="font-size:16px" text-anchor="middle">合格</text><path class="edge " d="M 710 2486 L 692 2486 L 648 2486 L 630 2486"></path><path class="edge-hit" data-ci="14" d="M 710 2486 L 692 2486 L 648 2486 L 630 2486"></path><path class="edge " d="M 1150 1014.14 L 1150 1032.1399999999999 L 1150 1102 L 190 1102 L 190 1120"></path><path class="edge-hit" data-ci="15" d="M 1150 1014.14 L 1150 1032.1399999999999 L 1150 1102 L 190 1102 L 190 1120"></path><path class="edge return" d="M 710 645.52 L 692 645.52 L 692 645 L 509 645 L 509 533.48 L 510 533.48 L 510 515.48"></path><path class="edge-hit" data-ci="16" d="M 710 645.52 L 692 645.52 L 692 645 L 509 645 L 509 533.48 L 510 533.48 L 510 515.48"></path><text class="edge-label ret" data-ci="16" x="545" y="668.5" style="font-size:16px" text-anchor="middle">不合格：客户QA反馈测试要求和样品修改意见</text><path class="edge " d="M 830 695.52 L 830 713.52 L 830 840 L 648 840 L 630 840"></path><path class="edge-hit" data-ci="17" d="M 830 695.52 L 830 713.52 L 830 840 L 648 840 L 630 840"></path><text class="edge-label " data-ci="17" x="809" y="787.76" style="font-size:16px" text-anchor="middle">合格</text><path class="edge " d="M 510 1650 L 510 1668 L 510 1698 L 1150 1698 L 1150 1716"></path><path class="edge-hit" data-ci="18" d="M 510 1650 L 510 1668 L 510 1698 L 1150 1698 L 1150 1716"></path><path class="edge " d="M 190 1360 L 190 1378 L 190 1470 L 372 1470 L 390 1470"></path><path class="edge-hit" data-ci="19" d="M 190 1360 L 190 1378 L 190 1470 L 372 1470 L 390 1470"></path><text class="edge-label " data-ci="19" x="209" y="1421" style="font-size:16px" text-anchor="middle">合格</text><path class="edge " d="M 1150 1796 L 1150 1814 L 1150 1872 L 510 1872 L 510 1890"></path><path class="edge-hit" data-ci="20" d="M 1150 1796 L 1150 1814 L 1150 1872 L 510 1872 L 510 1890"></path><path class="edge " d="M 630 1930 L 648 1930 L 648 2064 L 830 2064 L 830 2082"></path><path class="edge-hit" data-ci="21" d="M 630 1930 L 648 1930 L 648 2064 L 830 2064 L 830 2082"></path><path class="edge " d="M 190 880 L 190 898 L 190 916.14 L 1150 916.14 L 1150 934.14"></path><path class="edge-hit" data-ci="22" d="M 190 880 L 190 898 L 190 916.14 L 1150 916.14 L 1150 934.14"></path><path class="edge " d="M 1150 309 L 1150 327 L 1150 381.48 L 510 381.48 L 510 399.48"></path><path class="edge-hit" data-ci="23" d="M 1150 309 L 1150 327 L 1150 381.48 L 510 381.48 L 510 399.48"></path><path class="edge " d="M 190 388.96 L 190 406.96 L 190 457.48 L 372 457.48 L 390 457.48"></path><path class="edge-hit" data-ci="24" d="M 190 388.96 L 190 406.96 L 190 457.48 L 372 457.48 L 390 457.48"></path><path class="edge " d="M 510 2696 L 510 2714 L 510 2752 L 510 2770"></path><path class="edge-hit" data-ci="25" d="M 510 2696 L 510 2714 L 510 2752 L 510 2770"></path><path class="edge " d="M 630 2810 L 648 2810 L 1332 2810 L 1350 2810"></path><path class="edge-hit" data-ci="26" d="M 630 2810 L 648 2810 L 1332 2810 L 1350 2810"></path><path class="edge " d="M 510 2850 L 510 2868 L 510 2892 L 510 2910"></path><path class="edge-hit" data-ci="27" d="M 510 2850 L 510 2868 L 510 2892 L 510 2910"></path><g class="node" data-id="n1" tabindex="0" role="button" aria-label="打样通知：采购跟单员发出打样通知，随附客户打样设计稿及说明，明确打样个数与完成日期。">
+  </defs><rect x="40" y="10" width="300" height="3000" rx="10" fill="#f0f8f6" stroke="#dce5eb"></rect><rect class="lane-head" data-lane-head="business" x="40" y="10" width="300" height="64" rx="9" fill="#19334a"></rect><text class="lane-name" data-lane="business" x="190" y="42" dominant-baseline="central" text-anchor="middle">业务部门</text><rect x="360" y="10" width="300" height="3000" rx="10" fill="#f5f2fa" stroke="#dce5eb"></rect><rect class="lane-head" data-lane-head="qaOur" x="360" y="10" width="300" height="64" rx="9" fill="#19334a"></rect><text class="lane-name" data-lane="qaOur" x="510" y="42" dominant-baseline="central" text-anchor="middle">我方QA</text><rect x="680" y="10" width="300" height="3000" rx="10" fill="#f2f0fa" stroke="#dce5eb"></rect><rect class="lane-head" data-lane-head="qaClient" x="680" y="10" width="300" height="64" rx="9" fill="#19334a"></rect><text class="lane-name" data-lane="qaClient" x="830" y="42" dominant-baseline="central" text-anchor="middle">对方QA</text><rect x="1000" y="10" width="300" height="3000" rx="10" fill="#fff8ee" stroke="#dce5eb"></rect><rect class="lane-head" data-lane-head="merch" x="1000" y="10" width="300" height="64" rx="9" fill="#19334a"></rect><text class="lane-name" data-lane="merch" x="1150" y="42" dominant-baseline="central" text-anchor="middle">采购跟单员</text><rect x="1320" y="10" width="300" height="3000" rx="10" fill="#f2f6fc" stroke="#dce5eb"></rect><rect class="lane-head" data-lane-head="qc" x="1320" y="10" width="300" height="64" rx="9" fill="#19334a"></rect><text class="lane-name" data-lane="qc" x="1470" y="42" dominant-baseline="central" text-anchor="middle">QC</text><path class="edge " d="M 830 506.48 L 830 551 L 830 551 L 830 595.52"></path><path class="edge-hit" data-ci="0" d="M 830 506.48 L 830 551 L 830 551 L 830 595.52"></path><path class="edge " d="M 630 457.48 L 648 457.48 L 692 457.48 L 710 457.48"></path><path class="edge-hit" data-ci="1" d="M 630 457.48 L 648 457.48 L 692 457.48 L 710 457.48"></path><path class="edge " d="M 510 306.15 L 510 324.15 L 510 381.48 L 510 399.48"></path><path class="edge-hit" data-ci="2" d="M 510 306.15 L 510 324.15 L 510 381.48 L 510 399.48"></path><path class="edge " d="M 390 840 L 372 840 L 328 840 L 310 840"></path><path class="edge-hit" data-ci="3" d="M 390 840 L 372 840 L 328 840 L 310 840"></path><path class="edge " d="M 310 840 L 328 840 L 372 840 L 390 840"></path><path class="edge-hit" data-ci="4" d="M 310 840 L 328 840 L 372 840 L 390 840"></path><path class="edge " d="M 190 1200 L 190 1218 L 190 1242 L 190 1260"></path><path class="edge-hit" data-ci="5" d="M 190 1200 L 190 1218 L 190 1242 L 190 1260"></path><path class="edge " d="M 190 245.62 L 190 263.62 L 190 290.96 L 190 308.96"></path><path class="edge-hit" data-ci="6" d="M 190 245.62 L 190 263.62 L 190 290.96 L 190 308.96"></path><path class="edge return" d="M 310 1310 L 52 1310 L 52 972.14 L 1012 972.14 L 1012 974.14 L 1030 974.14"></path><path class="edge-hit" data-ci="7" d="M 310 1310 L 52 1310 L 52 972.14 L 1012 972.14 L 1012 974.14 L 1030 974.14"></path><text class="edge-label ret" data-ci="7" x="89" y="1098.07" style="font-size:16px" text-anchor="middle">不合格/有Fail点</text><path class="edge " d="M 510 1970 L 510 1988 L 510 2062 L 510 2080"></path><path class="edge-hit" data-ci="8" d="M 510 1970 L 510 1988 L 510 2062 L 510 2080"></path><path class="edge " d="M 510 1510 L 510 1528 L 510 1552 L 510 1570"></path><path class="edge-hit" data-ci="9" d="M 510 1510 L 510 1528 L 510 1552 L 510 1570"></path><path class="edge " d="M 830 2162 L 830 2184 L 830 2252 L 830 2270"></path><path class="edge-hit" data-ci="10" d="M 830 2162 L 830 2184 L 830 2252 L 830 2270"></path><path class="edge return" d="M 950 2320 L 692 2320 L 692 1756 L 1012 1756 L 1030 1756"></path><path class="edge-hit" data-ci="11" d="M 950 2320 L 692 2320 L 692 1756 L 1012 1756 L 1030 1756"></path><text class="edge-label ret" data-ci="11" x="709" y="2250" style="font-size:16px" text-anchor="middle">不合格</text><path class="edge " d="M 510 2526 L 510 2544 L 510 2594 L 510 2598"></path><path class="edge-hit" data-ci="12" d="M 510 2526 L 510 2544 L 510 2594 L 510 2598"></path><path class="edge " d="M 830 2370 L 830 2388 L 830 2428 L 830 2446"></path><path class="edge-hit" data-ci="13" d="M 830 2370 L 830 2388 L 830 2428 L 830 2446"></path><text class="edge-label " data-ci="13" x="811" y="2409" style="font-size:16px" text-anchor="middle">合格</text><path class="edge " d="M 710 2486 L 692 2486 L 648 2486 L 630 2486"></path><path class="edge-hit" data-ci="14" d="M 710 2486 L 692 2486 L 648 2486 L 630 2486"></path><text class="edge-label " data-ci="14" x="670" y="2480" style="font-size:18px" text-anchor="middle">邮寄</text><path class="edge " d="M 1150 1014.14 L 1150 1032.1399999999999 L 1150 1102 L 190 1102 L 190 1120"></path><path class="edge-hit" data-ci="15" d="M 1150 1014.14 L 1150 1032.1399999999999 L 1150 1102 L 190 1102 L 190 1120"></path><path class="edge return" d="M 710 645.52 L 692 645.52 L 692 645 L 509 645 L 509 533.48 L 510 533.48 L 510 515.48"></path><path class="edge-hit" data-ci="16" d="M 710 645.52 L 692 645.52 L 692 645 L 509 645 L 509 533.48 L 510 533.48 L 510 515.48"></path><text class="edge-label ret" data-ci="16" x="545" y="668.5" style="font-size:16px" text-anchor="middle">不合格：客户QA反馈测试要求和样品修改意见</text><path class="edge " d="M 830 695.52 L 830 713.52 L 830 840 L 648 840 L 630 840"></path><path class="edge-hit" data-ci="17" d="M 830 695.52 L 830 713.52 L 830 840 L 648 840 L 630 840"></path><text class="edge-label " data-ci="17" x="809" y="787.76" style="font-size:16px" text-anchor="middle">合格</text><path class="edge " d="M 510 1650 L 510 1668 L 510 1698 L 1150 1698 L 1150 1716"></path><path class="edge-hit" data-ci="18" d="M 510 1650 L 510 1668 L 510 1698 L 1150 1698 L 1150 1716"></path><path class="edge " d="M 190 1360 L 190 1378 L 190 1470 L 372 1470 L 390 1470"></path><path class="edge-hit" data-ci="19" d="M 190 1360 L 190 1378 L 190 1470 L 372 1470 L 390 1470"></path><text class="edge-label " data-ci="19" x="209" y="1421" style="font-size:16px" text-anchor="middle">合格</text><path class="edge " d="M 1150 1796 L 1150 1814 L 1150 1872 L 510 1872 L 510 1890"></path><path class="edge-hit" data-ci="20" d="M 1150 1796 L 1150 1814 L 1150 1872 L 510 1872 L 510 1890"></path><path class="edge " d="M 190 880 L 190 898 L 190 916.14 L 1150 916.14 L 1150 934.14"></path><path class="edge-hit" data-ci="21" d="M 190 880 L 190 898 L 190 916.14 L 1150 916.14 L 1150 934.14"></path><path class="edge " d="M 1150 290 L 1150 308 L 1150 381.48 L 510 381.48 L 510 399.48"></path><path class="edge-hit" data-ci="22" d="M 1150 290 L 1150 308 L 1150 381.48 L 510 381.48 L 510 399.48"></path><path class="edge " d="M 190 388.96 L 190 406.96 L 190 457.48 L 372 457.48 L 390 457.48"></path><path class="edge-hit" data-ci="23" d="M 190 388.96 L 190 406.96 L 190 457.48 L 372 457.48 L 390 457.48"></path><path class="edge " d="M 510 2696 L 510 2714 L 510 2752 L 510 2770"></path><path class="edge-hit" data-ci="24" d="M 510 2696 L 510 2714 L 510 2752 L 510 2770"></path><path class="edge " d="M 630 2810 L 648 2810 L 1332 2810 L 1350 2810"></path><path class="edge-hit" data-ci="25" d="M 630 2810 L 648 2810 L 1332 2810 L 1350 2810"></path><path class="edge " d="M 510 2850 L 510 2868 L 510 2892 L 510 2910"></path><path class="edge-hit" data-ci="26" d="M 510 2850 L 510 2868 L 510 2892 L 510 2910"></path><path class="edge " d="M 630 1930 L 648 1930 L 831 1930 L 831 2064 L 830 2064 L 830 2082"></path><path class="edge-hit" data-ci="27" d="M 630 1930 L 648 1930 L 831 1930 L 831 2064 L 830 2064 L 830 2082"></path><text class="edge-label " data-ci="27" x="848" y="2001" style="font-size:18px" text-anchor="middle">邮寄</text><g class="node" data-id="n1" tabindex="0" role="button" aria-label="打样通知：采购跟单员发出打样通知，随附客户打样设计稿及说明，明确打样个数与完成日期。">
         <rect class="box" x="70" y="129.62" width="240" height="116" rx="10" fill="#fff" stroke="#19334a" stroke-width="1"></rect>
         <text x="190" y="163.62" text-anchor="middle">打样通知</text>
         <text class="sub" x="190" y="185.62" text-anchor="middle">打样设计稿+其他说明</text><text class="sub" x="190" y="203.62" text-anchor="middle">打样个数</text><text class="sub" x="190" y="221.62" text-anchor="middle">完成日期</text>
       </g><g class="node" data-id="n2" tabindex="0" role="button" aria-label="买手确认样：买手核对样衣款式、颜色、规格及辅料，确认后进入 QA 检验。">
         <rect class="box" x="70" y="308.96" width="240" height="80" rx="10" fill="#fff" stroke="#19334a" stroke-width="1"></rect>
         <text x="190" y="342.96" text-anchor="middle">买手确认样</text>
-        <text class="sub" x="190" y="364.96" text-anchor="middle">款式/颜色/规格核对</text>
+        <text class="sub" x="190" y="364.96" text-anchor="middle">款式/颜色/规格核对，可上传多文件</text>
       </g><g class="node" data-id="n3" tabindex="0" role="button" aria-label="QA样：采购跟单员提供 spec、我方 QA 提供 checklist，按 1/2 批次制作 QA样并寄送对方 QA；收">
         <rect class="box" x="390" y="399.48" width="240" height="116" rx="10" fill="#fff" stroke="#19334a" stroke-width="1"></rect>
         <text x="510" y="433.48" text-anchor="middle">QA样</text>
-        <text class="sub" x="510" y="455.48" text-anchor="middle">spec（采购负责）</text><text class="sub" x="510" y="473.48" text-anchor="middle">checklist（我方QA负责）</text><text class="sub" x="510" y="491.48" text-anchor="middle">批次数量</text>
+        <text class="sub" x="510" y="455.48" text-anchor="middle">Spec（采购负责）</text><text class="sub" x="510" y="473.48" text-anchor="middle">Checklist（我方QA负责）</text><text class="sub" x="510" y="491.48" text-anchor="middle">数量</text>
       </g><g class="node" data-id="nReceive" tabindex="0" role="button" aria-label="接收QA样：对方 QA 接收我方寄送的 QA样，对照 spec 与 checklist 检查样衣是否合格并反馈结论。">
         <rect class="box" x="710" y="408.48" width="240" height="98" rx="10" fill="#fff" stroke="#19334a" stroke-width="1"></rect>
         <text x="830" y="442.48" text-anchor="middle">接收QA样</text>
-        <text class="sub" x="830" y="464.48" text-anchor="middle">包含样品、spec、checklist</text><text class="sub" x="830" y="482.48" text-anchor="middle">检查是否合格</text>
+        <text class="sub" x="830" y="464.48" text-anchor="middle">包含样品、Spec、Checklist</text><text class="sub" x="830" y="482.48" text-anchor="middle">检查是否合格</text>
       </g><g class="node decision" data-id="dJudge" tabindex="0" role="button" aria-label="QA样是否合格：对方 QA 判定：合格（是）→转测试样由我方 QA 安排测试；不合格（否）→退回 QA样，附测试要求与样">
         <polygon class="box" points="830,595.52 950,645.52 830,695.52 710,645.52" fill="#fff5e5" stroke="#b76544" stroke-width="1.5"></polygon>
         <text x="830" y="641.52" text-anchor="middle">QA样是否合格</text>
-        <text class="sub" x="830" y="651.52" text-anchor="middle">合格/退回</text>
+        <text class="sub" x="830" y="651.52" text-anchor="middle">合格/不合格</text>
       </g><g class="node" data-id="n4" tabindex="0" role="button" aria-label="进行测验样的测试：我方 QA 与实验室对接安排样品测试并记录结果。">
         <rect class="box" x="70" y="1120" width="240" height="80" rx="10" fill="#fff" stroke="#19334a" stroke-width="1"></rect>
         <text x="190" y="1154" text-anchor="middle">进行测验样的测试</text>
         <text class="sub" x="190" y="1176" text-anchor="middle">与实验室对接</text>
-      </g><g class="node" data-id="nSpec" tabindex="0" role="button" aria-label="提供spec：采购跟单员依据客户设计稿整理并提供 QA样 spec（规格、尺寸、物料等）">
-        <rect class="box" x="1030" y="229" width="240" height="80" rx="10" fill="#fff" stroke="#19334a" stroke-width="1"></rect>
-        <text x="1150" y="263" text-anchor="middle">提供spec</text>
+      </g><g class="node" data-id="nSpec" tabindex="0" role="button" aria-label="提供Spec：采购跟单员依据客户设计稿整理并提供 QA样 spec（规格、尺寸、物料等）">
+        <rect class="box" x="1030" y="210" width="240" height="80" rx="10" fill="#fff" stroke="#19334a" stroke-width="1"></rect>
+        <text x="1150" y="244" text-anchor="middle">提供Spec</text>
         
-      </g><g class="node" data-id="n17034" tabindex="0" role="button" aria-label="checklist：请填写节点说明。">
+      </g><g class="node" data-id="n17034" tabindex="0" role="button" aria-label="提供Checklist：请填写节点说明。">
         <rect class="box" x="390" y="226.15" width="240" height="80" rx="10" fill="#fff" stroke="#19334a" stroke-width="1"></rect>
-        <text x="510" y="260.15" text-anchor="middle">checklist</text>
+        <text x="510" y="260.15" text-anchor="middle">提供Checklist</text>
         
       </g><g class="node" data-id="n55542" tabindex="0" role="button" aria-label="确定测试样数量：">
         <rect class="box" x="390" y="800" width="240" height="80" rx="10" fill="#fff" stroke="#19334a" stroke-width="1"></rect>
@@ -199,7 +199,7 @@ details textarea{min-height:150px;font-family:Consolas,Monaco,monospace;font-siz
       </g><g class="node decision" data-id="d86934" tabindex="0" role="button" aria-label="测试样是否合格？：判断节点：是 → 继续下一步；否 → 退回修改。可将连线的 label 设为「是」或「否」。">
         <polygon class="box" points="190,1260 310,1310 190,1360 70,1310" fill="#fff5e5" stroke="#b76544" stroke-width="1.5"></polygon>
         <text x="190" y="1306" text-anchor="middle">测试样是否合格？</text>
-        <text class="sub" x="190" y="1316" text-anchor="middle">checklist</text>
+        <text class="sub" x="190" y="1316" text-anchor="middle">合格/不合格</text>
       </g><g class="node" data-id="n17577" tabindex="0" role="button" aria-label="确定签样个数：请填写节点说明。">
         <rect class="box" x="390" y="1570" width="240" height="80" rx="10" fill="#fff" stroke="#19334a" stroke-width="1"></rect>
         <text x="510" y="1604" text-anchor="middle">确定签样个数</text>
@@ -207,22 +207,22 @@ details textarea{min-height:150px;font-family:Consolas,Monaco,monospace;font-siz
       </g><g class="node" data-id="n67578" tabindex="0" role="button" aria-label="采购签样：请填写节点说明。">
         <rect class="box" x="1030" y="1716" width="240" height="80" rx="10" fill="#fff" stroke="#19334a" stroke-width="1"></rect>
         <text x="1150" y="1750" text-anchor="middle">采购签样</text>
-        <text class="sub" x="1150" y="1772" text-anchor="middle">两批次</text>
+        
       </g><g class="node" data-id="n32832" tabindex="0" role="button" aria-label="接收测试报告：实验室提供测试报告">
         <rect class="box" x="390" y="1430" width="240" height="80" rx="10" fill="#fff" stroke="#19334a" stroke-width="1"></rect>
         <text x="510" y="1464" text-anchor="middle">接收测试报告</text>
         <text class="sub" x="510" y="1486" text-anchor="middle">实验室提供测试报告</text>
-      </g><g class="node" data-id="n21299" tabindex="0" role="button" aria-label="上传信息：请填写节点说明。">
+      </g><g class="node selected" data-id="n21299" tabindex="0" role="button" aria-label="上传信息：请填写节点说明。">
         <rect class="box" x="390" y="2080" width="240" height="98" rx="10" fill="#fff" stroke="#19334a" stroke-width="1"></rect>
         <text x="510" y="2114" text-anchor="middle">上传信息</text>
-        <text class="sub" x="510" y="2136" text-anchor="middle">checklist/artwork/测试报告</text><text class="sub" x="510" y="2154" text-anchor="middle">上传到我系统和对方DSS</text>
+        <text class="sub" x="510" y="2136" text-anchor="middle">Checklist/Artwork/测试报告</text><text class="sub" x="510" y="2154" text-anchor="middle">上传到我系统和对方DSS</text>
       </g><g class="node" data-id="n87508" tabindex="0" role="button" aria-label="记录签样有效期/测试有效期：请填写节点说明。">
         <rect class="box" x="390" y="2598" width="240" height="98" rx="10" fill="#fff" stroke="#19334a" stroke-width="1"></rect>
         <text x="510" y="2632" text-anchor="middle">记录签样有效期/测试有效期</text>
         <text class="sub" x="510" y="2654" text-anchor="middle">签样有效期：1年</text><text class="sub" x="510" y="2672" text-anchor="middle">测试有效期：2年</text>
-      </g><g class="node selected" data-id="n29720" tabindex="0" role="button" aria-label="QC验货：请填写节点说明。">
+      </g><g class="node" data-id="n29720" tabindex="0" role="button" aria-label="QC领用：请填写节点说明。">
         <rect class="box" x="1350" y="2770" width="240" height="80" rx="10" fill="#fff" stroke="#19334a" stroke-width="1"></rect>
-        <text x="1470" y="2804" text-anchor="middle">QC验货</text>
+        <text x="1470" y="2804" text-anchor="middle">QC领用</text>
         <text class="sub" x="1470" y="2826" text-anchor="middle">签样list：1.领用记录2.归还记录</text>
       </g><g class="node" data-id="n51381" tabindex="0" role="button" aria-label="接收我方QA寄出的签样：请填写节点说明。">
         <rect class="box" x="710" y="2082" width="240" height="80" rx="10" fill="#fff" stroke="#19334a" stroke-width="1"></rect>
@@ -235,7 +235,7 @@ details textarea{min-height:150px;font-family:Consolas,Monaco,monospace;font-siz
       </g><g class="node decision" data-id="d81439" tabindex="0" role="button" aria-label="签样是否合格？：判断节点：是 → 继续下一步；否 → 退回修改。可将连线的 label 设为「是」或「否」。">
         <polygon class="box" points="830,2270 950,2320 830,2370 710,2320" fill="#fff5e5" stroke="#b76544" stroke-width="1.5"></polygon>
         <text x="830" y="2316" text-anchor="middle">签样是否合格？</text>
-        
+        <text class="sub" x="830" y="2326" text-anchor="middle">合格/不合格</text>
       </g><g class="node" data-id="n22974" tabindex="0" role="button" aria-label="接收对方QA寄回的签样：请填写节点说明。">
         <rect class="box" x="390" y="2446" width="240" height="80" rx="10" fill="#fff" stroke="#19334a" stroke-width="1"></rect>
         <text x="510" y="2480" text-anchor="middle">接收对方QA寄回的签样</text>
@@ -284,7 +284,7 @@ details textarea{min-height:150px;font-family:Consolas,Monaco,monospace;font-siz
         <button class="danger" data-del-edge="1" style="padding:3px 7px">删</button></div>
         <div style="padding:0 0 6px 2px;display:flex;gap:4px;align-items:center"><input data-ci="1" data-field="label" value="" placeholder="分支：是 / 否 / 说明" style="padding:4px 7px"><button data-branch="1" data-v="是" style="padding:3px 7px">是</button><button data-branch="1" data-v="否" style="padding:3px 7px">否</button></div>
         <div style="padding:0 0 6px 2px;display:flex;gap:4px;align-items:center;flex-wrap:wrap"><button data-add-point="1" style="padding:3px 7px">＋拐点</button><button data-list-points="1" style="padding:3px 7px">删拐点</button><button data-reset-edge="1" style="padding:3px 7px">重置位置</button><span style="font-size:11px;color:#607283">字号</span><input type="number" min="8" max="24" step="1" data-ci="1" data-field="labelSize" value="10" style="width:54px;padding:3px 6px"></div>
-        <div class="row" data-edge-row="2"><span class="nm">checklist → QA样</span>
+        <div class="row" data-edge-row="2"><span class="nm">提供Checklist → QA样</span>
         <select data-ci="2" data-field="type" style="width:76px;padding:3px">
           <option value="normal" selected="">实线</option>
           <option value="return">退回</option>
@@ -399,8 +399,8 @@ details textarea{min-height:150px;font-family:Consolas,Monaco,monospace;font-siz
           <option value="accent">强调</option>
         </select>
         <button class="danger" data-del-edge="14" style="padding:3px 7px">删</button></div>
-        <div style="padding:0 0 6px 2px;display:flex;gap:4px;align-items:center"><input data-ci="14" data-field="label" value="" placeholder="分支：是 / 否 / 说明" style="padding:4px 7px"><button data-branch="14" data-v="是" style="padding:3px 7px">是</button><button data-branch="14" data-v="否" style="padding:3px 7px">否</button></div>
-        <div style="padding:0 0 6px 2px;display:flex;gap:4px;align-items:center;flex-wrap:wrap"><button data-add-point="14" style="padding:3px 7px">＋拐点</button><button data-list-points="14" style="padding:3px 7px">删拐点</button><button data-reset-edge="14" style="padding:3px 7px">重置位置</button><span style="font-size:11px;color:#607283">字号</span><input type="number" min="8" max="24" step="1" data-ci="14" data-field="labelSize" value="10" style="width:54px;padding:3px 6px"></div>
+        <div style="padding:0 0 6px 2px;display:flex;gap:4px;align-items:center"><input data-ci="14" data-field="label" value="邮寄" placeholder="分支：是 / 否 / 说明" style="padding:4px 7px"><button data-branch="14" data-v="是" style="padding:3px 7px">是</button><button data-branch="14" data-v="否" style="padding:3px 7px">否</button></div>
+        <div style="padding:0 0 6px 2px;display:flex;gap:4px;align-items:center;flex-wrap:wrap"><button data-add-point="14" style="padding:3px 7px">＋拐点</button><button data-list-points="14" style="padding:3px 7px">删拐点</button><button data-reset-edge="14" style="padding:3px 7px">重置位置</button><span style="font-size:11px;color:#607283">字号</span><input type="number" min="8" max="24" step="1" data-ci="14" data-field="labelSize" value="18" style="width:54px;padding:3px 6px"></div>
         <div class="row" data-edge-row="15"><span class="nm">采购对应数量的测试样样品 → 进行测验样的测试</span>
         <select data-ci="15" data-field="type" style="width:76px;padding:3px">
           <option value="normal" selected="">实线</option>
@@ -455,7 +455,7 @@ details textarea{min-height:150px;font-family:Consolas,Monaco,monospace;font-siz
         <button class="danger" data-del-edge="20" style="padding:3px 7px">删</button></div>
         <div style="padding:0 0 6px 2px;display:flex;gap:4px;align-items:center"><input data-ci="20" data-field="label" value="" placeholder="分支：是 / 否 / 说明" style="padding:4px 7px"><button data-branch="20" data-v="是" style="padding:3px 7px">是</button><button data-branch="20" data-v="否" style="padding:3px 7px">否</button></div>
         <div style="padding:0 0 6px 2px;display:flex;gap:4px;align-items:center;flex-wrap:wrap"><button data-add-point="20" style="padding:3px 7px">＋拐点</button><button data-list-points="20" style="padding:3px 7px">删拐点</button><button data-reset-edge="20" style="padding:3px 7px">重置位置</button><span style="font-size:11px;color:#607283">字号</span><input type="number" min="8" max="24" step="1" data-ci="20" data-field="labelSize" value="10" style="width:54px;padding:3px 6px"></div>
-        <div class="row" data-edge-row="21"><span class="nm">接收签样 → 接收我方QA寄出的签样</span>
+        <div class="row" data-edge-row="21"><span class="nm">确定测试样数量 → 采购对应数量的测试样样品</span>
         <select data-ci="21" data-field="type" style="width:76px;padding:3px">
           <option value="normal" selected="">实线</option>
           <option value="return">退回</option>
@@ -464,7 +464,7 @@ details textarea{min-height:150px;font-family:Consolas,Monaco,monospace;font-siz
         <button class="danger" data-del-edge="21" style="padding:3px 7px">删</button></div>
         <div style="padding:0 0 6px 2px;display:flex;gap:4px;align-items:center"><input data-ci="21" data-field="label" value="" placeholder="分支：是 / 否 / 说明" style="padding:4px 7px"><button data-branch="21" data-v="是" style="padding:3px 7px">是</button><button data-branch="21" data-v="否" style="padding:3px 7px">否</button></div>
         <div style="padding:0 0 6px 2px;display:flex;gap:4px;align-items:center;flex-wrap:wrap"><button data-add-point="21" style="padding:3px 7px">＋拐点</button><button data-list-points="21" style="padding:3px 7px">删拐点</button><button data-reset-edge="21" style="padding:3px 7px">重置位置</button><span style="font-size:11px;color:#607283">字号</span><input type="number" min="8" max="24" step="1" data-ci="21" data-field="labelSize" value="10" style="width:54px;padding:3px 6px"></div>
-        <div class="row" data-edge-row="22"><span class="nm">确定测试样数量 → 采购对应数量的测试样样品</span>
+        <div class="row" data-edge-row="22"><span class="nm">提供Spec → QA样</span>
         <select data-ci="22" data-field="type" style="width:76px;padding:3px">
           <option value="normal" selected="">实线</option>
           <option value="return">退回</option>
@@ -473,7 +473,7 @@ details textarea{min-height:150px;font-family:Consolas,Monaco,monospace;font-siz
         <button class="danger" data-del-edge="22" style="padding:3px 7px">删</button></div>
         <div style="padding:0 0 6px 2px;display:flex;gap:4px;align-items:center"><input data-ci="22" data-field="label" value="" placeholder="分支：是 / 否 / 说明" style="padding:4px 7px"><button data-branch="22" data-v="是" style="padding:3px 7px">是</button><button data-branch="22" data-v="否" style="padding:3px 7px">否</button></div>
         <div style="padding:0 0 6px 2px;display:flex;gap:4px;align-items:center;flex-wrap:wrap"><button data-add-point="22" style="padding:3px 7px">＋拐点</button><button data-list-points="22" style="padding:3px 7px">删拐点</button><button data-reset-edge="22" style="padding:3px 7px">重置位置</button><span style="font-size:11px;color:#607283">字号</span><input type="number" min="8" max="24" step="1" data-ci="22" data-field="labelSize" value="10" style="width:54px;padding:3px 6px"></div>
-        <div class="row" data-edge-row="23"><span class="nm">提供spec → QA样</span>
+        <div class="row" data-edge-row="23"><span class="nm">买手确认样 → QA样</span>
         <select data-ci="23" data-field="type" style="width:76px;padding:3px">
           <option value="normal" selected="">实线</option>
           <option value="return">退回</option>
@@ -482,7 +482,7 @@ details textarea{min-height:150px;font-family:Consolas,Monaco,monospace;font-siz
         <button class="danger" data-del-edge="23" style="padding:3px 7px">删</button></div>
         <div style="padding:0 0 6px 2px;display:flex;gap:4px;align-items:center"><input data-ci="23" data-field="label" value="" placeholder="分支：是 / 否 / 说明" style="padding:4px 7px"><button data-branch="23" data-v="是" style="padding:3px 7px">是</button><button data-branch="23" data-v="否" style="padding:3px 7px">否</button></div>
         <div style="padding:0 0 6px 2px;display:flex;gap:4px;align-items:center;flex-wrap:wrap"><button data-add-point="23" style="padding:3px 7px">＋拐点</button><button data-list-points="23" style="padding:3px 7px">删拐点</button><button data-reset-edge="23" style="padding:3px 7px">重置位置</button><span style="font-size:11px;color:#607283">字号</span><input type="number" min="8" max="24" step="1" data-ci="23" data-field="labelSize" value="10" style="width:54px;padding:3px 6px"></div>
-        <div class="row" data-edge-row="24"><span class="nm">买手确认样 → QA样</span>
+        <div class="row" data-edge-row="24"><span class="nm">记录签样有效期/测试有效期 → 签样入库</span>
         <select data-ci="24" data-field="type" style="width:76px;padding:3px">
           <option value="normal" selected="">实线</option>
           <option value="return">退回</option>
@@ -491,7 +491,7 @@ details textarea{min-height:150px;font-family:Consolas,Monaco,monospace;font-siz
         <button class="danger" data-del-edge="24" style="padding:3px 7px">删</button></div>
         <div style="padding:0 0 6px 2px;display:flex;gap:4px;align-items:center"><input data-ci="24" data-field="label" value="" placeholder="分支：是 / 否 / 说明" style="padding:4px 7px"><button data-branch="24" data-v="是" style="padding:3px 7px">是</button><button data-branch="24" data-v="否" style="padding:3px 7px">否</button></div>
         <div style="padding:0 0 6px 2px;display:flex;gap:4px;align-items:center;flex-wrap:wrap"><button data-add-point="24" style="padding:3px 7px">＋拐点</button><button data-list-points="24" style="padding:3px 7px">删拐点</button><button data-reset-edge="24" style="padding:3px 7px">重置位置</button><span style="font-size:11px;color:#607283">字号</span><input type="number" min="8" max="24" step="1" data-ci="24" data-field="labelSize" value="10" style="width:54px;padding:3px 6px"></div>
-        <div class="row" data-edge-row="25"><span class="nm">记录签样有效期/测试有效期 → 签样入库</span>
+        <div class="row" data-edge-row="25"><span class="nm">签样入库 → QC领用</span>
         <select data-ci="25" data-field="type" style="width:76px;padding:3px">
           <option value="normal" selected="">实线</option>
           <option value="return">退回</option>
@@ -500,7 +500,7 @@ details textarea{min-height:150px;font-family:Consolas,Monaco,monospace;font-siz
         <button class="danger" data-del-edge="25" style="padding:3px 7px">删</button></div>
         <div style="padding:0 0 6px 2px;display:flex;gap:4px;align-items:center"><input data-ci="25" data-field="label" value="" placeholder="分支：是 / 否 / 说明" style="padding:4px 7px"><button data-branch="25" data-v="是" style="padding:3px 7px">是</button><button data-branch="25" data-v="否" style="padding:3px 7px">否</button></div>
         <div style="padding:0 0 6px 2px;display:flex;gap:4px;align-items:center;flex-wrap:wrap"><button data-add-point="25" style="padding:3px 7px">＋拐点</button><button data-list-points="25" style="padding:3px 7px">删拐点</button><button data-reset-edge="25" style="padding:3px 7px">重置位置</button><span style="font-size:11px;color:#607283">字号</span><input type="number" min="8" max="24" step="1" data-ci="25" data-field="labelSize" value="10" style="width:54px;padding:3px 6px"></div>
-        <div class="row" data-edge-row="26"><span class="nm">签样入库 → QC验货</span>
+        <div class="row" data-edge-row="26"><span class="nm">签样入库 → 有效期提前45天通知QA</span>
         <select data-ci="26" data-field="type" style="width:76px;padding:3px">
           <option value="normal" selected="">实线</option>
           <option value="return">退回</option>
@@ -509,29 +509,30 @@ details textarea{min-height:150px;font-family:Consolas,Monaco,monospace;font-siz
         <button class="danger" data-del-edge="26" style="padding:3px 7px">删</button></div>
         <div style="padding:0 0 6px 2px;display:flex;gap:4px;align-items:center"><input data-ci="26" data-field="label" value="" placeholder="分支：是 / 否 / 说明" style="padding:4px 7px"><button data-branch="26" data-v="是" style="padding:3px 7px">是</button><button data-branch="26" data-v="否" style="padding:3px 7px">否</button></div>
         <div style="padding:0 0 6px 2px;display:flex;gap:4px;align-items:center;flex-wrap:wrap"><button data-add-point="26" style="padding:3px 7px">＋拐点</button><button data-list-points="26" style="padding:3px 7px">删拐点</button><button data-reset-edge="26" style="padding:3px 7px">重置位置</button><span style="font-size:11px;color:#607283">字号</span><input type="number" min="8" max="24" step="1" data-ci="26" data-field="labelSize" value="10" style="width:54px;padding:3px 6px"></div>
-        <div class="row" data-edge-row="27"><span class="nm">签样入库 → 有效期提前45天通知QA</span>
+        <div class="row" data-edge-row="27"><span class="nm">接收签样 → 接收我方QA寄出的签样</span>
         <select data-ci="27" data-field="type" style="width:76px;padding:3px">
           <option value="normal" selected="">实线</option>
           <option value="return">退回</option>
           <option value="accent">强调</option>
         </select>
         <button class="danger" data-del-edge="27" style="padding:3px 7px">删</button></div>
-        <div style="padding:0 0 6px 2px;display:flex;gap:4px;align-items:center"><input data-ci="27" data-field="label" value="" placeholder="分支：是 / 否 / 说明" style="padding:4px 7px"><button data-branch="27" data-v="是" style="padding:3px 7px">是</button><button data-branch="27" data-v="否" style="padding:3px 7px">否</button></div>
-        <div style="padding:0 0 6px 2px;display:flex;gap:4px;align-items:center;flex-wrap:wrap"><button data-add-point="27" style="padding:3px 7px">＋拐点</button><button data-list-points="27" style="padding:3px 7px">删拐点</button><button data-reset-edge="27" style="padding:3px 7px">重置位置</button><span style="font-size:11px;color:#607283">字号</span><input type="number" min="8" max="24" step="1" data-ci="27" data-field="labelSize" value="10" style="width:54px;padding:3px 6px"></div>
+        <div style="padding:0 0 6px 2px;display:flex;gap:4px;align-items:center"><input data-ci="27" data-field="label" value="邮寄" placeholder="分支：是 / 否 / 说明" style="padding:4px 7px"><button data-branch="27" data-v="是" style="padding:3px 7px">是</button><button data-branch="27" data-v="否" style="padding:3px 7px">否</button></div>
+        <div style="padding:0 0 6px 2px;display:flex;gap:4px;align-items:center;flex-wrap:wrap"><button data-add-point="27" style="padding:3px 7px">＋拐点</button><button data-list-points="27" style="padding:3px 7px">删拐点</button><button data-reset-edge="27" style="padding:3px 7px">重置位置</button><span style="font-size:11px;color:#607283">字号</span><input type="number" min="8" max="24" step="1" data-ci="27" data-field="labelSize" value="18" style="width:54px;padding:3px 6px"></div>
         </div>
-      <div class="status" id="status">连线已添加（undefined→上边），可在右侧改类型与说明。</div>
+      <div class="status" id="status">已自动保存：上传信息</div>
     </div>
     <div class="sec">
       <h3>节点 <span style="display:flex;gap:5px"><button id="addNode">＋ 新增步骤</button><button id="addDecision">＋ 判断框</button></span></h3>
-      <div id="nodeList"><div class="row"><span class="nm" data-pick="n1">打样通知</span><span class="tag">业务部门</span><button class="danger" data-del-node="n1" style="padding:3px 7px">删</button></div><div class="row"><span class="nm" data-pick="n2">买手确认样</span><span class="tag">业务部门</span><button class="danger" data-del-node="n2" style="padding:3px 7px">删</button></div><div class="row"><span class="nm" data-pick="n3">QA样</span><span class="tag">我方QA</span><button class="danger" data-del-node="n3" style="padding:3px 7px">删</button></div><div class="row"><span class="nm" data-pick="nReceive">接收QA样</span><span class="tag">对方QA</span><button class="danger" data-del-node="nReceive" style="padding:3px 7px">删</button></div><div class="row"><span class="nm" data-pick="dJudge">QA样是否合格</span><span class="tag">判断 · 对方QA</span><button class="danger" data-del-node="dJudge" style="padding:3px 7px">删</button></div><div class="row"><span class="nm" data-pick="n4">进行测验样的测试</span><span class="tag">业务部门</span><button class="danger" data-del-node="n4" style="padding:3px 7px">删</button></div><div class="row"><span class="nm" data-pick="nSpec">提供spec</span><span class="tag">采购跟单员</span><button class="danger" data-del-node="nSpec" style="padding:3px 7px">删</button></div><div class="row"><span class="nm" data-pick="n17034">checklist</span><span class="tag">我方QA</span><button class="danger" data-del-node="n17034" style="padding:3px 7px">删</button></div><div class="row"><span class="nm" data-pick="n55542">确定测试样数量</span><span class="tag">我方QA</span><button class="danger" data-del-node="n55542" style="padding:3px 7px">删</button></div><div class="row"><span class="nm" data-pick="n28880">确定测试样数量</span><span class="tag">业务部门</span><button class="danger" data-del-node="n28880" style="padding:3px 7px">删</button></div><div class="row"><span class="nm" data-pick="n12112">采购对应数量的测试样样品</span><span class="tag">采购跟单员</span><button class="danger" data-del-node="n12112" style="padding:3px 7px">删</button></div><div class="row"><span class="nm" data-pick="d86934">测试样是否合格？</span><span class="tag">判断 · 业务部门</span><button class="danger" data-del-node="d86934" style="padding:3px 7px">删</button></div><div class="row"><span class="nm" data-pick="n17577">确定签样个数</span><span class="tag">我方QA</span><button class="danger" data-del-node="n17577" style="padding:3px 7px">删</button></div><div class="row"><span class="nm" data-pick="n67578">采购签样</span><span class="tag">采购跟单员</span><button class="danger" data-del-node="n67578" style="padding:3px 7px">删</button></div><div class="row"><span class="nm" data-pick="n32832">接收测试报告</span><span class="tag">我方QA</span><button class="danger" data-del-node="n32832" style="padding:3px 7px">删</button></div><div class="row"><span class="nm" data-pick="n21299">上传信息</span><span class="tag">我方QA</span><button class="danger" data-del-node="n21299" style="padding:3px 7px">删</button></div><div class="row"><span class="nm" data-pick="n87508">记录签样有效期/测试有效期</span><span class="tag">我方QA</span><button class="danger" data-del-node="n87508" style="padding:3px 7px">删</button></div><div class="row"><span class="nm" data-pick="n29720">QC验货</span><span class="tag">QC</span><button class="danger" data-del-node="n29720" style="padding:3px 7px">删</button></div><div class="row"><span class="nm" data-pick="n51381">接收我方QA寄出的签样</span><span class="tag">对方QA</span><button class="danger" data-del-node="n51381" style="padding:3px 7px">删</button></div><div class="row"><span class="nm" data-pick="n66396">接收签样</span><span class="tag">我方QA</span><button class="danger" data-del-node="n66396" style="padding:3px 7px">删</button></div><div class="row"><span class="nm" data-pick="d81439">签样是否合格？</span><span class="tag">判断 · 对方QA</span><button class="danger" data-del-node="d81439" style="padding:3px 7px">删</button></div><div class="row"><span class="nm" data-pick="n22974">接收对方QA寄回的签样</span><span class="tag">我方QA</span><button class="danger" data-del-node="n22974" style="padding:3px 7px">删</button></div><div class="row"><span class="nm" data-pick="n2189">签字并寄回签样</span><span class="tag">对方QA</span><button class="danger" data-del-node="n2189" style="padding:3px 7px">删</button></div><div class="row"><span class="nm" data-pick="n93236">签样入库</span><span class="tag">我方QA</span><button class="danger" data-del-node="n93236" style="padding:3px 7px">删</button></div><div class="row"><span class="nm" data-pick="n39326">有效期提前45天通知QA</span><span class="tag">我方QA</span><button class="danger" data-del-node="n39326" style="padding:3px 7px">删</button></div></div>
+      <div id="nodeList"><div class="row"><span class="nm" data-pick="n1">打样通知</span><span class="tag">业务部门</span><button class="danger" data-del-node="n1" style="padding:3px 7px">删</button></div><div class="row"><span class="nm" data-pick="n2">买手确认样</span><span class="tag">业务部门</span><button class="danger" data-del-node="n2" style="padding:3px 7px">删</button></div><div class="row"><span class="nm" data-pick="n3">QA样</span><span class="tag">我方QA</span><button class="danger" data-del-node="n3" style="padding:3px 7px">删</button></div><div class="row"><span class="nm" data-pick="nReceive">接收QA样</span><span class="tag">对方QA</span><button class="danger" data-del-node="nReceive" style="padding:3px 7px">删</button></div><div class="row"><span class="nm" data-pick="dJudge">QA样是否合格</span><span class="tag">判断 · 对方QA</span><button class="danger" data-del-node="dJudge" style="padding:3px 7px">删</button></div><div class="row"><span class="nm" data-pick="n4">进行测验样的测试</span><span class="tag">业务部门</span><button class="danger" data-del-node="n4" style="padding:3px 7px">删</button></div><div class="row"><span class="nm" data-pick="nSpec">提供Spec</span><span class="tag">采购跟单员</span><button class="danger" data-del-node="nSpec" style="padding:3px 7px">删</button></div><div class="row"><span class="nm" data-pick="n17034">提供Checklist</span><span class="tag">我方QA</span><button class="danger" data-del-node="n17034" style="padding:3px 7px">删</button></div><div class="row"><span class="nm" data-pick="n55542">确定测试样数量</span><span class="tag">我方QA</span><button class="danger" data-del-node="n55542" style="padding:3px 7px">删</button></div><div class="row"><span class="nm" data-pick="n28880">确定测试样数量</span><span class="tag">业务部门</span><button class="danger" data-del-node="n28880" style="padding:3px 7px">删</button></div><div class="row"><span class="nm" data-pick="n12112">采购对应数量的测试样样品</span><span class="tag">采购跟单员</span><button class="danger" data-del-node="n12112" style="padding:3px 7px">删</button></div><div class="row"><span class="nm" data-pick="d86934">测试样是否合格？</span><span class="tag">判断 · 业务部门</span><button class="danger" data-del-node="d86934" style="padding:3px 7px">删</button></div><div class="row"><span class="nm" data-pick="n17577">确定签样个数</span><span class="tag">我方QA</span><button class="danger" data-del-node="n17577" style="padding:3px 7px">删</button></div><div class="row"><span class="nm" data-pick="n67578">采购签样</span><span class="tag">采购跟单员</span><button class="danger" data-del-node="n67578" style="padding:3px 7px">删</button></div><div class="row"><span class="nm" data-pick="n32832">接收测试报告</span><span class="tag">我方QA</span><button class="danger" data-del-node="n32832" style="padding:3px 7px">删</button></div><div class="row"><span class="nm" data-pick="n21299">上传信息</span><span class="tag">我方QA</span><button class="danger" data-del-node="n21299" style="padding:3px 7px">删</button></div><div class="row"><span class="nm" data-pick="n87508">记录签样有效期/测试有效期</span><span class="tag">我方QA</span><button class="danger" data-del-node="n87508" style="padding:3px 7px">删</button></div><div class="row"><span class="nm" data-pick="n29720">QC领用</span><span class="tag">QC</span><button class="danger" data-del-node="n29720" style="padding:3px 7px">删</button></div><div class="row"><span class="nm" data-pick="n51381">接收我方QA寄出的签样</span><span class="tag">对方QA</span><button class="danger" data-del-node="n51381" style="padding:3px 7px">删</button></div><div class="row"><span class="nm" data-pick="n66396">接收签样</span><span class="tag">我方QA</span><button class="danger" data-del-node="n66396" style="padding:3px 7px">删</button></div><div class="row"><span class="nm" data-pick="d81439">签样是否合格？</span><span class="tag">判断 · 对方QA</span><button class="danger" data-del-node="d81439" style="padding:3px 7px">删</button></div><div class="row"><span class="nm" data-pick="n22974">接收对方QA寄回的签样</span><span class="tag">我方QA</span><button class="danger" data-del-node="n22974" style="padding:3px 7px">删</button></div><div class="row"><span class="nm" data-pick="n2189">签字并寄回签样</span><span class="tag">对方QA</span><button class="danger" data-del-node="n2189" style="padding:3px 7px">删</button></div><div class="row"><span class="nm" data-pick="n93236">签样入库</span><span class="tag">我方QA</span><button class="danger" data-del-node="n93236" style="padding:3px 7px">删</button></div><div class="row"><span class="nm" data-pick="n39326">有效期提前45天通知QA</span><span class="tag">我方QA</span><button class="danger" data-del-node="n39326" style="padding:3px 7px">删</button></div></div>
     </div>
     <div class="sec" id="editorSec">
       <h3>选中节点</h3>
-      <div id="nodeEditor"><label>节点名称</label><input id="edLabel" value="QC验货">
+      <div id="nodeEditor"><label>节点名称</label><input id="edLabel" value="上传信息">
     <label>节点类型</label><select id="edType"><option value="step" selected="">普通步骤（方框）</option><option value="decision">判断节点（菱形 · 是/否）</option></select>
-    <label>所属岗位（泳道）</label><select id="edLane"><option value="business">业务部门</option><option value="qaOur">我方QA</option><option value="qaClient">对方QA</option><option value="merch">采购跟单员</option><option value="qc" selected="">QC</option></select>
-    <label>副标题行数</label><select id="edSubRows"><option value="1" selected="">1 行</option><option value="2">2 行</option><option value="3">3 行</option><option value="4">4 行</option></select>
-    <label>副标题内容（每行一条，节点框会自动增高）</label><textarea id="edSub" rows="1" placeholder="例如：设计稿·个数·交期">签样list：1.领用记录2.归还记录</textarea>
+    <label>所属岗位（泳道）</label><select id="edLane"><option value="business">业务部门</option><option value="qaOur" selected="">我方QA</option><option value="qaClient">对方QA</option><option value="merch">采购跟单员</option><option value="qc">QC</option></select>
+    <label>副标题行数</label><select id="edSubRows"><option value="1">1 行</option><option value="2" selected="">2 行</option><option value="3">3 行</option><option value="4">4 行</option></select>
+    <label>副标题内容（每行一条，节点框会自动增高）</label><textarea id="edSub" rows="2" placeholder="例如：设计稿·个数·交期">Checklist/Artwork/测试报告
+上传到我系统和对方DSS</textarea>
     <label>节点说明</label><textarea id="edNote">请填写节点说明。</textarea>
     <div class="actions" style="color:var(--muted);font-size:11px">字段改动后自动保存，无需点按钮。</div></div>
     </div>
@@ -550,7 +551,7 @@ details textarea{min-height:150px;font-family:Consolas,Monaco,monospace;font-siz
 
 <aside id="noteDrawer" class="note-drawer" aria-live="polite" hidden="">
   <button id="noteClose" aria-label="关闭说明">×</button>
-  <h3 id="noteTitle">QC验货</h3><p id="noteBody">暂无说明，可在右侧「节点说明」中补充。</p>
+  <h3 id="noteTitle">上传信息</h3><p id="noteBody">暂无说明，可在右侧「节点说明」中补充。</p>
 </aside>
 <details class="help-guide"><summary>使用说明 / 操作步骤（点击展开）</summary><div class="help-body"><ol>
 <li>查看说明：单击节点，右下抽屉显示名称与说明；Tab 聚焦后按 Enter 亦可。</li>
@@ -576,8 +577,8 @@ const LANE_X0=40, LANE_W=300, LANE_GAP=20, STEP=LANE_W+LANE_GAP;
 const NODE_W=240, NODE_OFFSET=(LANE_W-NODE_W)/2;
 const NODE_H=80, DECISION_H=100, SUB_LINE_H=18, SUB_MAX_LINES=4, HEADER_H=64, STICKY_H=64;
 /* sub 支持多行：字符串用 \n 换行，或直接用数组；节点高度随实际行数自动增长 */
-const RECT_Y=10, VIEW_W=1660;
-let RECT_H=3000, VIEW_H=3030;   /* 由 data.view.laneH 驱动，见 applyView() */
+const RECT_Y=10, VIEW_W=1980;
+let RECT_H=3600, VIEW_H=3630;   /* 由 data.view.laneH 驱动，见 applyView() */
 const CANVAS_BOTTOM=RECT_Y+4000;  /* 与泳道高度滑块 max 对齐，节点可拖到此范围内 */
 const laneX=i=>LANE_X0+i*STEP;
 
@@ -585,8 +586,9 @@ const laneX=i=>LANE_X0+i*STEP;
    注意：旧版 localStorage(v4) 已随 STORAGE_KEY 升级自动失效。 */
 function defaultData(){
   return {
-    view:{laneH:3000, stickyFixV2:true},
+    view:{laneH:3600, stickyFixV2:true},
     lanes: [
+      {id:'design',    name:'设计部门', color:'#eef4fa'},
       {id:'business', name:'业务部门', color:'#f0f8f6'},
       {id:'qaOur',    name:'我方QA',   color:'#f5f2fa'},
       {id:'qaClient', name:'对方QA',   color:'#f2f0fa'},
@@ -594,61 +596,68 @@ function defaultData(){
       {id:'qc',       name:'QC',       color:'#f2f6fc'}
     ],
     nodes: [
-      {id:'n1', label:'打样通知', lane:'business', x:70,y:129.62, sub:['打样设计稿+其他说明','打样个数','完成日期'], note:'采购跟单员发出打样通知，随附客户打样设计稿及说明，明确打样个数与完成日期。'},
-      {id:'n2', label:'买手确认样', lane:'business', x:70,y:308.96, sub:'款式/颜色/规格核对', note:'买手核对样衣款式、颜色、规格及辅料，确认后进入 QA 检验。'},
-      {id:'n3', label:'QA样', lane:'qaOur', x:390,y:399.48, sub:['spec（采购负责）','checklist（我方QA负责）','批次数量'], note:'采购跟单员提供 spec、我方 QA 提供 checklist，按 1/2 批次制作 QA样并寄送对方 QA；收'},
-      {id:'nReceive', label:'接收QA样', lane:'qaClient', x:710,y:408.48, sub:['包含样品、spec、checklist','检查是否合格'], note:'对方 QA 接收我方寄送的 QA样，对照 spec 与 checklist 检查样衣是否合格并反馈结论。'},
-      {id:'dJudge', label:'QA样是否合格', lane:'qaClient', x:710,y:595.52, type:'decision', sub:'合格/退回', note:'对方 QA 判定：合格（是）→转测试样由我方 QA 安排测试；不合格（否）→退回 QA样，附测试要求与样'},
-      {id:'n4', label:'进行测验样的测试', lane:'business', x:70,y:1120.0, sub:'与实验室对接', note:'我方 QA 与实验室对接安排样品测试并记录结果。'},
-      {id:'nSpec', label:'提供spec', lane:'merch', x:1030,y:223.0, note:'采购跟单员依据客户设计稿整理并提供 QA样 spec（规格、尺寸、物料等）'},
-      {id:'n17034', label:'checklist', lane:'qaOur', x:390,y:226.15, note:'请填写节点说明。'},
-      {id:'n55542', label:'确定测试样数量', lane:'qaOur', x:390,y:800.0},
-      {id:'n28880', label:'确定测试样数量', lane:'business', x:70,y:800.0, sub:'与我方QA对接确定', note:'请填写节点说明。'},
-      {id:'n12112', label:'采购对应数量的测试样样品', lane:'merch', x:1030,y:932.14},
-      {id:'d86934', label:'测试样是否合格？', lane:'business', x:70,y:1260.0, type:'decision', sub:'checklist', note:'判断节点：是 → 继续下一步；否 → 退回修改。可将连线的 label 设为「是」或「否」。'},
-      {id:'n17577', label:'确定签样个数', lane:'qaOur', x:390,y:1570.0, sub:'通知采购', note:'请填写节点说明。'},
-      {id:'n67578', label:'采购签样', lane:'merch', x:1030,y:1716.0, sub:'两批次', note:'请填写节点说明。'},
-      {id:'n32832', label:'接收测试报告', lane:'qaOur', x:390,y:1430.0, sub:'实验室提供测试报告', note:'实验室提供测试报告'},
-      {id:'n21299', label:'上传信息', lane:'qaOur', x:390,y:2080.0, sub:['checklist/artwork/测试报告','上传到我系统和对方DSS'], note:'请填写节点说明。'},
-      {id:'n4657', label:'签样入库', lane:'merch', x:1030,y:2679.0, note:'请填写节点说明。'},
-      {id:'n87508', label:'记录签样有效期/测试有效期', lane:'qaOur', x:390,y:2612.0, sub:['签样有效期：1年','测试有效期：2年'], note:'请填写节点说明。'},
-      {id:'n29720', label:'QC验货', lane:'qc', x:1349,y:2846.0, sub:'签样list：1.领用记录2.归还记录', note:'请填写节点说明。'},
-      {id:'n98836', label:'有效期提前45天通知QA', lane:'qaOur', x:390,y:2830.0, note:'请填写节点说明。'},
-      {id:'n51381', label:'接收我方QA寄出的签样', lane:'qaClient', x:710,y:2086.0, note:'请填写节点说明。'},
-      {id:'n66396', label:'接收签样', lane:'qaOur', x:390,y:1890.0, note:'请填写节点说明。'},
-      {id:'d81439', label:'签样是否合格？', lane:'qaClient', x:710,y:2270.0, type:'decision', note:'判断节点：是 → 继续下一步；否 → 退回修改。可将连线的 label 设为「是」或「否」。'},
-      {id:'n22974', label:'接收对方QA寄回的签样', lane:'qaOur', x:390,y:2446.0, note:'请填写节点说明。'},
-      {id:'n2189', label:'签字并寄回签样', lane:'qaClient', x:710,y:2446.0, note:'请填写节点说明。'},
+      {id:'n1', label:'打样通知', lane:'business', x:390,y:129.62, sub:['打样设计稿+其他说明','打样个数','完成日期'], note:'采购跟单员发出打样通知，随附客户打样设计稿及说明，明确打样个数与完成日期。'},
+      {id:'n2', label:'买手确认样', lane:'business', x:390,y:430, sub:'款式/颜色/规格核对', note:'买手核对样衣款式、颜色、规格及辅料，确认后进入 QA 检验。'},
+      {id:'n3', label:'QA样', lane:'qaOur', x:710,y:399.48, sub:['spec（采购负责）','checklist（我方QA负责）','批次数量'], note:'采购跟单员提供 spec、我方 QA 提供 checklist，按 1/2 批次制作 QA样并寄送对方 QA；收'},
+      {id:'nReceive', label:'接收QA样', lane:'qaClient', x:1030,y:408.48, sub:['包含样品、spec、checklist','检查是否合格'], note:'对方 QA 接收我方寄送的 QA样，对照 spec 与 checklist 检查样衣是否合格并反馈结论。'},
+      {id:'dJudge', label:'QA样是否合格', lane:'qaClient', x:1030,y:595.52, type:'decision', sub:'合格/退回', note:'对方 QA 判定：合格（是）→转测试样由我方 QA 安排测试；不合格（否）→退回 QA样，附测试要求与样'},
+      {id:'n4', label:'进行测验样的测试', lane:'business', x:390,y:1120.0, sub:'与实验室对接', note:'我方 QA 与实验室对接安排样品测试并记录结果。'},
+      {id:'nSpec', label:'提供spec', lane:'merch', x:1350,y:223.0, note:'采购跟单员依据客户设计稿整理并提供 QA样 spec（规格、尺寸、物料等）'},
+      {id:'n17034', label:'checklist', lane:'qaOur', x:710,y:226.15, note:'请填写节点说明。'},
+      {id:'n55542', label:'确定测试样数量', lane:'qaOur', x:710,y:800.0},
+      {id:'n28880', label:'确定测试样数量', lane:'business', x:390,y:800.0, sub:'与我方QA对接确定', note:'请填写节点说明。'},
+      {id:'n12112', label:'采购对应数量的测试样样品', lane:'merch', x:1350,y:932.14},
+      {id:'d86934', label:'测试样是否合格？', lane:'business', x:390,y:1260.0, type:'decision', sub:'checklist', note:'判断节点：是 → 继续下一步；否 → 退回修改。可将连线的 label 设为「是」或「否」。'},
+      {id:'n17577', label:'确定签样个数', lane:'qaOur', x:710,y:1570.0, sub:'通知采购', note:'请填写节点说明。'},
+      {id:'n67578', label:'采购签样', lane:'merch', x:1350,y:1716.0, sub:'两批次', note:'请填写节点说明。'},
+      {id:'n32832', label:'接收测试报告', lane:'qaOur', x:710,y:1430.0, sub:'实验室提供测试报告', note:'实验室提供测试报告'},
+      {id:'n21299', label:'上传信息', lane:'qaOur', x:710,y:2080.0, sub:['checklist/artwork/测试报告','上传到我系统和对方DSS'], note:'请填写节点说明。'},
+      {id:'n4657', label:'签样入库', lane:'merch', x:1350,y:2679.0, note:'请填写节点说明。'},
+      {id:'n87508', label:'记录签样有效期/测试有效期', lane:'qaOur', x:710,y:2612.0, sub:['签样有效期：1年','测试有效期：2年'], note:'请填写节点说明。'},
+      {id:'n29720', label:'QC验货', lane:'qc', x:1669,y:2846.0, sub:'签样list：1.领用记录2.归还记录', note:'请填写节点说明。'},
+      {id:'n98836', label:'有效期提前45天通知QA', lane:'qaOur', x:710,y:2830.0, note:'请填写节点说明。'},
+      {id:'n51381', label:'接收我方QA寄出的签样', lane:'qaClient', x:1030,y:2086.0, note:'请填写节点说明。'},
+      {id:'n66396', label:'接收签样', lane:'qaOur', x:710,y:1890.0, note:'请填写节点说明。'},
+      {id:'d81439', label:'签样是否合格？', lane:'qaClient', x:1030,y:2270.0, type:'decision', note:'判断节点：是 → 继续下一步；否 → 退回修改。可将连线的 label 设为「是」或「否」。'},
+      {id:'n22974', label:'接收对方QA寄回的签样', lane:'qaOur', x:710,y:2446.0, note:'请填写节点说明。'},
+      {id:'n2189', label:'签字并寄回签样', lane:'qaClient', x:1030,y:2446.0, note:'请填写节点说明。'},
+    
+      {id:'dNoticeJudge', label:'打样通知是否合格', lane:'business', x:390,y:290, type:'decision', sub:'合格/退回', note:'实际由客户电话等方式告知合格与否；我方业务部门登录系统点击通过或退回。不合格退回后，打样设计稿重新上传并升版本。'},
+      {id:'dBuyerJudge', label:'买手确认样是否合格', lane:'business', x:390,y:560, type:'decision', sub:'合格/退回', note:'实际由客户电话等方式告知合格与否；我方业务部门登录系统点击通过或退回。不合格退回后，买手确认记录与样品图片重新上传并升版本。'},
     ],
     connections: [
-      {from:'nReceive', to:'dJudge', type:'normal', points:[{x:830.0,y:551.0},{x:830.0,y:551.0}]},
-      {from:'nSpec', to:'n3', type:'normal', points:[{x:1151.0,y:336.0},{x:1151.0,y:373.17},{x:510.0,y:372.44}]},
-      {from:'n3', to:'nReceive', type:'normal', points:[{x:648.0,y:457.48},{x:692.0,y:457.48}]},
-      {from:'n17034', to:'n3', type:'normal', points:[{x:510.0,y:324.15},{x:510.0,y:381.48}]},
-      {from:'n55542', to:'n28880', type:'normal', points:[{x:372.0,y:840.0},{x:328.0,y:840.0}]},
-      {from:'n28880', to:'n12112', type:'normal', points:[{x:190.0,y:898.0},{x:190.0,y:972.14},{x:1012.0,y:972.14}]},
-      {from:'n28880', to:'n55542', type:'normal', points:[{x:328.0,y:840.0},{x:372.0,y:840.0}]},
-      {from:'n12112', to:'n4', type:'normal', points:[{x:1150.0,y:1030.14},{x:1150.0,y:1102.0},{x:190.0,y:1102.0}]},
-      {from:'n4', to:'d86934', type:'normal', points:[{x:190.0,y:1218.0},{x:190.0,y:1242.0}]},
-      {from:'n87508', to:'n98836', type:'normal', points:[{x:510.0,y:2728.0},{x:510.0,y:2812.0}]},
-      {from:'n1', to:'n2', type:'normal', points:[{x:190.0,y:263.62},{x:190.0,y:290.96}]},
-      {from:'n2', to:'n3', type:'normal', points:[{x:190.0,y:406.96},{x:190.0,y:457.48},{x:372.0,y:457.48}]},
-      {from:'d86934', to:'n32832', type:'normal', points:[{x:190.0,y:1378.0},{x:190.0,y:1412.0},{x:510.0,y:1412.0}]},
-      {from:'dJudge', to:'n3', label:'不合格：客户QA反馈测试要求和样品修改意见', type:'return', points:[{x:692.0,y:645.52},{x:511.0,y:646.0},{x:510.0,y:533.48}]},
-      {from:'n67578', to:'n66396', type:'normal', points:[{x:1150.0,y:1814.0},{x:1150.0,y:1872.0},{x:510.0,y:1872.0}]},
-      {from:'d86934', to:'n12112', label:'不合格/有Fail点', type:'return', points:[{x:52.0,y:1310.0},{x:52.0,y:972.14},{x:1012.0,y:972.14}]},
-      {from:'n4657', to:'n29720', type:'normal', points:[{x:1150.0,y:2777.0},{x:1150.0,y:2828.0},{x:1469.0,y:2828.0}]},
-      {from:'n87508', to:'n4657', type:'normal', points:[{x:648.0,y:2661.0},{x:1150.0,y:2661.0}]},
-      {from:'n66396', to:'n21299', type:'normal', points:[{x:510.0,y:1988.0},{x:510.0,y:2062.0}]},
-      {from:'n66396', to:'n51381', type:'normal', points:[{x:648.0,y:1930.0},{x:832.0,y:1931.0},{x:830.0,y:2032.0}]},
-      {from:'n32832', to:'n17577', type:'normal', points:[{x:510.0,y:1528.0},{x:510.0,y:1552.0}]},
-      {from:'n51381', to:'d81439', type:'normal', points:[{x:830.0,y:2184.0},{x:830.0,y:2252.0}]},
-      {from:'d81439', to:'n67578', label:'不合格', type:'return', points:[{x:692.0,y:2320.0},{x:692.0,y:1756.0},{x:1012.0,y:1756.0}]},
-      {from:'n22974', to:'n87508', type:'normal', points:[{x:510.0,y:2544.0},{x:510.0,y:2594.0}]},
-      {from:'d81439', to:'n2189', type:'normal', points:[{x:830.0,y:2388.0},{x:830.0,y:2428.0}]},
-      {from:'n2189', to:'n22974', type:'normal', points:[{x:692.0,y:2486.0},{x:648.0,y:2486.0}]},
-      {from:'dJudge', to:'n55542', type:'normal', points:[{x:830.0,y:713.52},{x:830.0,y:840.0},{x:648.0,y:840.0}]},
-      {from:'n17577', to:'n67578', type:'normal', points:[{x:510.0,y:1668.0},{x:510.0,y:1698.0},{x:1150.0,y:1698.0}]},
+      {from:'nReceive', to:'dJudge', type:'normal', points:[{x:1150,y:551.0},{x:1150,y:551.0}]},
+      {from:'nSpec', to:'n3', type:'normal', points:[{x:1471,y:336.0},{x:1471,y:373.17},{x:830,y:372.44}]},
+      {from:'n3', to:'nReceive', type:'normal', points:[{x:968,y:457.48},{x:1012,y:457.48}]},
+      {from:'n17034', to:'n3', type:'normal', points:[{x:830,y:324.15},{x:830,y:381.48}]},
+      {from:'n55542', to:'n28880', type:'normal', points:[{x:692,y:840.0},{x:648,y:840.0}]},
+      {from:'n28880', to:'n12112', type:'normal', points:[{x:510,y:898.0},{x:510,y:972.14},{x:1332,y:972.14}]},
+      {from:'n28880', to:'n55542', type:'normal', points:[{x:648,y:840.0},{x:692,y:840.0}]},
+      {from:'n12112', to:'n4', type:'normal', points:[{x:1470,y:1030.14},{x:1470,y:1102.0},{x:510,y:1102.0}]},
+      {from:'n4', to:'d86934', type:'normal', points:[{x:510,y:1218.0},{x:510,y:1242.0}]},
+      {from:'n87508', to:'n98836', type:'normal', points:[{x:830,y:2728.0},{x:830,y:2812.0}]},
+      {from:'n1', to:'dNoticeJudge', type:'normal', points:[{x:510,y:265.0}]},
+      {from:'dNoticeJudge', to:'n2', label:'合格', type:'normal', points:[{x:510,y:405.0},{x:510,y:410.0}]},
+      {from:'dNoticeJudge', to:'n1', label:'不合格重新打样', type:'return', points:[{x:30,y:340.0},{x:30,y:180.0},{x:390,y:180.0}]},
+      {from:'n2', to:'dBuyerJudge', type:'normal', points:[{x:510,y:530.0}]},
+      {from:'dBuyerJudge', to:'n3', label:'合格', type:'normal', points:[{x:510,y:630.0},{x:510,y:719.48},{x:692,y:719.48}]},
+      {from:'dBuyerJudge', to:'n2', label:'不合格重新确认', type:'return', points:[{x:30,y:610.0},{x:30,y:470.0},{x:390,y:470.0}]},
+      {from:'d86934', to:'n32832', type:'normal', points:[{x:510,y:1378.0},{x:510,y:1412.0},{x:830,y:1412.0}]},
+      {from:'dJudge', to:'n3', label:'不合格：客户QA反馈测试要求和样品修改意见', type:'return', points:[{x:1012,y:645.52},{x:831,y:646.0},{x:830,y:533.48}]},
+      {from:'n67578', to:'n66396', type:'normal', points:[{x:1470,y:1814.0},{x:1470,y:1872.0},{x:830,y:1872.0}]},
+      {from:'d86934', to:'n12112', label:'不合格/有Fail点', type:'return', points:[{x:372,y:1310.0},{x:372,y:972.14},{x:1332,y:972.14}]},
+      {from:'n4657', to:'n29720', type:'normal', points:[{x:1470,y:2777.0},{x:1470,y:2828.0},{x:1789,y:2828.0}]},
+      {from:'n87508', to:'n4657', type:'normal', points:[{x:968,y:2661.0},{x:1470,y:2661.0}]},
+      {from:'n66396', to:'n21299', type:'normal', points:[{x:830,y:1988.0},{x:830,y:2062.0}]},
+      {from:'n66396', to:'n51381', type:'normal', points:[{x:968,y:1930.0},{x:1152,y:1931.0},{x:1150,y:2032.0}]},
+      {from:'n32832', to:'n17577', type:'normal', points:[{x:830,y:1528.0},{x:830,y:1552.0}]},
+      {from:'n51381', to:'d81439', type:'normal', points:[{x:1150,y:2184.0},{x:1150,y:2252.0}]},
+      {from:'d81439', to:'n67578', label:'不合格', type:'return', points:[{x:1012,y:2320.0},{x:1012,y:1756.0},{x:1332,y:1756.0}]},
+      {from:'n22974', to:'n87508', type:'normal', points:[{x:830,y:2544.0},{x:830,y:2594.0}]},
+      {from:'d81439', to:'n2189', type:'normal', points:[{x:1150,y:2388.0},{x:1150,y:2428.0}]},
+      {from:'n2189', to:'n22974', type:'normal', points:[{x:1012,y:2486.0},{x:968,y:2486.0}]},
+      {from:'dJudge', to:'n55542', type:'normal', points:[{x:1150,y:713.52},{x:1150,y:840.0},{x:968,y:840.0}]},
+      {from:'n17577', to:'n67578', type:'normal', points:[{x:830,y:1668.0},{x:830,y:1698.0},{x:1470,y:1698.0}]},
     ]
   };
 }
@@ -1307,6 +1316,24 @@ window.addEventListener('keydown',e=>{
 });
 document.getElementById('undoBtn').onclick=undo;
 document.getElementById('redoBtn').onclick=redo;
+  /* 整图垂直平移：所有节点与连线拐点一起上下移动，含边界保护 */
+  function moveAll(dy){
+    if(!data || !data.nodes || !data.nodes.length) return;
+    if(dy<0){
+      /* 上移：最高节点不得越过 y=65，按实际上移量整体平移 */
+      const minY=Math.min.apply(null,data.nodes.map(n=>n.y));
+      const room=minY-65;
+      if(room<=0){ setStatus('已到顶部，无法继续上移。'); return; }
+      if(-dy>room) dy=-room;
+    }
+    data.nodes.forEach(n=>{ n.y+=dy; });
+    (data.connections||[]).forEach(c=>{ (c.points||[]).forEach(pt=>{ pt.y+=dy; }); });
+    if(typeof snapshot==='function') snapshot();
+    applyView(); save(); render();
+    setStatus((dy>0?'已下移 ':'已上移 ')+Math.abs(dy)+'px（含全部连线）。');
+  }
+  document.getElementById('moveUp').onclick=()=>moveAll(-60);
+  document.getElementById('moveDown').onclick=()=>moveAll(60);
 /* 搜索定位节点 */
 const si=document.getElementById('nodeSearch'), hits=document.getElementById('searchHits');
 let hitList=[];

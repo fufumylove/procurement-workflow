@@ -670,3 +670,13 @@ StopIteration
 12-14 13:53:50 [业务1] 上传 buyer_check 样品侧面.jpg（单 037fc4）
 12-14 13:53:52 [业务1] 办理 buyer（单 037fc4）
 12-14 13:53:52 [业务1] 打开 /product-workflow/sampling/037fc4893c9a45daa9831f4c737f3fa1?from=%2Fproduct-workflow%2Fsampling%3Fview%3Dtodo
+12-14 14:53:41 [QA1] 打开 /product-workflow/sampling?view=todo
+12-14 14:53:46 [QA1] 打开 /product-workflow/sampling
+12-14 14:53:56 [QA1] 打开 /product-workflow/sampling/ab5ce5252c2143ab84b4fa75195eaba5?from=%2Fproduct-workflow%2Fsampling
+12-14 14:54:00 [QA1] 打开 /product-workflow/sampling
+12-14 14:54:19 [QA1] 打开 /product-workflow/sampling/b2c4b4455b524dd7a225814c864b5206?from=%2Fproduct-workflow%2Fsampling%3Fstatus%3Dopen
+12-14 14:54:21 [QA1] 打开 /product-workflow/sampling/b2c4b4455b524dd7a225814c864b5206?act=qa_sample&from=%2Fproduct-workflow%2Fsampling%2Fb2c4b4455b524dd7a225814c864b5206%3Ffrom%3D%252Fproduct-workflow%252Fsampling%253Fstatus%253Dopen
+12-14 14:54:39 [QA1] 办理 qa_sample（单 b2c4b4）
+12-14 14:54:39 [QA1] 打开 /product-workflow/sampling/b2c4b4455b524dd7a225814c864b5206?from=%2Fproduct-workflow%2Fsampling%3Fstatus%3Dopen
+12-14 17:34:44 [业务1] 打开 /product-workflow/sampling?view=todo
+12-14 17:34:47 [业务1] 打开 /product-workflow/sampling
