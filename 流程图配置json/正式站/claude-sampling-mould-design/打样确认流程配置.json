@@ -1,0 +1,690 @@
+{
+  "header": {
+    "kicker": "SAMPLING WORKFLOW",
+    "title": "打样确认全流程 · 按岗位泳道阅读",
+    "desc": "此图对应正式站所用的 release 分支 12-18 流程（设计不挡流程、包装设计稿、中止/恢复）。沿泳道向下阅读各环节，跨泳道的连线表示岗位交接。可在右侧面板增删节点与连线，所有修改自动保存在本机浏览器。",
+    "facts": [
+      "泳道：设计部门 / 业务部门 / 我方QA / 对方QA / 采购跟单员 / QC",
+      "阶段1：开始打样时选是否需要开模；不开模则设计不参与、业务直接登记打样通知。开模则先由设计建模（可传多版）→ 业务确认建模（可退回）→ 设计打样（可传多版），确认完成后才登记打样通知。设计在开模步骤时暂不显示「通知设计更新 3D 样」。",
+      "提供文件：Spec、Checklist 齐后由采购制作并交付 QA 样，QA 寄送并判定；测试样数量、测试报告由业务办理，QA 判定测试报告是否通过",
+      "中止/恢复：业务经办人或管理员可中止流程（写明原因），停在原环节、待办清空、产品资料照常改；恢复后从原环节接着办"
+    ]
+  },
+  "view": {
+    "laneH": 4000,
+    "stickyFixV2": true
+  },
+  "lanes": [
+    {
+      "id": "design",
+      "name": "设计部门",
+      "color": "#eef4fa"
+    },
+    {
+      "id": "business",
+      "name": "业务部门",
+      "color": "#f0f8f6"
+    },
+    {
+      "id": "qaOur",
+      "name": "我方QA",
+      "color": "#f5f2fa"
+    },
+    {
+      "id": "qaClient",
+      "name": "对方QA",
+      "color": "#f2f0fa"
+    },
+    {
+      "id": "merch",
+      "name": "采购跟单员",
+      "color": "#fff8ee"
+    },
+    {
+      "id": "qc",
+      "name": "QC",
+      "color": "#f2f6fc"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "n49935",
+      "label": "新建打样",
+      "lane": "business",
+      "x": 390,
+      "y": 130,
+      "sub": [
+        "填写：打样名称、岗位经办人",
+        "选填：客户、款号、样品图片",
+        "选：是否需要开模（开模必须指定设计）"
+      ],
+      "note": "新建打样单：指定业务、我方 QA、采购跟单员经办人；选填客户、款号、样品图片。选择「不需要开模」时设计不参与、不用指定设计，业务直接登记打样通知；选「需要开模」时必须指定设计，先走设计建模→业务确认建模→设计打样，再登记打样通知。"
+    },
+    {
+      "id": "n1",
+      "label": "登记打样通知",
+      "lane": "business",
+      "x": 390,
+      "y": 842,
+      "sub": [
+        "打样设计稿，打样个数，完成日期"
+      ],
+      "note": "业务登记采购跟单员发出的打样通知，明确打样个数、要求完成日期，可一次上传多份资料。登记后即可确认这一版是否通过，不等设计。"
+    },
+    {
+      "id": "n8918",
+      "label": "更新模具与 3D 样",
+      "lane": "design",
+      "x": 70,
+      "y": 842,
+      "sub": [
+        "选填：模具资料、3D 样资料、更新说明"
+      ],
+      "note": "业务点「通知设计更新 3D 样」后，设计收到此待办；上传新的模具资料、3D 样资料（不用开模或没有 3D 样的可不传）并勾选“已更新”后提交。不挡流程，什么时候办都不影响打样推进。设计还在开模三步（建模/确认/打样）时不显示此操作；取消设计参与时这几步一起去掉，单子改成不开模。"
+    },
+    {
+      "id": "nPackArt",
+      "label": "上传包装设计稿（可随时上传）",
+      "lane": "design",
+      "x": 70,
+      "y": 1050,
+      "sub": [
+        "客户已确认 artwork",
+        "包装设计稿",
+        "说明（选填）"
+      ],
+      "note": "开始打样后设计随时可以上传包装设计稿（建单起就是设计待办）；提交或更新后给采购发提醒，请到工作台下载。不算采购的待办，不影响流程。"
+    },
+    {
+      "id": "n84070",
+      "label": "确认打样是否通过",
+      "lane": "business",
+      "x": 390,
+      "y": 1057,
+      "sub": [
+        "通过 / 不通过"
+      ],
+      "note": "由业务确认打样是否通过（设计不参与确认）。通过→采购提供 Spec、QA 编制 Checklist；不通过→按修改意见重新登记下一版（打样通知升版本）。",
+      "type": "decision"
+    },
+    {
+      "id": "nSpec",
+      "label": "提供 Spec",
+      "lane": "merch",
+      "x": 1350,
+      "y": 1282,
+      "sub": "",
+      "note": "采购跟单员依据客户设计稿整理并提供 QA 样 spec（规格、尺寸、物料等）。"
+    },
+    {
+      "id": "n17034",
+      "label": "提供 Checklist",
+      "lane": "qaOur",
+      "x": 710,
+      "y": 1282,
+      "sub": "",
+      "note": "我方 QA 编制 Checklist。"
+    },
+    {
+      "id": "nBuyQa",
+      "label": "采购并交付 QA 样",
+      "lane": "merch",
+      "x": 1350,
+      "y": 1530,
+      "sub": [
+        "数量",
+        "已提交",
+        "交给 QA 的记录（选填）"
+      ],
+      "note": "Spec、Checklist 齐了以后，采购按数量制作并交付 QA 样；交给 QA 时登记记录。QA 样被退回时由采购重新制作交付。"
+    },
+    {
+      "id": "n3",
+      "label": "寄送 QA 样",
+      "lane": "qaOur",
+      "x": 710,
+      "y": 1530,
+      "sub": [
+        "数量",
+        "快递单号（选填）",
+        "寄送记录（选填）"
+      ],
+      "note": "我方 QA 收到采购交付的 QA 样后，寄送对方 QA；批次不再填写，系统按轮次记录。"
+    },
+    {
+      "id": "nReceive",
+      "label": "接收 QA 样",
+      "lane": "qaClient",
+      "x": 1030,
+      "y": 1637,
+      "sub": [
+        "包含样品、Spec、Checklist",
+        "检查是否合格"
+      ],
+      "note": "对方 QA 接收我方寄送的 QA 样，对照 Spec 与 Checklist 检查样衣是否合格并反馈结论。"
+    },
+    {
+      "id": "dJudge",
+      "label": "判定 QA 样是否合格",
+      "lane": "qaOur",
+      "x": 710,
+      "y": 1782,
+      "type": "decision",
+      "sub": "和客户确认：通过/退回",
+      "note": "我方 QA 登记客户判定：通过→业务确定测试样数量；退回→采购重新制作交付 QA 样。"
+    },
+    {
+      "id": "n28880",
+      "label": "确定测试样数量",
+      "lane": "business",
+      "x": 390,
+      "y": 1920,
+      "sub": "由业务确定",
+      "note": "测试样数量由业务确定。"
+    },
+    {
+      "id": "n12112",
+      "label": "采购并交付测试样",
+      "lane": "merch",
+      "x": 1350,
+      "y": 1902,
+      "sub": [
+        "数量",
+        "已提交",
+        "交给业务的记录（选填）"
+      ],
+      "note": "采购按业务确定的测试样数量采购并交付测试样。"
+    },
+    {
+      "id": "n4",
+      "label": "对接实验室并进行测试",
+      "lane": "business",
+      "x": 390,
+      "y": 2100,
+      "sub": "与实验室对接",
+      "note": "业务对接实验室安排样品测试并记录结果。"
+    },
+    {
+      "id": "n32832",
+      "label": "上传测试报告并登记测试有效期",
+      "lane": "business",
+      "x": 390,
+      "y": 2280,
+      "sub": [
+        "测试报告",
+        "测试生效日期",
+        "测试到期日"
+      ],
+      "note": "业务上传实验室测试报告，并登记测试有效期（测试生效日期、测试到期日，默认 2 年）。"
+    },
+    {
+      "id": "d86934",
+      "label": "判定测试报告是否通过",
+      "lane": "qaOur",
+      "x": 710,
+      "y": 2288,
+      "type": "decision",
+      "sub": "测试报告 + Checklist",
+      "note": "我方 QA 依据 Checklist 判定测试报告是否通过。通过→测试有效期生效，业务把测试报告发给客户；不通过→采购重新交付测试样。"
+    },
+    {
+      "id": "nReportSent",
+      "label": "测试报告发给客户",
+      "lane": "business",
+      "x": 390,
+      "y": 2460,
+      "sub": [
+        "测试报告已发给客户",
+        "发送记录（选填）"
+      ],
+      "note": "业务勾选“测试报告已发给客户”并登记发送记录。"
+    },
+    {
+      "id": "n17577",
+      "label": "确定签样个数并通知采购",
+      "lane": "qaOur",
+      "x": 710,
+      "y": 2660,
+      "sub": "通知采购",
+      "note": "我方 QA 确定签样个数并通知采购。"
+    },
+    {
+      "id": "n67578",
+      "label": "采购签样",
+      "lane": "merch",
+      "x": 1350,
+      "y": 2642,
+      "sub": [
+        "批号（选填）",
+        "数量",
+        "已提交"
+      ],
+      "note": "采购按确定的数量签样；批号选填。"
+    },
+    {
+      "id": "n66396",
+      "label": "接收采购签样",
+      "lane": "qaOur",
+      "x": 710,
+      "y": 2840,
+      "sub": [
+        "签样收件",
+        "寄给对方 QA",
+        "快递单号"
+      ],
+      "note": "我方 QA 接收采购签样，并寄给对方 QA（或登记未寄出）。"
+    },
+    {
+      "id": "n21299",
+      "label": "DSS 归档核对",
+      "lane": "qaOur",
+      "x": 710,
+      "y": 3020,
+      "sub": [
+        "打样设计稿",
+        "Checklist",
+        "测试报告",
+        "逐份勾选核对"
+      ],
+      "note": "我方 QA 在页面里预览打样设计稿、Checklist、测试报告，逐份勾选核对后确认（DSS 归档核对）。与客户判定、寄回并收件可同时办理。"
+    },
+    {
+      "id": "nClient",
+      "label": "客户判定、寄回并收件",
+      "lane": "qaOur",
+      "x": 710,
+      "y": 3200,
+      "sub": [
+        "客户判定通过/退回",
+        "签样生效日期、到期日",
+        "寄回单号、签字、收件"
+      ],
+      "note": "我方 QA 或业务登记客户判定、寄回并收件；通过时登记签样有效期（签样生效日期、签样到期日，默认 1 年）。退回→采购重新采购签样。"
+    },
+    {
+      "id": "n93236",
+      "label": "签样收件入库",
+      "lane": "business",
+      "x": 390,
+      "y": 3400,
+      "sub": [
+        "数量",
+        "签样收件日期",
+        "业务或 QA 都能办"
+      ],
+      "note": "业务或 QA 登记签样收件入库；入库且 DSS 归档核对完成时案件归档。"
+    },
+    {
+      "id": "n29720",
+      "label": "QC 验货与签样借还",
+      "lane": "qc",
+      "x": 1670,
+      "y": 3618,
+      "sub": "签样list：1.领用记录 2.归还记录",
+      "note": "归档后 QC 在签样库登记领用和归还。"
+    },
+    {
+      "id": "n39326",
+      "label": "到期前 45 天通知我方 QA",
+      "lane": "qaOur",
+      "x": 710,
+      "y": 3618,
+      "sub": "签样到期前 45 天",
+      "note": "签样到期前 45 天通知我方 QA。"
+    },
+    {
+      "id": "model",
+      "label": "设计建模并确认",
+      "sub": [
+        "建模文件（3D模型、箱包CAD图纸等）",
+        "可反复上传，每次记一版 V1/V2..."
+      ],
+      "lane": "design",
+      "x": 70,
+      "y": 290,
+      "note": "设计上传建模文件（3D 模型、箱包 CAD 图纸等，必传；说明选填），可以反复上传，每次记一版 V1、V2…。设计点「确认建模完成」后才交给业务确认。可随时登记开发进度。"
+    },
+    {
+      "id": "model_check",
+      "label": "业务确认建模",
+      "sub": [
+        "确认 / 退回修改"
+      ],
+      "lane": "business",
+      "x": 390,
+      "y": 465,
+      "note": "业务确认建模：确认 → 设计打样；退回修改（须写修改意见）→ 设计重新上传新的一版建模文件，版本号接着排。",
+      "type": "decision"
+    },
+    {
+      "id": "proto",
+      "label": "设计打样并确认",
+      "lane": "design",
+      "x": 70,
+      "y": 600,
+      "sub": [
+        "打样资料必传，说明（选填）",
+        "可反复上传，每次记一版 V1/V2…"
+      ],
+      "note": "设计上传打样资料（打样协议、细化的 3D 模型等，必传；说明选填），可以反复上传，每次记一版。设计点「确认打样资料完成」后，才开放业务登记打样通知。"
+    }
+  ],
+  "connections": [
+    {
+      "from": "n49935",
+      "to": "n1",
+      "type": "normal",
+      "fromSide": "right",
+      "toSide": "right",
+      "label": "不需要开模",
+      "labelDx": -35,
+      "labelDy": -192
+    },
+    {
+      "from": "n1",
+      "to": "n84070",
+      "type": "normal",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "from": "n84070",
+      "to": "n1",
+      "type": "return",
+      "fromSide": "right",
+      "toSide": "right",
+      "label": "不通过：重新登记下一版",
+      "labelDx": 18,
+      "labelDy": -18
+    },
+    {
+      "from": "n84070",
+      "to": "nSpec",
+      "type": "accent",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "label": "通过",
+      "labelDx": -387,
+      "labelDy": -1
+    },
+    {
+      "from": "n84070",
+      "to": "n17034",
+      "type": "accent",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "from": "nSpec",
+      "to": "nBuyQa",
+      "type": "normal",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "from": "n17034",
+      "to": "nBuyQa",
+      "type": "normal",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "from": "nBuyQa",
+      "to": "n3",
+      "type": "normal",
+      "fromSide": "left",
+      "toSide": "right"
+    },
+    {
+      "from": "nReceive",
+      "to": "dJudge",
+      "type": "normal",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "from": "dJudge",
+      "to": "n28880",
+      "type": "normal",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "label": "通过"
+    },
+    {
+      "from": "n28880",
+      "to": "n12112",
+      "type": "normal",
+      "fromSide": "right",
+      "toSide": "left"
+    },
+    {
+      "from": "n12112",
+      "to": "n4",
+      "type": "normal",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "from": "n4",
+      "to": "n32832",
+      "type": "normal",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "from": "n32832",
+      "to": "d86934",
+      "type": "normal",
+      "fromSide": "right",
+      "toSide": "left"
+    },
+    {
+      "from": "d86934",
+      "to": "nReportSent",
+      "type": "normal",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "label": "通过"
+    },
+    {
+      "from": "nReportSent",
+      "to": "n17577",
+      "type": "normal",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "from": "n17577",
+      "to": "n67578",
+      "type": "normal",
+      "fromSide": "right",
+      "toSide": "left"
+    },
+    {
+      "from": "n67578",
+      "to": "n66396",
+      "type": "normal",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "from": "n66396",
+      "to": "n21299",
+      "type": "normal",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "from": "n66396",
+      "to": "nClient",
+      "type": "normal",
+      "fromSide": "left",
+      "toSide": "left"
+    },
+    {
+      "from": "nClient",
+      "to": "n93236",
+      "type": "normal",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "label": "通过"
+    },
+    {
+      "from": "n93236",
+      "to": "n39326",
+      "type": "accent",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "from": "n3",
+      "to": "nReceive",
+      "fromSide": "bottom",
+      "toSide": "left",
+      "label": "",
+      "type": "normal"
+    },
+    {
+      "from": "d86934",
+      "to": "n12112",
+      "fromSide": "right",
+      "toSide": "right",
+      "label": "不通过：采购重新交付测试样",
+      "type": "return",
+      "points": [
+        {
+          "x": 968,
+          "y": 2337
+        },
+        {
+          "x": 1611,
+          "y": 2339
+        },
+        {
+          "x": 1608,
+          "y": 1960
+        }
+      ]
+    },
+    {
+      "from": "nClient",
+      "to": "n67578",
+      "fromSide": "right",
+      "toSide": "right",
+      "label": "退回：采购重新采购签样",
+      "type": "return",
+      "points": [
+        {
+          "x": 968,
+          "y": 3258
+        },
+        {
+          "x": 1617,
+          "y": 3259
+        },
+        {
+          "x": 1608,
+          "y": 2700
+        }
+      ]
+    },
+    {
+      "from": "dJudge",
+      "to": "nBuyQa",
+      "fromSide": "right",
+      "toSide": "right",
+      "label": "退回：采购重新制作交付 QA 样",
+      "type": "return",
+      "points": [
+        {
+          "x": 968,
+          "y": 1831
+        },
+        {
+          "x": 1607,
+          "y": 1832
+        },
+        {
+          "x": 1608,
+          "y": 1598
+        }
+      ]
+    },
+    {
+      "from": "n93236",
+      "to": "n29720",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "label": "",
+      "type": "accent"
+    },
+    {
+      "from": "n1",
+      "to": "n8918",
+      "fromSide": "left",
+      "toSide": "right",
+      "label": "",
+      "type": "normal"
+    },
+    {
+      "from": "n1",
+      "to": "nPackArt",
+      "fromSide": "left",
+      "toSide": "right",
+      "label": "",
+      "type": "normal"
+    },
+    {
+      "from": "n49935",
+      "to": "model",
+      "type": "normal",
+      "fromSide": "bottom",
+      "toSide": "right",
+      "label": "需要开模"
+    },
+    {
+      "from": "model",
+      "to": "model_check",
+      "type": "normal",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "from": "model_check",
+      "to": "proto",
+      "type": "normal",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "label": "确认"
+    },
+    {
+      "from": "proto",
+      "to": "n1",
+      "type": "normal",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "from": "model_check",
+      "to": "model",
+      "fromSide": "left",
+      "toSide": "left",
+      "label": "退回修改",
+      "type": "return",
+      "points": [
+        {
+          "x": 372,
+          "y": 515
+        },
+        {
+          "x": 52,
+          "y": 515
+        },
+        {
+          "x": 52,
+          "y": 357
+        }
+      ]
+    }
+  ]
+}

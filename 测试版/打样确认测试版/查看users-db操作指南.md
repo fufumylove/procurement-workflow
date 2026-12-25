@@ -114,11 +114,12 @@ for r in c.execute("SELECT id,username,department_id,job_title,role,account_type
 ```sql
 SELECT id, username, department_id, job_title
 FROM users
-WHERE id IN (8,9,10,11,12)
+WHERE id IN (8,9,10,12,14)
 ORDER BY id;
 ```
 
-期望：业务(8,sales)、采购(9,purchase)、QC(10,job_title含QC)、设计(11,design)、QA(12,quality)。
+期望：业务(8,sales)、采购(9,purchase)、QC(10,job_title含QC)、QA(12,quality)、设计(14,design)。
+（设计账号原为 id=11，2026-12-17 删除后重建为 id=14。）
 
 ### 3.2 按部门筛选（如查所有设计岗）
 
